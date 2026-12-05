@@ -3,7 +3,602 @@ const questionBank = {
     pediatricMedicine: { mcq: [], tf: [] },
     pediatricSurgery: { mcq: [], tf: [] },
     evidenceBasedPractice: { mcq: [], tf: [] },
-    pediatricSpecialNeeds: { mcq: [], tf: [] },
+    pediatricSpecialNeeds: {
+    mcq: [
+        {
+            question: "One of the following causes of disability during birth",
+            options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
+            answer: "Effects of forceps delivery"
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Thyroxine hormone", "Aldesterone hormone", "Testosterone hormone", "Prolactin hormone"],
+            answer: "Thyroxine hormone"
+        },
+        {
+            question: "Deficiency of vitamin 'A' can cause........... In children",
+            options: ["Hearing loss", "Altered Communication", "Visual loss", "Effect language"],
+            answer: "Visual loss"
+        },
+        {
+            question: "When children are not properly immunized, they become susceptible to infectious diseases like ......... which can cause hearing impairment",
+            options: ["Mumps", "Polio", "Rubella", "Measles"],
+            answer: "Mumps"
+        },
+        {
+            question: "Children with cognitive impairment include the following except",
+            options: ["mental retardation", "Autism", "Down syndrome", "Cerebral palsy"],
+            answer: "Cerebral palsy"
+        },
+        {
+            question: "Children with Sensory Alteration include the following except",
+            options: ["Communication Impairment", "Attention deficit hyperactivity disorder", "Hearing impairment", "Visual impairment"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "............ is a neurologic disability affecting body movement, muscle tone, and posture.",
+            options: ["Autism", "Mental retardation", "Cerebral palsy", "Down syndrome"],
+            answer: "Cerebral palsy"
+        },
+        {
+            question: "Type of cerebral palsy that involves a significant lack of balance and coordination caused by interruption of the messages from the brain is called:",
+            options: ["Spastic CP", "Ataxic CP", "Dyskinetic CP", "Mixed CP"],
+            answer: "Ataxic CP"
+        },
+        {
+            question: "The most common form of cerebral palsy accounting for over 80% of all CP cases is:",
+            options: ["Spastic CP", "Ataxic CP", "Dyskinetic CP", "Mixed CP"],
+            answer: "Spastic CP"
+        },
+        {
+            question: "........... is spastic CP which affects one particular side of the body (left or right) and not the other.",
+            options: ["Diplegia", "Monoplegia", "Quadriplegia", "Hemiplegia"],
+            answer: "Hemiplegia"
+        },
+        {
+            question: "Most of surgical procedures are design for children with....................",
+            options: ["Dyskinetic CP", "Ataxic CP", "Spastic CP", "Mixed CP"],
+            answer: "Spastic CP"
+        },
+        {
+            question: "Ataxic CP occurring due to damage in the brain.............",
+            options: ["Motor cortex", "Cerebellum", "Ventricles", "Basal ganglia"],
+            answer: "Cerebellum"
+        },
+        {
+            question: "Children have trouble in paying attention, controlling impulsive behaviors, or be overly active is usually diagnosed with:",
+            options: ["Mental retardation", "Attention deficit hyperactivity disorder", "Autism", "Down syndrome"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "The main sign of inattentiveness in children with ADHD is:",
+            options: ["Excessive physical movement", "Excessive talking", "Acting without thinking", "Appearing forgetful or losing things"],
+            answer: "Appearing forgetful or losing things"
+        },
+        {
+            question: "The main sign of hyperactivity and impulsiveness in children with ADHD is:",
+            options: ["Constantly changing activity or task.", "Having difficulty organizing tasks", "Excessive talking", "Having a short attention span"],
+            answer: "Excessive talking"
+        },
+                {
+            question: "Intellectual functioning is measured by the intelligence quotient (IQ), it is found in Intellectual disability below than..................",
+            options: ["100", "90", "80", "70"],
+            answer: "70"
+        },
+        {
+            question: "In intellectual disability a significant impairments in the skills needed to live independently in these areas as:",
+            options: ["Communication", "Self-care", "Home living", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "........... Significantly sub average general intellectual functioning existing concurrently with deficit in adaptive behaviour",
+            options: ["Intellectual disability", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Intellectual disability"
+        },
+        {
+            question: "According to the latest edition of the Diagnostic and Statistical Manual Disorders (DSM-IV), three criteria must be met for a diagnosis of intellectual disability, one of them:",
+            options: ["Onset after 18 years", "Onset before 18 years", "Onset between 4-10 years", "Onset between 2-4 years"],
+            answer: "Onset before 18 years"
+        },
+        {
+            question: "The clinical condition of children with intellectual disability characterized by:",
+            options: ["Capable of learning reading and mathematics skills.", "Can learn self-care and practical skills.", "Speech delays and academic potential is limited.", "Delay in motor development, little or no communication skills."],
+            answer: "Speech delays and academic potential is limited."
+        },
+        {
+            question: "................... is a neurodevelopmental disorder characterized by impaired social interaction, verbal and non-verbal communication, and repetitive behavior which adversely affects a child's educational performance.",
+            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Autism"
+        },
+        {
+            question: "The treatment model that is effective in autism is .............that is suitable to a student's developmental level of performance areas as:",
+            options: ["Medical treatment", "Educational school program", "Surgical treatment", "None of the above"],
+            answer: "Educational school program"
+        },
+        {
+            question: "Hearing loss due to problem in the inner ear or the hearing nerves.",
+            options: ["Conductive hearing impairment", "Sensorineural hearing impairment", "Mixed hearing loss", "Congenital hearing loss"],
+            answer: "Sensorineural hearing impairment"
+        },
+        {
+            question: "The causes of acquired deafness or hearing loss in children may include the following:",
+            options: ["Low birth weight", "Birth asphyxia", "Severe jaundice during the neonatal period", "Chronic ear infections or otitis media"],
+            answer: "Chronic ear infections or otitis media"
+        },
+        {
+            question: "Hearing loss due to problem in the outer or middle ear usually temporary and is often medically or surgically treatable.",
+            options: ["Conductive hearing impairment", "Sensorineural hearing impairment", "Mixed hearing loss", "Congenital hearing loss"],
+            answer: "Conductive hearing impairment"
+        },
+        {
+            question: ".......... is achieved by restoring old skills or teaching the patient new skills to adjust to disabilities through adaptive equipment, orthotics, and modification of the patient's home environment.",
+            options: ["Physical therapy", "Occupational therapy", "Psychological therapy", "Social therapy"],
+            answer: "Occupational therapy"
+        },
+        {
+            question: "............. includes actions to protect against disease and disability.",
+            options: ["Primary prevention", "Secondary prevention", "Tertiary prevention", "Rehabilitation"],
+            answer: "Primary prevention"
+        },
+        {
+            question: "............. is a treatment or treatments designed to facilitate the process of recovery from injury, illness, or disease to as normal a condition as possible.",
+            options: ["Humanized care", "Rehabilitation", "Developmental supportive care", "Family centered care"],
+            answer: "Rehabilitation"
+        },
+        {
+            question: "The child attends counseling sessions, therapies in the evenings, weekends in suitable and available time.",
+            options: ["Inpatient rehabilitation", "Primary rehabilitation", "Outpatient rehabilitation", "Secondary rehabilitation"],
+            answer: "Outpatient rehabilitation"
+        },
+        {
+            question: "Children with cognitive impairment include the following except",
+            options: ["mental retardation", "Autism", "Down syndrome", "Cerebral palsy"],
+            answer: "Cerebral palsy"
+        },
+                {
+            question: "Most of surgical procedures are design for children with..................",
+            options: ["Dyskinetic CP", "Ataxic CP", "Spastic CP", "Mixed CP"],
+            answer: "Spastic CP"
+        },
+        {
+            question: "Type of cerebral palsy that involves a significant lack of balance and coordination caused by interruption of the messages from the brain is called:",
+            options: ["Spastic CP", "Dyskinetic CP", "Ataxic CP", "Mixed CP"],
+            answer: "Ataxic CP"
+        },
+        {
+            question: "When children are not properly immunized they becomes susceptible to infectious diseases like .......... which can cause hearing impairment",
+            options: ["Mumps", "Polio", "Rubella", "Measles"],
+            answer: "Mumps"
+        },
+        {
+            question: "................. is a neurologic disability affecting body movement, muscle tone, and posture.",
+            options: ["Autism", "Down syndrome", "Cerebral palsy", "Mental retardation"],
+            answer: "Cerebral palsy"
+        },
+        {
+            question: "Deficiency of vitamin 'A' can cause.......... In children",
+            options: ["Visual loss", "Hearing loss", "Altered Communication", "Effect language"],
+            answer: "Visual loss"
+        },
+        {
+            question: "................. is spastic CP which affects one particular side of the body (left or right) and not the other.",
+            options: ["Diplegia", "Quadriplegia", "Monoplegia", "Hemiplegia"],
+            answer: "Hemiplegia"
+        },
+        {
+            question: "The most common form of cerebral palsy accounting for over 80% of all CP cases is:",
+            options: ["Dyskinetic CP", "Ataxic CP", "Spastic CP", "Mixed CP"],
+            answer: "Spastic CP"
+        },
+        {
+            question: "One of the following causes of disability during birth",
+            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
+            answer: "Effects of forceps delivery"
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Thyroxine hormone", "Testosterone hormone", "Aldesrtone hormone", "Prolactin hormone"],
+            answer: "Thyroxine hormone"
+        },
+        {
+            question: "Children with Sensory Alteration include the following except",
+            options: ["Communication Impairment", "Attention deficit hyperactivity disorder", "Hearing Impairment", "Visual Impairment"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "Intellectual functioning is measured by the intelligence quotient (IQ), it is found in mental retardation below than.....",
+            options: ["100", "90", "80", "70"],
+            answer: "70"
+        },
+        {
+            question: "In mental retardation a significant impairments in the skills needed to live independently in these areas as:",
+            options: ["Communication", "Home living", "Self-care", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "................. is a developmental disability that first appears in children under the age of 18, which the level of intellectual functioning is under 70",
+            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Mental retardation"
+        },
+        {
+            question: "According to the latest edition of the Diagnostic and Statistical Manual Disorders (DSM-IV), three criteria must be met for a diagnosis of mental retardation, one of them:",
+            options: ["Onset after 18 years", "Onset before 18 years", "Onset between 4-10 years", "Onset between 2-4 years"],
+            answer: "Onset before 18 years"
+        },
+        {
+            question: "The clinical condition of children with moderate mental retardation characterized by:",
+            options: ["Capable of learning reading and mathematics skills.", "Can learn self-care and practical skills.", "Speech delays and academic potential is limited.", "Delay in motor development, little or no communication skills."],
+            answer: "Can learn self-care and practical skills."
+        },
+                {
+            question: "................. is a neurodevelopmental disorder characterized by impaired social interaction, verbal and non-verbal communication, and repetitive behavior which adversely affects a child's educational performance.",
+            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Autism"
+        },
+        {
+            question: "The treatment model that is effective in autism is ................. that is suitable to a student's developmental level of performance areas as:",
+            options: ["Medical treatment", "Educational school program", "Surgical treatment", "None of the above"],
+            answer: "Educational school program"
+        },
+        {
+            question: "................. is a genetic condition in which a child is born with an extra full or partial copy of the chromosome 21",
+            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Down syndrome"
+        },
+        {
+            question: "A condition that characterized by present of extra chromosome 21 genes, which are attached to another chromosome (usually chromosome 14) This is called",
+            options: ["Translocation", "Trisomy 21", "Mosaicism", "Cerebral palsy"],
+            answer: "Translocation"
+        },
+        {
+            question: "Is the rarest type of Down syndrome, some cells contains the usual 46 chromosomes, and some contain 47. The extra chromosome in these cases is chromosome 21 is called:",
+            options: ["Translocation", "Trisomy 21", "Mosaicism", "Autism"],
+            answer: "Mosaicism"
+        },
+        {
+            question: "Children have trouble in paying attention, controlling impulsive behaviors, or be overly active is usually diagnosed with:",
+            options: ["Mental retardation", "Attention deficit hyperactivity disorder", "Autism", "Down syndrome"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "The main sign of inattentiveness in children with ADHD is:",
+            options: ["Excessive physical movement", "Excessive talking", "Acting without thinking", "Appearing forgetful or losing things"],
+            answer: "Appearing forgetful or losing things"
+        },
+        {
+            question: "The main sign of hyperactivity and impulsiveness in children with ADHD is:",
+            options: ["Constantly changing activity or task.", "Having difficulty organizing tasks", "Excessive talking", "Having a short attention span"],
+            answer: "Excessive talking"
+        },
+        {
+            question: "Hearing loss due to problem in the inner ear or the hearing nerves.",
+            options: ["Conductive hearing impairment", "Sensorineural hearing impairment", "Mixed hearing loss", "Congenital hearing loss"],
+            answer: "Sensorineural hearing impairment"
+        },
+        {
+            question: "The causes of acquired deafness or hearing loss in children may include the following:",
+            options: ["Low birth weight", "Birth asphyxia", "Severe jaundice during the neonatal period", "Chronic ear infections or otitis media"],
+            answer: "Chronic ear infections or otitis media"
+        },
+        {
+            question: "Hearing loss due to problem in the outer or middle ear usually temporary and is often medically or surgically treatable.",
+            options: ["Conductive hearing impairment", "Sensorineural hearing impairment", "Mixed hearing loss", "Congenital hearing loss"],
+            answer: "Conductive hearing impairment"
+        },
+        {
+            question: "Which behavior is commonly observed in children with autism?",
+            options: ["Repetitive hand flapping", "Excessive social interaction", "Advanced social communication", "Frequent smiling at strangers"],
+            answer: "Repetitive hand flapping"
+        },
+        {
+            question: "One of the following causes of disability after birth except",
+            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
+            answer: "Effects of forceps delivery"
+        },
+        {
+            question: "Autism Spectrum Disorder (ASD) is primarily characterized by:",
+            options: ["Intellectual disability only", "Impaired social communication and restricted, repetitive behaviors", "Hearing impairment", "Motor weakness"],
+            answer: "Impaired social communication and restricted, repetitive behaviors"
+        },
+        {
+            question: "At what age do signs of autism usually become apparent?",
+            options: ["Before 3 years", "5–7 years", "8–10 years", "Adolescence"],
+            answer: "Before 3 years"
+        },
+                {
+            question: "Which of the following is an early sign of autism?",
+            options: ["Poor eye contact", "Excessive talking", "Frequent crying only", "Increased appetite"],
+            answer: "Poor eye contact"
+        },
+        {
+            question: "Deficiency of calcium can cause........... in children",
+            options: ["Hearing loss", "Altered Communication", "Visual loss", "Bone malformation"],
+            answer: "Bone malformation"
+        },
+        {
+            question: "Which of the following is NOT a typical feature of autism?",
+            options: ["Repetitive movements", "Difficulty with social interaction", "Restricted interests", "Progressive loss of muscle strength"],
+            answer: "Progressive loss of muscle strength"
+        },
+        {
+            question: "Which of the following is a characteristic of autism?",
+            options: ["Difficulty understanding social cues", "Complete loss of hearing", "Muscle paralysis", "Visual impairment"],
+            answer: "Difficulty understanding social cues"
+        },
+        {
+            question: "........... is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
+            options: ["Disability", "Trauma", "Injury", "Difficulty"],
+            answer: "Disability"
+        },
+        {
+            question: "It is important to acknowledge and treat children with special needs ........... each in a manner appropriate to their",
+            options: ["Age", "Size", "Weight", "Width"],
+            answer: "Age"
+        },
+        {
+            question: "One of the following causes of disability during birth",
+            options: ["Effects of Malnutrition", "Effects of forceps delivery", "Effect of endocrine glands", "Effects of Accident"],
+            answer: "Effects of forceps delivery"
+        },
+        {
+            question: "Symptoms of autism can shows up during a child's first .......... years of life",
+            options: ["3", "5", "4", "2"],
+            answer: "3"
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Testosterone hormone", "Aldesrtone hormone", "Prolactin hormone", "Thyroxine hormone"],
+            answer: "Thyroxine hormone"
+        },
+        {
+            question: "The treatment model that is effective in autism is .............that is suitable to a student's developmental level of performance areas as:",
+            options: ["None of the above", "Surgical treatment", "Educational school program", "Surgical treatment"],
+            answer: "Educational school program"
+        },
+        {
+            question: "One of the following Behavioral or Emotional disorder",
+            options: ["Visual Impairment", "Hearing Impairment", "Attention deficit hyperactivity disorder", "Communication Impairment"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "............. is a neurodevelopmental disorder characterized by impaired social interaction, verbal and non-verbal communication, and repetitive behavior which adversely affects a child's educational performance.",
+            options: ["Cerebral palsy", "Down syndrome", "mental retardation", "Autism"],
+            answer: "Autism"
+        },
+        {
+            question: "One of the following treatment for ASD .",
+            options: ["All of the above", "Special education", "Behavior modification", "Social skills therapies"],
+            answer: "All of the above"
+        },
+        {
+            question: "Communication is usually severely impaired in children .....",
+            options: ["Autism", "cataract", "Cerebral palsy", "Attention deficit hyperactivity disorder"],
+            answer: "Autism"
+        },
+        {
+            question: ".............is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
+            options: ["Disability", "Trauma", "Injury", "Difficulty"],
+            answer: "Disability"
+        },
+                {
+            question: "One of the following causes of Autism in a child",
+            options: ["Structural or functional damage of central nervous system", "Genetic conditions", "Abnormal development of brain", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "It is important to acknowledge and treat children with special needs each in a manner appropriate to their ...........",
+            options: ["Size", "Weight", "Width", "Age"],
+            answer: "Age"
+        },
+        {
+            question: "Children with Sensory Alteration include the following except",
+            options: ["Attention deficit hyperactivity disorder", "Hearing Impairment", "Communication Impairment", "Visual Impairment"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "When children are not properly immunized, they become susceptible to infectious diseases like ......... which can cause hearing impairment",
+            options: ["Mumps", "Rubella", "Polio", "Measles"],
+            answer: "Mumps"
+        },
+        {
+            question: "..... Communication is usually severely impqired in children",
+            options: ["Cerebral palsy", "Attention deficit hyperactivity disorder", "Autism", "cataract"],
+            answer: "Autism"
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Thyroxine hormone", "Aldesrtone hormone", "Testosterone hormone", "Prolactin hormone"],
+            answer: "Thyroxine hormone"
+        },
+        {
+            question: "When children are not properly immunized, they become usceptible to infectious diseases like .......... which can cause hearing impairment",
+            options: ["Mumps", "Polio", "Rubella", "Measles"],
+            answer: "Mumps"
+        },
+        {
+            question: "Symptoms of autism can shows up during a child's first .......... years of life",
+            options: ["3", "4", "5", "2"],
+            answer: "3"
+        },
+        {
+            question: "Deficiency of vitamin 'A' can cause.......... In children",
+            options: ["Hearing loss", "Altered Communication", "Visual loss", "Effect language"],
+            answer: "Visual loss"
+        }
+    ],
+    tf: [
+        {
+            question: "Ideally children should be with other children who have similar needs and not in adult wards unless necessary.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "It is important to acknowledge this and treat each in a manner appropriate to their age.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children with special needs haven't the right to refuse, and be protected from medical treatment the primary purpose of which is research, information or education.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "It is not important to maintain the confidentiality for children with special needs.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Special education should be provided to child and parents at each developmental level that meet the individual needs of child.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children who are handicapped, disabled, or disadvantaged are generally described as being able to cope with the stresses of daily life.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The main sign of inattentiveness in children with ADHD is being unable to sit still, especially in calm or quiet surroundings.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Children with ADHD is best treated with a combination of behavior therapy and medication.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Psychotherapeutic approaches as comprehensive behavioral therapy have been found to help improve functioning in children with autism.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children with autism inhibit a variety of repetitive and abnormal behaviors.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Communication is usually severely impaired in children with autism.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children with profound hearing loss can benefit from hearing aids or cochlear implants.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The majority of children with low vision can be helped to function at a higher level with the use of low vision devices.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children who are hard of hearing need to rely on sign language for communication.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Deafness is defined as the state of being sightless.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "One of the basic principles of rehabilitation is to start with higher level activities.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The purpose of rehabilitation is to restore some or all of the patient's physical, sensory, and mental capabilities that were lost due to injury, illness, or disease.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+                {
+            question: "Children with special needs haven't the right to refuse, and be protected from medical treatment the primary purpose of which is research, information or education",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Ideally children should be with other children who have similar needs and not in adult wards unless necessary",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "It is important to acknowledge this and treat each in a manner appropriate to their age.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "It is not important to maintain the confidentiality for children with special needs.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Special education should be provided to child and parents at each developmental level that meet the individual needs of child.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children who are handicapped, disabled, or disadvantaged are generally described as being able to cope with the stresses of daily life",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Psychotherapeutic approaches as comprehensive behavioral therapy have been found to help improve functioning in children with autism.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children with autism inhibit a variety of repetitive and abnormal behaviors.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Communication is usually severely impaired in children with autism.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Most children with Down syndrome have mild or moderate intellectual disability.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Down syndrome usually associated with thyroid problems as hyperthyroidism.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The main sign of inattentiveness in children with ADHD is being unable to sit still, especially in calm or quiet surroundings.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Children with ADHD is best treated with a combination of behavior therapy and medication.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children with profound hearing loss can benefit from hearing aids or cochlear implants.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The majority of children with low vision can be helped to function at a higher level with the use of low vision devices.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Children who are hard of hearing need to rely on sign language for communication.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Deafness is defined as the state of being sightless",
+            options: ["True", "False"],
+            answer: "False"
+        }
+    ]
+},
     stressAndCoping: {
     mcq: [
         {
