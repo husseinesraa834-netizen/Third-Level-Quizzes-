@@ -27,6 +27,357 @@ evidenceBasedPractice: {
             answer: "Based on evidence"
         },
         {
+    question: "Evidence from systematic reviews or meta-analysis of randomized control trials:",
+    options: ["Level 1 of Evidence", "Level 2 of Evidence", "Level 3 of Evidence", "Level 4 of Evidence"],
+    answer: "Level 1 of Evidence"
+},
+{
+    question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
+    options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
+    answer: "Systematic review and meta-analysis"
+},
+{
+    question: "Evaluate Outcomes:",
+    options: ["It is important to evaluate the outcomes in a real-world clinical setting", "It is important to evaluate the outcomes in a virtual-world clinical setting", "It is important to evaluate the outcomes in a real-world setting", "No one from previous is right"],
+    answer: "It is important to evaluate the outcomes in a real-world clinical setting"
+},
+{
+    question: "The American Nurses Association (ANA) has set up ... basic rights for patient protection:",
+    options: ["Four", "Five", "Six", "Seven"],
+    answer: "Five"
+},
+{
+    question: "Informed consent can only be obtained.....",
+    options: ["Before the procedure and after potential risks have been explained to the participant", "Before the procedure have been explained to the participant", "After potential risks have been explained to the participant", "All of the above are true"],
+    answer: "Before the procedure and after potential risks have been explained to the participant"
+},
+{
+    question: "The institutional review board is responsible for.....",
+    options: ["Protecting subjects from risk and loss of personal rights and dignity", "Protecting subjects from only risk", "Protecting subjects from only loss of dignity", "No one from previous is right"],
+    answer: "Protecting subjects from risk and loss of personal rights and dignity"
+},
+{
+    question: "It is important to be up to date on all the appropriate state laws and regulations regarding.....",
+    options: ["Vulnerable populations", "Safe", "Strong", "No one from previous is right"],
+    answer: "Vulnerable populations"
+},
+{
+    question: "Legal and ethical issues of research include the following except:",
+    options: ["Right to self-determination", "Right to privacy and dignity", "Right to anonymity and confidentiality", "Right to recognizability and confidentiality"],
+    answer: "Right to recognizability and confidentiality"
+},
+{
+    question: "The weakest quality level of evidence is:",
+    options: ["Level I", "Level II.", "Level III", "Level VII"],
+    answer: "Level VII"
+},
+        {
+    question: "Nurses must verify that the information supporting their clinical care is.....",
+    options: ["Detailed", "Simple", "Applicable", "Attractive"],
+    answer: "Applicable"
+},
+{
+    question: "Sample synthesis table:",
+    options: ["Impact on design", "Impact on outcomes", "Impact on tools", "Impact on data collection"],
+    answer: "Impact on outcomes"
+},
+{
+    question: "Anything from a word to several sentences taken word-for-word from the original source and enclosed in quotation marks is..",
+    options: ["Paraphrase.", "Summary", "Quotation", "Summarizing"],
+    answer: "Quotation"
+},
+{
+    question: "Discrimination is when people are denied their rights because they belong to some unfavored group, and it is addressed with legal action or a change in social practices is....",
+    options: ["Weak summary", "Strong summary.", "Paraphrase.", "Summary"],
+    answer: "Strong summary."
+},
+{
+    question: "Learning is.....",
+    options: ["Level 1 of evaluation.", "Level 2 of evaluation", "Level 3 of evaluation", "Level 4 of evaluation"],
+    answer: "Level 2 of evaluation"
+},
+{
+    question: "Unable to give informed consent in case of......",
+    options: ["Acute head trauma", "Anemia", "Diabetes mellitus.", "Headache"],
+    answer: "Acute head trauma"
+},
+{
+    question: "How do nurses in hospitals keep up with the times and evidence-based practice?",
+    options: ["They read updated literature", "They are creatures of habit-they don't change.", "They learn from their professional development specialist or education coordinator.", "They learn from other healthcare providers."],
+    answer: "They read updated literature"
+},
+{
+    question: "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
+    options: ["An electronic database", "Doctoral dissertations", "The Cochrane Statistical Methods", "An electronic database and Doctoral dissertation"],
+    answer: "The Cochrane Statistical Methods"
+},
+{
+    question: "Nursing research is significant to the profession of nursing because it promotes what?",
+    options: ["More specifically defined nursing practice responsibilities", "Decreased responsibility, within the practice of nursing", "Generation of a specialized body of nursing knowledge for use in nursing practice", "Decreased accountability, within the practice of nursing"],
+    answer: "Generation of a specialized body of nursing knowledge for use in nursing practice"
+},
+{
+    question: "Strategies related to organization to improve transforming evidence based practice into nursing practice:",
+    options: ["Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Rewarding staff for their effort in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
+    answer: "Rewarding staff for their effort in evidence integration to improve staff satisfaction"
+},
+{
+    question: "Strategies related to personnel to improve transforming evidence based practice into nursing practice:",
+    options: ["Reinforcement and support from their organizations to conduct and use findings of evidence researches.", "Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Poor communication between patients and staff"],
+    answer: "Motivate the staff to conducting research"
+},
+{
+    question: "Evidence from systematic reviews or meta-analysis of randomized control trials:",
+    options: ["Level 1 of Evidence", "Level 2 of Evidence", "Level 3 of Evidence", "Level 4 of Evidence"],
+    answer: "Level 1 of Evidence"
+},
+{
+    question: "After appraising the evidence, it is necessary to integrate it with....",
+    options: ["The provider's expertise", "The patient's preferences", "The provider's expertise and patient's preferences", "No one from previous"],
+    answer: "The provider's expertise and patient's preferences"
+},
+{
+    question: "Evaluate Outcomes:",
+    options: ["It is important to evaluate the outcomes in a real-world clinical setting", "It is important to evaluate the outcomes in a virtual-world clinical setting", "It is important to evaluate the outcomes in a real-world setting", "No one from previous is right"],
+    answer: "It is important to evaluate the outcomes in a real-world clinical setting"
+},
+{
+    question: "The American Nurses Association (ANA) has set up...... basic rights for patient protection:",
+    options: ["Four", "Five", "Six", "Seven"],
+    answer: "Five"
+},
+{
+    question: "Informed consent can only be obtained......",
+    options: ["Before the procedure and after potential risks have been explained to the participant", "Before the procedure have been explained to the participant", "After potential risks have been explained to the participant", "All of the above are true"],
+    answer: "Before the procedure and after potential risks have been explained to the participant"
+},
+{
+    question: "The institutional review board is responsible for......",
+    options: ["Protecting subjects from risk and loss of personal rights and dignity", "Protecting subjects from only risk", "Protecting subjects from only loss of dignity", "No one from previous is right"],
+    answer: "Protecting subjects from risk and loss of personal rights and dignity"
+},
+{
+    question: "It is important to be up to date on all the appropriate state laws and regulations regarding.....",
+    options: ["Vulnerable populations", "Safe", "Strong", "No one from previous is right"],
+    answer: "Vulnerable populations"
+},
+{
+    question: "Legal and ethical issues of research include the following except:",
+    options: ["Right to self-determination", "Right to privacy and dignity", "Right to anonymity and confidentiality", "Right to recognizability and confidentiality"],
+    answer: "Right to recognizability and confidentiality"
+},
+{
+    question: "The weakest quality level of evidence is:",
+    options: ["Level I", "Level II.", "Level III", "Level VII"],
+    answer: "Level VII"
+},
+        {
+    question: "Nurses must verify that the information supporting their clinical care is......",
+    options: ["Detailed", "Simple.", "Applicable", "Attractive"],
+    answer: "Applicable"
+},
+{
+    question: "The description is framed as an answerable question is....",
+    options: ["Evidence-based practice (Step 0)", "Evidence-based practice (Step 1)", "Evidence-based practice (Step 2)", "Evidence-based practice (Step 3)"],
+    answer: "Evidence-based practice (Step 1)"
+},
+{
+    question: "This enables critical care nurses concerned with similar care issues to better understand what has been successful and what has not is......",
+    options: ["Evidence-based practice (Step 3)", "Evidence-based practice (Step 4)", "Evidence-based practice (Step 5)", "Evidence-based practice (Step 6)"],
+    answer: "Evidence-based practice (Step 5)"
+},
+{
+    question: "Rapid critical appraisal involves using two tools that help nurses determine if a research study is worthy of keeping in the body of evidence. This is:",
+    options: ["Phase 1 of critical appraisal", "Phase 2 of critical appraisal", "Phase 3 of critical appraisal", "Phase 4 of critical appraisal"],
+    answer: "Phase 1 of critical appraisal"
+},
+{
+    question: "Sample synthesis table:",
+    options: ["Impact on design", "Impact on outcomes", "Impact on tools", "Impact on data collection"],
+    answer: "Impact on outcomes"
+},
+{
+    question: "Critical appraisal helps nurses understand the literature so they can......",
+    options: ["Design it.", "Collect it", "Analyze it", "Implement it"],
+    answer: "Implement it"
+},
+{
+    question: "Anything from a word to several sentences taken word-for-word from the original source and enclosed in quotation marks is..",
+    options: ["Paraphrase", "Summary", "Quotation", "Summarizing"],
+    answer: "Quotation"
+},
+{
+    question: "Discrimination is when people are denied their rights because they belong to some unfavored group, and it is addressed with legal action or a change in social practices is.....",
+    options: ["Weak summary", "Strong summary", "Paraphrase.", "Summary"],
+    answer: "Strong summary"
+},
+{
+    question: "Learning is....",
+    options: ["Level 1 of evaluation", "Level 2 of evaluation", "Level 3 of evaluation", "Level 4 of evaluation"],
+    answer: "Level 2 of evaluation"
+},
+{
+    question: "Unable to give informed consent in case of.....",
+    options: ["Acute head trauma", "Anemia.", "Diabetes mellitus", "Headache"],
+    answer: "Acute head trauma"
+},
+{
+    question: "How do nurses in hospitals keep up with the times and evidence-based practice?",
+    options: ["They read updated literature", "They are creatures of habit--they don't change.", "They learn from their professional development specialist or education coordinator.", "They learn from other healthcare providers."],
+    answer: "They read updated literature"
+},
+{
+    question: "What is the best source to use when conducting a level I systematic meta-analysis of the literature?",
+    options: ["An electronic database", "Doctoral dissertations", "The Cochrane Statistical Methods", "An electronic database and Doctoral dissertation"],
+    answer: "The Cochrane Statistical Methods"
+},
+{
+    question: "Nursing research is significant to the profession of nursing because it promotes what?",
+    options: ["More specifically defined nursing practice responsibilities", "Decreased responsibility, within the practice of nursing", "Generation of a specialized body of nursing knowledge for use in nursing practice", "Decreased accountability, within the practice of nursing"],
+    answer: "Generation of a specialized body of nursing knowledge for use in nursing practice"
+},
+{
+    question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a more strong fashion than the smaller samples, the following term is applied:",
+    options: ["Prospective study.", "Case-control study.", "Cohort study", "Meta-analysis"],
+    answer: "Meta-analysis"
+},
+{
+    question: "Research design strategy encompasses all of the components below except:",
+    options: ["Data collection design.", "Sampling design", "Instrument development", "Data analysis", "All of the above"],
+    answer: "All of the above"
+},
+{
+    question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy group is an example of which type(s) of study?",
+    options: ["Experimental.", "Case-control", "Clinical trial.", "Grounded Theory"],
+    answer: "Case-control"
+},
+{
+    question: "Barriers of EBP related to personnel:",
+    options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
+    answer: "Negative staff attitudes toward EBP"
+},
+{
+    question: "Barriers of EBP related to organization:",
+    options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
+    answer: "Lack of continuing educational programs"
+},
+{
+    question: "Strategies related to organization to improve transforming evidence based practice into nursing practice:",
+    options: ["Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Rewarding staff for their effort in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
+    answer: "Rewarding staff for their effort in evidence integration to improve staff satisfaction"
+},
+{
+    question: "Strategies related to personnel to improve transforming evidence based practice into nursing practice:",
+    options: ["Reinforcement and support from their organizations to conduct and use findings of evidence researches.", "Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Poor communication between patients and staff"],
+    answer: "Motivate the staff to conducting research"
+},
+        {
+    question: "The primary purpose of evidence-based practice is to:",
+    options: ["Develop new scientific knowledge.", "Validate existing theories.", "Translate existing evidence for use in clinical decision-making.", "Replace clinical expertise."],
+    answer: "Translate existing evidence for use in clinical decision-making."
+},
+{
+    question: "Using the Boolean operator \"OR\" in a search strategy primarily:",
+    options: ["Increases the specificity of the results.", "Narrows the search to only articles containing all terms.", "Increases the sensitivity (recall) of the search.", "Excludes unwanted terms."],
+    answer: "Increases the sensitivity (recall) of the search."
+},
+{
+    question: "Which of the following publication types is considered the HIGHEST level of evidence according to the hierarchy in the document?",
+    options: ["Randomized Controlled Trial.", "Cohort Study", "Meta-Analysis", "Case Report"],
+    answer: "Meta-Analysis"
+},
+{
+    question: "If limiting results to \"Evidence-Based Practice\" yields too few articles, what should you consider?",
+    options: ["Broaden your search by removing all limiters.", "Select specific publication types like Systematic Reviews or RCTs.", "Change your PICO question entirely.", "Use only the \"NOT\" operator."],
+    answer: "Broaden your search by removing all limiters."
+},
+{
+    question: "A study that compares a group with a disease to a group without it to identify risk factors is a:",
+    options: ["Case Report.", "Randomized Controlled Trial", "Cohort Study.", "Case Control Study"],
+    answer: "Case Control Study"
+},
+        {
+    question: "What is considered the gold standard for clinical trials?",
+    options: ["Cohort Study.", "Case Control Study", "Systematic Review.", "Randomized Controlled Trial (RCT)"],
+    answer: "Randomized Controlled Trial (RCT)"
+},
+{
+    question: "Which type of study is quantitative, comparative, and a controlled experiment?",
+    options: ["Case Series.", "Randomized Controlled Trial (RCT)", "Cohort Study.", "Case Control Study"],
+    answer: "Randomized Controlled Trial (RCT)"
+},
+{
+    question: "Why are some questions unsuitable for RCTs?",
+    options: ["Lack of funding.", "Lack of participants", "Ethical reasons", "Data is hard to collect"],
+    answer: "Ethical reasons"
+},
+{
+    question: "Systematic review is a form of:",
+    options: ["Primary research.", "Secondary research", "Experimental research", "Observational research"],
+    answer: "Secondary research"
+},
+{
+    question: "Which of the following statements is true?",
+    options: ["All systematic reviews are meta-analyses", "All meta-analyses are systematic reviews", "Systematic reviews and meta-analyses are the same", "None of the above"],
+    answer: "All meta-analyses are systematic reviews"
+},
+{
+    question: "Meta-analysis can answer:",
+    options: ["What intervention was used?", "How many participants were in each study?", "Does this intervention have a beneficial effect and what is the size of that effect?", "Which study design is better?"],
+    answer: "Does this intervention have a beneficial effect and what is the size of that effect?"
+},
+{
+    question: "Which type of study is prospective and requires a long time until outcomes occur?",
+    options: ["Case Control Study", "Case Series", "Cohort Study", "Systematic Review"],
+    answer: "Cohort Study"
+},
+        {
+    question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy groups is an example of which type of study?",
+    options: ["Experimental.", "Case-control", "Cohort study.", "Grounded Theory"],
+    answer: "Cohort study."
+},
+{
+    question: "Which of the following is an advantage of case-control study?",
+    options: ["Multiple disease outcomes following a selected exposure can be mainly studied", "It is possible to determine the true incidence of the disease", "Not dependent on recall by subjects in the study", "It may be used to study etiology of a rare disease"],
+    answer: "It may be used to study etiology of a rare disease"
+},
+{
+    question: "Which of the following is a case-control study?",
+    options: ["Analysis of previous research in different places and under different conditions", "Study collecting information from individuals to get prevalence at one point in time", "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure", "Defining a group of disease-free people by their exposure status and then following up to see who develops a disease or condition"],
+    answer: "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure"
+},
+{
+    question: "A cohort study differs from a case-control study in that:",
+    options: ["Subjects are enrolled or categorized on the basis of their exposure status at a cohort study", "Subjects are asked about their exposure status in a case-control study", "Cohort studies may require many years to conduct, unlike case-control studies", "Cohort studies are conducted to investigate chronic diseases, outcomes, and factors"],
+    answer: "Subjects are enrolled or categorized on the basis of their exposure status at a cohort study"
+},
+{
+    question: "Organizing techniques that enhance integrating evidence-based practice include:",
+    options: ["Methods to summarize evidence", "Methods to appraise and synthesize evidence", "Revealing difficulties only", "Sending evidence without evaluation"],
+    answer: "Methods to appraise and synthesize evidence"
+},
+{
+    question: "What level of evidence is derived from randomized trials that have reviews or meta-analyses?",
+    options: ["Level 1 of evidence.", "Level 2 of evidence", "Level 3 of evidence.", "Level 4 of evidence"],
+    answer: "Level 1 of evidence."
+},
+{
+    question: "It is vital in integrating the evidence within:",
+    options: ["The provider's personal preference only", "The provider's expertise and patient preferences", "Patient preferences only", "Researcher's opinion only"],
+    answer: "The provider's expertise and patient preferences"
+},
+{
+    question: "Outcome evaluation is important because:",
+    options: ["It is not necessary to evaluate outcomes", "It helps determine if the intervention achieved the desired effect", "It focuses only on previous studies", "It replaces the need for evidence-based practice"],
+    answer: "It helps determine if the intervention achieved the desired effect"
+},
+{
+    question: "The following basic patient protection rights have been established by the American Nurses Association (ANA):",
+    options: ["Right to payment for participation", "Right to manipulate data", "Right to self-determination and informed consent", "Right to skip study procedures"],
+    answer: "Right to self-determination and informed consent"
+},
+        
+        {
             question: "Which step comes first in the research process?",
             options: [
                 "Data collection",
@@ -1938,7 +2289,76 @@ evidenceBasedPractice: {
     ],
     answer: "Outcome"
 },
-                
+  {
+    question: "Which method involves using the exact words of the original author?",
+    options: ["Paraphrasing.", "Summarizing", "Quotation", "Explanation"],
+    answer: "Quotation"
+},
+{
+    question: "Which method is best used when the exact wording is not important but the idea is?",
+    options: ["Quotation", "Paraphrasing", "Summarizing."],
+    answer: "Paraphrasing"
+},
+{
+    question: "Which method gives a brief overview of the main idea of a text?",
+    options: ["Quotation", "Paraphrasing", "Summarizing", "Referencing"],
+    answer: "Summarizing"
+},
+{
+    question: "A long quotation is usually formatted as:",
+    options: ["Italic text.", "Indented block", "Bold text.", "A footnote"],
+    answer: "Indented block"
+},
+{
+    question: "A strong paraphrase should:",
+    options: ["Use the same structure with synonyms", "Change a few words only", "Use different sentence structure and wording", "Avoid mentioning the original author"],
+    answer: "Use different sentence structure and wording"
+},
+{
+    question: "Which method is suitable when relying on the credibility of the original author?",
+    options: ["Paraphrasing", "Quotation", "Summarizing.", "Rewriting"],
+    answer: "Quotation"
+},
+{
+    question: "When summarizing, it is important to:",
+    options: ["Copy the original wording", "Use as many details as possible", "Represent the main idea fairly", "Avoid citing the source"],
+    answer: "Represent the main idea fairly"
+},
+{
+    question: "Outcome evaluation mainly focuses on:",
+    options: ["Assessing the effect of training on learners and the organization", "Evaluating trainers' teaching styles", "Measuring financial budgeting only", "Identifying employee satisfaction unrelated to training"],
+    answer: "Assessing the effect of training on learners and the organization"
+},
+{
+    question: "Which level in the Kirkpatrick/Phillips model measures learners' reactions to training?",
+    options: ["Level 3: Behavior.", "Level 1: Reaction", "Level 4: Results", "Level 5: ROI"],
+    answer: "Level 1: Reaction"
+},
+{
+    question: "Learning level evaluation (Level 2) measures:",
+    options: ["How learners applied new skills at work", "Whether training costs were recovered", "How much knowledge and skills learners gained", "The organizational impact of training"],
+    answer: "How much knowledge and skills learners gained"
+},
+{
+    question: "Which level determines whether learners applied new skills on the job?",
+    options: ["Level 3: Behavior/Application", "Level 1: Reaction", "Level 2: Learning.", "Level 5: ROI"],
+    answer: "Level 3: Behavior/Application"
+},
+{
+    question: "Level 4: Results focuses on:",
+    options: ["Learners' satisfaction only", "Improvement in organizational outcomes", "The cost of conducting training.", "The trainer's performance"],
+    answer: "Improvement in organizational outcomes"
+},
+{
+    question: "Return on Investment (ROI) in training refers to:",
+    options: ["Whether learners enjoyed the training", "The comparison between training benefits and costs", "The level of knowledge acquired", "Changes in employee attitudes only"],
+    answer: "The comparison between training benefits and costs"
+},
+{
+    question: "One of the important considerations in evaluation is:",
+    options: ["Avoiding the use of indicators", "Ignoring available data and resources", "Selecting clear measures that match program objectives", "Evaluating all five levels every time"],
+    answer: "Selecting clear measures that match program objectives"
+},              
 {
     question: "While searching electronic data bases, if you typed 'cancer AND death' your search result will contain:",
     options: [
@@ -2049,6 +2469,356 @@ evidenceBasedPractice: {
     ],
     answer: "Applicable"
 },
+        {
+    question: "What is the main purpose of research?",
+    options: ["To explore and explain phenomena", "To entertain readers", "To create fictional stories", "To ignore evidence"],
+    answer: "To explore and explain phenomena"
+},
+{
+    question: "Which of the following is a characteristic of research?",
+    options: ["Subjective and biased", "Unorganized", "Non-replicable", "Based on evidence"],
+    answer: "Based on evidence"
+},
+{
+    question: "Which step comes first in the research process?",
+    options: ["Data collection", "Identify the problems", "Data analysis", "Report writing"],
+    answer: "Identify the problems"
+},
+{
+    question: "Basic research mainly aims to:",
+    options: ["Solve immediate practical problems", "Expand general knowledge", "Treat patients directly", "Summarize textbooks"],
+    answer: "Expand general knowledge"
+},
+{
+    question: "Quantitative research deals mainly with:",
+    options: ["Numerical data", "Personal experiences", "Open-ended observations", "Drawings and images"],
+    answer: "Numerical data"
+},
+{
+    question: "An essential ethical principle in research is:",
+    options: ["Forcing participation", "Ignoring consent", "Confidentiality", "Sharing personal data"],
+    answer: "Confidentiality"
+},
+{
+    question: "Applied research is used to:",
+    options: ["Predict imaginary events", "Entertain participants", "Write novels", "Solve practical problems"],
+    answer: "Solve practical problems"
+},
+{
+    question: "Which term refers to judging how good the research methods are in a study?",
+    options: ["Reliability", "Applicability", "Validity", "Evaluation"],
+    answer: "Validity"
+},
+{
+    question: "Which phase of critical appraisal focuses on quickly determining if a study is worth keeping?",
+    options: ["Rapid critical appraisal", "Recommendation", "Synthesis", "Interpretation"],
+    answer: "Rapid critical appraisal"
+},
+{
+    question: "Which tool is mainly used in Phase 1 to assess the basics of all research studies?",
+    options: ["Data Extraction Sheet", "General Appraisal Overview (GAO)", "Evaluation Table", "Synthesis Table"],
+    answer: "General Appraisal Overview (GAO)"
+},
+{
+    question: "Which phase involves comparing studies to find patterns of agreement or disagreement?",
+    options: ["Recommendation", "Synthesis", "Evaluation", "Validity Check"],
+    answer: "Synthesis"
+},
+{
+    question: "Which table helps summarize shared conclusions across multiple studies?",
+    options: ["Reliability Table", "Synthesis Table", "Sampling Table", "GAO Table"],
+    answer: "Synthesis Table"
+},
+{
+    question: "In the recommendation phase, when should nurses apply an intervention in practice?",
+    options: ["When one study supports it", "When the intervention is new", "When most studies consistently show positive outcomes", "When outcomes are unclear"],
+    answer: "When most studies consistently show positive outcomes"
+},
+{
+    question: "Which criterion indicates that similar results will occur if a study is repeated by other clinicians?",
+    options: ["Applicability", "Reliability", "Validity", "Evaluation"],
+    answer: "Reliability"
+},
+{
+    question: "Which method involves using the exact words of the original author?",
+    options: ["Paraphrasing", "Summarizing", "Quotation", "Explanation"],
+    answer: "Quotation"
+},
+{
+    question: "Which method is best used when the exact wording is not important but the idea is?",
+    options: ["Quotation", "Referencing", "Summarizing", "Paraphrasing"],
+    answer: "Paraphrasing"
+},
+{
+    question: "Which method gives a brief overview of the main idea of a text?",
+    options: ["Quotation", "Paraphrasing", "Summarizing", "Highlighting"],
+    answer: "Summarizing"
+},
+{
+    question: "A long quotation is usually formatted as:",
+    options: ["Italic text", "Indented block", "Bold text", "A footnote"],
+    answer: "Indented block"
+},
+{
+    question: "A strong paraphrase should:",
+    options: ["Use the same structure with synonyms", "Change a few words only", "Use different sentence structure and wording", "Avoid mentioning the original author"],
+    answer: "Use different sentence structure and wording"
+},
+{
+    question: "Which method is suitable when relying on the credibility of the original author?",
+    options: ["Paraphrasing", "Rewriting", "Summarizing", "Quotation"],
+    answer: "Quotation"
+},
+        {
+    question: "When summarizing, it is important to:",
+    options: ["Copy the original wording", "Use as many details as possible", "Represent the main idea fairly", "Avoid citing the source"],
+    answer: "Represent the main idea fairly"
+},
+{
+    question: "Outcome evaluation mainly focuses on:",
+    options: ["Assessing the effect of training on learners and the organization", "Evaluating trainers' teaching styles", "Measuring financial budgeting only", "Identifying employee satisfaction unrelated to training"],
+    answer: "Assessing the effect of training on learners and the organization"
+},
+{
+    question: "Which level in the Kirkpatrick/Phillips model measures learners' reactions to training?",
+    options: ["Level 3: Behavior", "Level 1: Reaction", "Level 4: Results", "Level 5: ROI"],
+    answer: "Level 1: Reaction"
+},
+{
+    question: "Learning level evaluation (Level 2) measures:",
+    options: ["How learners applied new skills at work", "Whether training costs were recovered", "How much knowledge and skills learners gained", "The organizational impact of training"],
+    answer: "How much knowledge and skills learners gained"
+},
+{
+    question: "Which level determines whether learners applied new skills on the job?",
+    options: ["Level 3: Behavior/Application", "Level 1: Reaction", "Level 2: Learning", "Level 5: ROI"],
+    answer: "Level 3: Behavior/Application"
+},
+{
+    question: "Level 4: Results focuses on:",
+    options: ["Learners' satisfaction only", "Improvement in organizational outcomes", "The cost of conducting training", "The trainer's performance"],
+    answer: "Improvement in organizational outcomes"
+},
+{
+    question: "Return on Investment (ROI) in training refers to:",
+    options: ["Whether learners enjoyed the training", "The level of knowledge acquired", "The comparison between training benefits and costs", "Changes in employee attitudes only"],
+    answer: "The comparison between training benefits and costs"
+},
+{
+    question: "One of the important considerations in evaluation is:",
+    options: ["Avoiding the use of indicators", "Ignoring available data and resources", "Selecting clear measures that match program objectives", "Evaluating all five levels every time"],
+    answer: "Selecting clear measures that match program objectives"
+},
+{
+    question: "What is the best source to use when conducting a level I systematic meta-analysis of the literature?",
+    options: ["An electronic database", "Doctoral dissertations", "PubMed data base", "The Cochrane Statistical Methods"],
+    answer: "The Cochrane Statistical Methods"
+},
+{
+    question: "In adult female with human papilloma virus, what is the probability of getting cervical cancer? This question relates to which of the following categories:",
+    options: ["Intervention", "Diagnosis", "Frequency", "Etiology"],
+    answer: "Etiology"
+},
+{
+    question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer in immobilized patient? What is the most appropriate research design to answer this clinical question?",
+    options: ["Cross-sectional", "Cohort", "Case-control", "RCT"],
+    answer: "RCT"
+},
+{
+    question: "Are warm compresses being more effective than cold compresses in reducing pain resulting from episiotomy? What is the missed element in this clinical question?",
+    options: ["Population", "Intervention", "Outcome", "Comparison"],
+    answer: "Population"
+},
+{
+    question: "In patient with ovarian cancer, what is the probability of metastasis? This question relates to which of the following categories:",
+    options: ["Intervention", "Diagnosis", "Frequency", "Prognosis"],
+    answer: "Prognosis"
+},
+{
+    question: "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
+    options: ["Intervention", "Diagnosis", "Frequency", "Prognosis"],
+    answer: "Diagnosis"
+},
+{
+    question: "A nurse researcher wants to examine the effect of heart disease during pregnancy on mode of delivery, the best design to be utilized for this is:",
+    options: ["Cohort studies", "Case Control", "Qualitative studies", "RCT"],
+    answer: "Cohort studies"
+},
+{
+    question: "What is the incidence of postpartum hemorrhage among multiparous women? This question relates to which of the following categories:",
+    options: ["Intervention", "Diagnosis", "Frequency", "Prognosis"],
+    answer: "Frequency"
+},
+{
+    question: "In adult male with inguinal hernia, what is the increased risk of strangulation? This question relates to which of the following categories:",
+    options: ["Intervention", "Diagnosis", "Frequency", "Prognosis"],
+    answer: "Prognosis"
+},
+{
+    question: "What is the best design to study the incidence of a disease?",
+    options: ["Case study", "Case-series", "Cohort study", "Case-report"],
+    answer: "Cohort study"
+},
+{
+    question: "All the following statements are true about placebo effect EXCEPT:",
+    options: ["The measurable or observable improvement in health not attributable to actual treatment", "The effect that is attributable to the expectation that the treatment will have an effect", "The control group should receive a placebo treatment to eliminate placebo effect", "It is more common to occur in a trial where a treatment is compared with placebo"],
+    answer: "The control group should receive a placebo treatment to eliminate placebo effect"
+},
+{
+    question: "Which of the following statement reflect the meaning of measurement error?",
+    options: ["It occurs if outcomes are measured in different strategies for all subjects", "It can occur if outcome assessor knows which group the subject is in", "It reflects the way the subjects behave and report their symptoms", "It reflects the human tendency to push results in the direction that they are predicted to go"],
+    answer: "It occurs if outcomes are measured in different strategies for all subjects"
+},
+        {
+    question: "One statistical measure used to exclude that the effect of the treatment could occurred by chance is:",
+    options: ["Number needed to harm", "P value", "Number needed to treat", "Odd ratio"],
+    answer: "P value"
+},
+{
+    question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics. To do this you have to utilize which of the following:",
+    options: ["Single blinding", "Intention to treat analysis", "Random assignment", "Double blinding"],
+    answer: "Random assignment"
+},
+{
+    question: "Intention to treat analysis means that:",
+    options: ["Your attention should be given to treatment group", "Analyze only subjects who complete the treatment", "Subjects should be analyzed in the groups to which they were randomized", "Exclude subjects who has an adverse effect from treatment from analysis"],
+    answer: "Subjects should be analyzed in the groups to which they were randomized"
+},
+{
+    question: "Which of the following is true about allocation concealment?",
+    options: ["It prevents selection bias", "It maintains comparable groups", "It ensures a representative sample", "Patient/physician is blinded to the treatment allocation"],
+    answer: "It prevents selection bias"
+},
+{
+    question: "If the value of 0.05 is set as the threshold for statistical significance and the p-value of your test is 0.009, this means that:",
+    options: ["The intervention under investigation is not effective", "The researcher can accept the null hypothesis", "The result of the study is statistically significant", "The probability of the result occurring by chance is more than 95%"],
+    answer: "The result of the study is statistically significant"
+},
+{
+    question: "The method to maintain a comparable treatment and control groups is:",
+    options: ["Intention to treat analysis", "Random assignment", "Apply relevant inclusion/exclusion criteria", "Random sample"],
+    answer: "Random assignment"
+},
+{
+    question: "Which of the following statements is true about placebo effect?",
+    options: ["The measurable or observable improvement in health attributable to actual treatment", "The effect that is attributable to the expectation that the treatment will have an effect", "The control group should not receive a placebo to eliminate the placebo effect", "It is more common to occur in a trial where a treatment is compared with placebo"],
+    answer: "The effect that is attributable to the expectation that the treatment will have an effect"
+},
+{
+    question: "If the value of 0.05 is set as the threshold for statistical significance and the p-value of your test is 0.14, this means that:",
+    options: ["The researcher can reject the null hypothesis", "The result is statistically significant", "The probability that the result occurred by chance is less than 5%", "The researcher can accept the null hypothesis"],
+    answer: "The researcher can accept the null hypothesis"
+},
+{
+    question: "The following statements are true about measurement bias EXCEPT:",
+    options: ["It occurs if outcome assessor knows which group the subject is in", "It occurs if outcomes are measured in different way for subjects", "It can be avoided by double blinding approach", "It reflects the human tendency to push results in the direction that they are predicted to go"],
+    answer: "It occurs if outcomes are measured in different way for subjects"
+},
+{
+    question: "In a randomized controlled trial, the following types of biases are reduced by randomization:",
+    options: ["Ascertainment bias", "Selection bias", "Recall bias", "Publication bias"],
+    answer: "Selection bias"
+},
+{
+    question: "A researcher takes a sample of healthy individuals, and divided them into 2 groups (fatty diet group and non-fatty diet group) and relate that to the following occurrence of colon cancer in the 2 groups, the researcher utilizes which of the following study design:",
+    options: ["Case-series", "Ecological study", "Cohort study", "Cross-sectional study"],
+    answer: "Cohort study"
+},
+{
+    question: "Disadvantages of case control studies include all of the following EXCEPT:",
+    options: ["Difficulty in selecting control groups", "Risk of bias is increased", "Can not prove causality", "Not suitable for rare conditions"],
+    answer: "Not suitable for rare conditions"
+},
+{
+    question: "If a researcher wants to assess risk factors of turner syndrome, he should utilize which of the following research designs:",
+    options: ["Case Control study", "Cohort study", "Qualitative studies", "RCT"],
+    answer: "Case Control study"
+},
+{
+    question: "One advantage of Meta analysis is Precision which means:",
+    options: ["The relies on statistical formulas", "The ability to draw conclusions about how big an effect an intervention has", "The probability of detecting a true relationship between variables", "The easiness in selecting control group"],
+    answer: "The probability of detecting a true relationship between variables"
+},
+{
+    question: "To ensure that the study sample is homogenous, you should perform which of the following:",
+    options: ["Select subjects randomly", "Ensure that the study groups are large enough", "Apply intention to treat principle", "Apply relevant inclusion/exclusion criteria"],
+    answer: "Apply relevant inclusion/exclusion criteria"
+},
+{
+    question: "Are the methods used in the study correct and are the results accurate? This question refers to:",
+    options: ["External validity", "Data collection", "Internal validity", "Generalization"],
+    answer: "Internal validity"
+},
+{
+    question: "An investigator takes a group of healthy individuals and another group with skin cancer and record their sun exposure as a risk factor of skin cancer. What is the suitable type of the study design:",
+    options: ["Case-control study", "Ecological study", "Cohort study", "Cross-sectional study"],
+    answer: "Case-control study"
+},
+{
+    question: "All of the following are considered threats to Internal Validity EXCEPT:",
+    options: ["Selection bias effects", "Maturation effects", "Biased outcome assessment", "Compliance with treatment protocol"],
+    answer: "Compliance with treatment protocol"
+},
+{
+    question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a more strong fashion than the smaller samples, the following term is applied:",
+    options: ["Prospective study", "Case-control study", "Cohort study", "Meta-analysis"],
+    answer: "Meta-analysis"
+},
+{
+    question: "All of the following are means of controlling extraneous variables EXCEPT:",
+    options: ["Use of a homogeneous sample", "Use of consistent data collection procedures", "Maturation effect", "Manipulation of the independent variable"],
+    answer: "Maturation effect"
+},
+        {
+    question: "While searching electronic data bases, if you typed 'diet AND weight' your search result will contain:",
+    options: ["Articles with both the word diet and the word weight", "Articles with either the word diet or the word weight", "Articles with the word diet but not the word weight", "Articles with the word weight but not the word diet"],
+    answer: "Articles with both the word diet and the word weight"
+},
+{
+    question: "To increase sensitivity of your search result you should do which of the following:",
+    options: ["Use Boolean OR", "Use more specific headings", "Use Boolean AND", "Limit the search by year of publication"],
+    answer: "Use Boolean OR"
+},
+{
+    question: "To increase specificity of your search result you should do which of the following:",
+    options: ["Use Boolean OR", "Use a broader term in the thesaurus", "Use Boolean AND", "Use truncation and wildcards"],
+    answer: "Use Boolean AND"
+},
+{
+    question: "What is the best source to use when searching for the highest level of evidence?",
+    options: ["Pubmed database", "Cochrane library", "Doctoral dissertations", "An electronic database"],
+    answer: "Cochrane library"
+},
+{
+    question: "Which among the following is the most important characteristic of a sample?",
+    options: ["Appropriate number", "Location", "Representativeness", "Randomization"],
+    answer: "Representativeness"
+},
+{
+    question: "While searching electronic data bases for evidence, if you typed 'cancer OR death' your search result will contain:",
+    options: ["Articles with both the word death and the word cancer", "Articles with either the word death or the word cancer", "Articles with the word death but not the word cancer", "Articles with the word cancer but not the word death"],
+    answer: "Articles with either the word death or the word cancer"
+},
+{
+    question: "During the first step of evidence-based practice (EBP), development of a clinical question:",
+    options: ["Must follow the sequence of PICO", "Does not allow for identification of key words", "Must contain all of the PICO elements", "Does not have to follow the sequence of PICO"],
+    answer: "Does not have to follow the sequence of PICO"
+},
+{
+    question: "The first step in evidence-based practice is to ask a clinical question. In doing so, the nurse needs to realize that the question:",
+    options: ["Is more important than its format", "Will lead you to hundreds of articles that must be read", "May be easier if in PICO format", "May be more useful the more general it is"],
+    answer: "May be easier if in PICO format"
+},
+{
+    question: "Which of the following statement reflect the meaning of measurement bias?",
+    options: ["It occurs if outcome assessor knows which group the subject is in", "It occurs if outcomes are measured in different strategies for all subjects", "It can be avoided by single blinding approach", "It reflects the human tendency to push results in the direction that they are predicted to go"],
+    answer: "It occurs if outcome assessor knows which group the subject is in"
+},
+{
+    question: "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
+    options: ["A guide for nurses in making clinical decisions", "Easily attained at the bedside", "Based on the latest textbook information", "Always right for all situations"],
+    answer: "A guide for nurses in making clinical decisions"
+},
 {
     question: "The description is framed as an answerable question is...",
     options: [
@@ -2152,6 +2922,11 @@ evidenceBasedPractice: {
     options: ["True", "False"],
     answer: "True"
 },
+        {
+    question: "PICOT formatted questions address the patient population, issue of Interest or intervention, comparison group, outcome, and time frame:",
+    options: ["True", "False"],
+    answer: "True"
+},
 {
     question: "The PICOT format helps nurses ask clinical questions that save time and improve search relevance.",
     options: ["True", "False"],
@@ -2167,6 +2942,281 @@ evidenceBasedPractice: {
     options: ["True", "False"],
     answer: "False"
 },  
+        {
+    question: "Initiation of a special evidence based practice team promote a culture of EBP",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Internal evidence generated from outcomes management projects",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Voluminous amount of information in professional journals constraints the evidence basednursing practice.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Evidence based practice result in better outcomes.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Systematic reviews include all methodologically sound studies with the same research question",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Validity is the resuits that are close to the truth.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Reliability is the intervention work or not and clinicians expect similar results!",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "A well formulated questions help in suggest a high-valid research strategies.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "finding a mentor is beneficial for research process",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Evaluation is the final step of dissemination plan of evidence-based practices",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "One of the greatest challenges facing implementation of EBP is lack of knowledge on use of evidence-based practices",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Evidence is the process of systematically examining research to judge its validity, reliability, and relevance to a particular context.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "PubMed is a search service of the National Library of Medicine",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "EBP keep practice current and not relevant",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Search for the best evidence means consistently questioning attitudes toward practice",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "How to convey the research outcomes is meaning evaluation of evidence-based practice.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Research question is one of the components of a dissemination plan",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Written presentation is an important method of disseminating evidence",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "One of the publishing research options is writing in unknown websites.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "A problem statement does not identify what problem is addressed in the study",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "When searching for research evidence, limiting to full text articles is standard practice and should be recommended as it is time and resource efficient",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Disseminating evidence in nursing is meaning analysis of the evidence-based practices",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "External evidence is typically generated through practice initiatives, such as quality improvement projects for improving clinical care in the setting",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hierarchy of evidence is generally not applied in qualitative research. This is because qualitative research is free of bias and therefore does not impact the internal validity of the research",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Demonstrating an evidence-practice gap is the vision for evidence-based practice",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "One of the purposes of evidence based practice is to ensure the patient gets a cookbook approach to their management as means ensuring a safe and quality health care quality",
+    options: ["True", "False"],
+    answer: "False"
+},
+        {
+    question: "A problem-solving strategy in the delivery of healthcare that combines the best available information from patient care and research with the doctor's expertise and the patient's preferences and values is Evidence-based practice (EBP)",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Contextual inquiries usually do not have a therapeutic end goal in mind; instead, they are conducted to gather specific information",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "The inquiries in the front seek generic information to support clinical judgments or actions",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Most usually categorized into one of four groups concerns clinical care: etiology, diagnosis, treatment, and perspective",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Questions of PICOT include information on the patient population, a topic of interest or a suggested course of action, a comparison group, an outcome, and a time range",
+    options: ["True", "False"],
+    answer: "True"
+},
+        {
+    question: "Identify \"triggers\", which can be either problem focused or knowledge focused. These can be the important questions that arise from current practices. With knowledge focus, nurses can question a current practice due to shared scientific knowledge.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Clinical application is how nurses figure out the importance of the question identified and the relevance by using the EBP process.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Forming a team is possible once agreeance occurs. The team is assembled to create, do, and evaluate the change. It is a multi-disciplinary functioning team with various skill sets and networks.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "PICOT formatted questions address the patient population (P), issue of interest or intervention (I), comparison group (C), and time frame (T).",
+    options: ["True", "False"],
+    answer: "False"
+},
+        {
+    question: "Evidence-based practice (EBP) is a problem-solving approach to the delivery of health care that integrates the best evidence from studies and patient care data with clinician expertise and patient preferences and values.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Background questions ask for specific knowledge and do not normally arise from the need to make a clinical decision.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Foreground questions ask for general knowledge to inform clinical decisions or actions.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Clinical questions typically fall into one of four main categories: Etiology, diagnosis, therapy and prognosis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "PICOT formatted questions address the patient population, issue of interest or intervention, comparison group, outcome, and time frame.",
+    options: ["True", "False"],
+    answer: "True"
+},
+        {
+    question: "The PICO format is used to develop a clinical research question before starting research.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Using the Boolean operator \"AND\" between search terms increases the specificity of your results.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The operator \"NOT\" is used to exclude a word from your search results.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "A Case Report provides evidence from multiple patients compared to a control group.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "A Systematic Review identifies and assesses current evidence on a topic using systematic, pre-defined methods.",
+    options: ["True", "False"],
+    answer: "True"
+},
+        {
+    question: "Evidence-based nursing relies on combining clinical expertise with the best available research",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The PICOT format helps nurses ask clinical questions that save time and improve search relevance",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Level VII evidence represents the strongest level of evidence in EBP",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Critical appraisal of evidence includes assessing validity, reliability, and applicability",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Systematic reviews and meta-analyses are considered the weakest types of evidence",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Evaluating outcome is an optional step in the evidence-based practice process",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Informed consent must be obtained before a procedure and after explaining potential risks.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The wildcard is used to search for different word stems and word endings",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Truncation is used to identify alternative spellings of the same word",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "It is more accurate to use thesaurus index terms than free text vocabulary when searching for evidence",
+    options: ["True", "False"],
+    answer: "True"
+},
         {
             question: "Systematic reviews and meta-analyses are considered the weakest types of evidence.",
             options: ["True", "False"],
