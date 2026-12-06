@@ -2,7 +2,157 @@ const questionBank = {
     pediatricNursing: { mcq: [], tf: [] },
     pediatricMedicine: { mcq: [], tf: [] },
     pediatricSurgery: { mcq: [], tf: [] },
-    evidenceBasedPractice: { mcq: [], tf: [] },
+    
+
+evidenceBasedPractice: {
+    mcq: [
+        {
+            question: "What is the main purpose of research?",
+            options: [
+                "To entertain readers",
+                "To explore and explain phenomena",
+                "To create fictional stories",
+                "To ignore evidence"
+            ],
+            answer: "To explore and explain phenomena"
+        },
+        {
+            question: "Which of the following is a characteristic of research?",
+            options: [
+                "Subjective and biased",
+                "Unorganized",
+                "Based on evidence",
+                "Non-replicable"
+            ],
+            answer: "Based on evidence"
+        },
+        {
+            question: "Which step comes first in the research process?",
+            options: [
+                "Data collection",
+                "Identify the problem",
+                "Report writing",
+                "Data analysis"
+            ],
+            answer: "Identify the problem"
+        },
+        {
+            question: "Basic research mainly aims to:",
+            options: [
+                "Solve immediate practical problems",
+                "Expand general knowledge",
+                "Treat patients directly",
+                "Summarize textbooks"
+            ],
+            answer: "Expand general knowledge"
+        },
+        
+{
+    question: "What is the main purpose of research?",
+    options: [
+        "To create fictional stories",
+        "To explore and explain phenomena",
+        "To ignore evidence",
+        "To entertain readers"
+    ],
+    answer: "To explore and explain phenomena"
+},
+{
+    question: "Which of the following is a characteristic of research?",
+    options: [
+        "Based on evidence",
+        "Unorganized",
+        "Subjective and biased",
+        "Non-replicable"
+    ],
+    answer: "Based on evidence"
+},
+{
+    question: "Which step comes first in the research process?",
+    options: [
+        "Identify the problem",
+        "Report writing",
+        "Data collection",
+        "Data analysis"
+    ],
+    answer: "Identify the problem"
+},
+{
+    question: "Basic research mainly aims to:",
+    options: [
+        "Treat patients directly",
+        "Expand general knowledge",
+        "Summarize textbooks",
+        "Solve immediate practical problems"
+    ],
+    answer: "Expand general knowledge"
+},
+{
+    question: "Quantitative research deals mainly with:",
+    options: [
+        "Drawings and images",
+        "Personal experiences",
+        "Open-ended observations",
+        "Numerical data"
+    ],
+    answer: "Numerical data"
+},
+{
+    question: "Applied research is used to:",
+    options: [
+        "Solve practical problems",
+        "Entertain participants",
+        "Write novels",
+        "Predict imaginary events"
+    ],
+    answer: "Solve practical problems"
+},
+        
+        {
+            question: "Quantitative research deals mainly with:",
+            options: [
+                "Personal experiences",
+                "Open-ended observations",
+                "Numerical data",
+                "Drawings and images"
+            ],
+            answer: "Numerical data"
+        },
+        {
+            question: "Applied research is used to:",
+            options: [
+                "Entertain participants",
+                "Write novels",
+                "Predict imaginary events",
+                "Solve practical problems"
+            ],
+            answer: "Solve practical problems"
+        }
+    ],
+
+    tf: [
+        {
+            question: "Evidence-based nursing relies on combining clinical expertise with the best available research.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "The PICOT format helps nurses ask clinical questions that save time and improve search relevance.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Level VII evidence represents the strongest level of evidence in EBP.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Systematic reviews and meta-analyses are considered the weakest types of evidence.",
+            options: ["True", "False"],
+            answer: "False"
+        }
+    ]
+},
     pediatricSpecialNeeds: {
     mcq: [
         {
