@@ -65,6 +65,7 @@ function hideAllScreens() {
 function showDepartments() {
     hideAllScreens();
     document.getElementById("department-screen").classList.remove("hidden");
+    saveProgress("department-screen");
 }
 
 function showSubjects(departmentKey) {
@@ -87,6 +88,8 @@ function showSubjects(departmentKey) {
     });
 
     document.getElementById("subject-screen").classList.remove("hidden");
+
+    saveProgress("subject-screen");
 }
 
 function selectSubject(subjectKey, subjectName) {
@@ -96,6 +99,8 @@ function selectSubject(subjectKey, subjectName) {
 
     hideAllScreens();
     document.getElementById("mode-screen").classList.remove("hidden");
+
+    saveProgress("mode");
 }
 
 function buildQuestionList() {
@@ -427,6 +432,8 @@ function restartQuiz() {
 function goBack(screenId) {
     hideAllScreens();
     document.getElementById(screenId).classList.remove("hidden");
+
+    saveProgress(screenId);
 }
 
 function goHome() {
@@ -455,9 +462,28 @@ function restoreProgress() {
         selectedDepartment = progress.department;
         selectedSubject = progress.subject;
         selectedMode = progress.mode;
-        currentIndex = progress.index;
+        currentIndex = progress.index || 0;
+        score = progress.score || 0;
 
-        // Restore the mode screen after exiting the quiz
+        // Restore the departments screen
+        if (progress.screen === "department-screen") {
+            hideAllScreens();
+            document.getElementById("department-screen").classList.remove("hidden");
+            return;
+        }
+
+        // Restore the subjects screen
+        if (progress.screen === "subject-screen") {
+            if (!departments[selectedDepartment]) {
+                clearProgress();
+                return;
+            }
+
+            showSubjects(selectedDepartment);
+            return;
+        }
+
+        // Restore the mode selection screen
         if (progress.screen === "mode") {
             const department = departments[selectedDepartment];
 
@@ -474,62 +500,61 @@ function restoreProgress() {
                 subject.name;
 
             hideAllScreens();
-
             document.getElementById("mode-screen").classList.remove("hidden");
-
             return;
         }
 
-        currentQuestions = buildQuestionList();
+        // Restore quiz questions or results
+        if (progress.screen === "quiz" || progress.screen === "result") {
+            currentQuestions = buildQuestionList();
 
-        if (currentQuestions.length === 0) {
-            clearProgress();
+            if (currentQuestions.length === 0) {
+                clearProgress();
+                return;
+            }
+
+            if (currentIndex < 0 || currentIndex >= currentQuestions.length) {
+                clearProgress();
+                return;
+            }
+
+            userAnswers = progress.userAnswers ||
+                new Array(currentQuestions.length).fill(null);
+
+            answeredQuestions = progress.answeredQuestions ||
+                new Array(currentQuestions.length).fill(false);
+
+            if (!progress.userAnswers && progress.answered) {
+                userAnswers[currentIndex] = progress.selectedAnswerIndex;
+                answeredQuestions[currentIndex] = true;
+            }
+
+            if (userAnswers.length !== currentQuestions.length) {
+                userAnswers = new Array(currentQuestions.length).fill(null);
+            }
+
+            if (answeredQuestions.length !== currentQuestions.length) {
+                answeredQuestions = new Array(currentQuestions.length).fill(false);
+            }
+
+            examSubmitted =
+                progress.examSubmitted || progress.screen === "result";
+
+            calculateScore();
+
+            if (examSubmitted) {
+                showResults();
+                return;
+            }
+
+            hideAllScreens();
+            document.getElementById("quiz-screen").classList.remove("hidden");
+            showQuestion();
             return;
         }
-
-        if (currentIndex < 0 || currentIndex >= currentQuestions.length) {
-            clearProgress();
-            return;
-        }
-
-        userAnswers = progress.userAnswers ||
-            new Array(currentQuestions.length).fill(null);
-
-        answeredQuestions = progress.answeredQuestions ||
-            new Array(currentQuestions.length).fill(false);
-
-        // Compatibility with the previous saved format
-        if (!progress.userAnswers && progress.answered) {
-            userAnswers[currentIndex] = progress.selectedAnswerIndex;
-            answeredQuestions[currentIndex] = true;
-        }
-
-        // Ensure saved arrays match the question count
-        if (userAnswers.length !== currentQuestions.length) {
-            userAnswers = new Array(currentQuestions.length).fill(null);
-        }
-
-        if (answeredQuestions.length !== currentQuestions.length) {
-            answeredQuestions = new Array(currentQuestions.length).fill(false);
-        }
-
-        examSubmitted = progress.examSubmitted || progress.screen === "result";
-
-        calculateScore();
-
-        if (examSubmitted) {
-            showResults();
-            return;
-        }
-
-        hideAllScreens();
-
-        document.getElementById("quiz-screen").classList.remove("hidden");
-
-        showQuestion();
 
     } catch (error) {
-        console.error("Could not restore quiz:", error);
+        console.error("Could not restore progress:", error);
         clearProgress();
     }
 }
