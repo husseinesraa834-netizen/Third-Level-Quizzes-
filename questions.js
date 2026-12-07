@@ -1,6 +1,332 @@
 const questionBank = {
     pediatricNursing: { mcq: [], tf: [] },
-    pediatricMedicine: { mcq: [], tf: [] },
+    pediatricMedicine: {
+    mcq: [
+        {
+            question: "What is the cut-off point (duration) used to distinguish acute diarrhea from persistent diarrhea?",
+            options: [
+                "Fewer than 7 days",
+                "Fewer than 14 days",
+                "More than 30 days",
+                "More than 60 days"
+            ],
+            answer: "Fewer than 14 days",
+        },
+        {
+            question: "What duration defines chronic diarrhea?",
+            options: [
+                "More than 3 days",
+                "More than 7 days",
+                "More than 14 days",
+                "More than 1 month (over 30 days)"
+            ],
+            answer: "More than 1 month (over 30 days)",
+        },
+        {
+            question: "Gastroenteritis is diarrhea caused by which of the following?",
+            options: [
+                "Infectious etiology",
+                "Excessive sugar intake alone",
+                "Overfeeding alone",
+                "Laxative use alone"
+            ],
+            answer: "Infectious etiology",
+        },
+        {
+            question: "Are there non-infectious causes of diarrhea?",
+            options: [
+                "Yes, non-infectious causes exist alongside infectious causes",
+                "No, all diarrhea is caused by infection",
+                "No, only viruses cause diarrhea",
+                "No, only bacteria cause diarrhea"
+            ],
+            answer: "Yes, non-infectious causes exist alongside infectious causes",
+        },
+        {
+            question: "What is diarrhea caused by an infectious etiology called?",
+            options: [
+                "Gastroenteritis",
+                "Constipation",
+                "Appendicitis",
+                "Gastritis"
+            ],
+            answer: "Gastroenteritis",
+        },
+        {
+            question: "What does the term \"gastroenteritis\" literally mean?",
+            options: [
+                "Inflammation of the stomach and intestines",
+                "Inflammation of the kidneys and bladder",
+                "Inflammation of the lungs and bronchi",
+                "Inflammation of the liver and spleen"
+            ],
+            answer: "Inflammation of the stomach and intestines",
+        },
+        {
+            question: "Most cases of infectious gastroenteritis are caused by what type of pathogen?",
+            options: [
+                "Microorganisms (such as viruses, bacteria, or parasites)",
+                "Heavy metals",
+                "Radiation",
+                "Autoantibodies"
+            ],
+            answer: "Microorganisms (such as viruses, bacteria, or parasites)",
+        },
+        {
+            question: "An infection located outside the gastrointestinal tract that is associated with diarrhea is called:",
+            options: [
+                "Parenteral (extra-intestinal) infection",
+                "Enteral infection",
+                "Intraluminal infection",
+                "Mucosal infection"
+            ],
+            answer: "Parenteral (extra-intestinal) infection",
+        },
+        {
+            question: "Which term refers to the gastrointestinal tract, such as feeding directly into the gut?",
+            options: [
+                "Enteral",
+                "Parenteral",
+                "Intravenous",
+                "Subcutaneous"
+            ],
+            answer: "Enteral",
+        },
+        {
+            question: "What is the most common cause of acute gastroenteritis in children (frequently tested in MCQs)?",
+            options: [
+                "Rotavirus",
+                "Mycobacterium tuberculosis",
+                "Plasmodium falciparum",
+                "Candida albicans"
+            ],
+            answer: "Rotavirus",
+        },
+        {
+            question: "Which of the following is the leading cause of viral gastroenteritis in infants and young children?",
+            options: [
+                "Rotavirus",
+                "Hepatitis A virus",
+                "Rabies virus",
+                "Measles virus"
+            ],
+            answer: "Rotavirus",
+        },
+        {
+            question: "What is the defining clinical feature of dysentery?",
+            options: [
+                "Blood in stool",
+                "Dry cough",
+                "Jaundice",
+                "Rash on the palms"
+            ],
+            answer: "Blood in stool",
+        },
+        {
+            question: "What does the term \"tenesmus\" refer to?",
+            options: [
+                "A persistent sense of incomplete evacuation (feeling the need to defecate)",
+                "Sudden loss of vision",
+                "Hearing loss",
+                "Joint swelling"
+            ],
+            answer: "A persistent sense of incomplete evacuation (feeling the need to defecate)",
+        },
+        {
+            question: "Blood in stool in dysentery primarily points toward affection of which part of the gastrointestinal tract?",
+            options: [
+                "Large gut (colon)",
+                "Esophagus",
+                "Gallbladder",
+                "Pancreas"
+            ],
+            answer: "Large gut (colon)",
+        },
+        {
+            question: "Why does secretory diarrhea often not stop immediately even when a patient stops eating for a day?",
+            options: [
+                "Secretory mechanisms drive fluid and electrolyte loss into the lumen independent of recent food intake",
+                "Because the stomach stops producing acid",
+                "Because the liver stops making bile",
+                "Because the kidneys stop filtering urine"
+            ],
+            answer: "Secretory mechanisms drive fluid and electrolyte loss into the lumen independent of recent food intake",
+        },
+        {
+            question: "How does the luminal surface of the small intestine appear?",
+            options: [
+                "Covered with finger-like projections (villi) to increase surface area for absorption",
+                "Completely flat and smooth like a table",
+                "Lined with squamous keratinized skin",
+                "Filled with bone marrow"
+            ],
+            answer: "Covered with finger-like projections (villi) to increase surface area for absorption",
+        },
+        {
+            question: "What is the first food a newborn infant typically receives in life?",
+            options: [
+                "Milk",
+                "Solid meat",
+                "Fried potatoes",
+                "Coffee"
+            ],
+            answer: "Milk",
+        },
+        {
+            question: "Why can persistent or post-enteritis diarrhea fail to improve until lactose-free milk is given?",
+            options: [
+                "Temporary lactase deficiency leads to unabsorbed lactose drawing water into the gut and fermenting",
+                "Because whole milk is toxic to the kidneys",
+                "Because lactose causes bone fractures",
+                "Because milk blocks airway passage"
+            ],
+            answer: "Temporary lactase deficiency leads to unabsorbed lactose drawing water into the gut and fermenting",
+        },
+        {
+            question: "When does the body's acid-base balance shift toward acidosis?",
+            options: [
+                "When acids increase or bases (alkalis) decrease relative to each other",
+                "Only when blood pressure is high",
+                "Only during sleep",
+                "Only when body temperature is normal"
+            ],
+            answer: "When acids increase or bases (alkalis) decrease relative to each other",
+        },
+        {
+            question: "Which well-known alkali is commonly discussed in relation to correcting metabolic acidosis?",
+            options: [
+                "Sodium bicarbonate",
+                "Hydrochloric acid",
+                "Sulfuric acid",
+                "Acetic acid"
+            ],
+            answer: "Sodium bicarbonate",
+        },
+        {
+            question: "Does the body still require energy (calories) during illness with vomiting or diarrhea?",
+            options: [
+                "Yes, basal metabolic processes such as heart beating, breathing, and thermoregulation continue to require energy",
+                "No, energy needs drop to zero during illness",
+                "Only when running a marathon",
+                "Only during winter"
+            ],
+            answer: "Yes, basal metabolic processes such as heart beating, breathing, and thermoregulation continue to require energy",
+        },
+        {
+            question: "Which breathing pattern can be seen in patients with metabolic acidosis?",
+            options: [
+                "Rapid, deep breathing (such as Kussmaul / air hunger breathing)",
+                "Complete absence of breathing",
+                "Slow shallow sighs only during sleep",
+                "Hiccups alone"
+            ],
+            answer: "Rapid, deep breathing (such as Kussmaul / air hunger breathing)",
+        },
+        {
+            question: "Is potassium present in muscles?",
+            options: [
+                "Yes, potassium is essential in muscle tissues (skeletal, smooth, and cardiac)",
+                "No, potassium is absent from all muscles",
+                "Only in fingernails",
+                "Only in hair"
+            ],
+            answer: "Yes, potassium is essential in muscle tissues (skeletal, smooth, and cardiac)",
+        },
+        {
+            question: "Significant hypokalemia causing muscle weakness in the abdominal wall and gut can lead to which abdominal finding?",
+            options: [
+                "Abdominal distension",
+                "Splenomegaly",
+                "Hepatomegaly",
+                "Caput medusae"
+            ],
+            answer: "Abdominal distension",
+        },
+        {
+            question: "What can cause a child to present with fixed staring gaze, convulsive movements/stiffness, and cyanosis during severe electrolyte/acid-base disturbances?",
+            options: [
+                "Tetany / neuromuscular irritability (e.g., related to hypocalcemia or alkalosis/electrolyte shifts) and respiratory compromise",
+                "Normal healthy growth",
+                "Sunburn",
+                "Earwax buildup"
+            ],
+            answer: "Tetany / neuromuscular irritability (e.g., related to hypocalcemia or alkalosis/electrolyte shifts) and respiratory compromise",
+        },
+        {
+            question: "What is typically observed on the tongue/oral mucosa in hypertonic (hypernatremic) dehydration?",
+            options: [
+                "Dry (\"woody\"/parched) tongue with reduced saliva",
+                "Excessively wet and drooling tongue",
+                "Blue-black discoloration from ink",
+                "Swollen bleeding gums only"
+            ],
+            answer: "Dry (\"woody\"/parched) tongue with reduced saliva",
+        }
+    ],
+
+    tf: [
+        {
+            question: "Acute diarrhea is defined as diarrhea lasting fewer than 14 days.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Persistent diarrhea lasts more than 14 days.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Chronic diarrhea is generally defined as lasting more than one month.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Gastroenteritis always refers strictly to non-infectious diarrhea.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Rotavirus is a major viral cause of acute gastroenteritis in children.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Dysentery is characterized by the presence of blood in the stool.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Tenesmus means a feeling of incomplete evacuation or urgency to pass stool.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Lactose intolerance after gut injury can contribute to ongoing diarrhea if lactose is not reduced or removed.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Sodium bicarbonate is an acidic compound.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Hypokalemia can cause muscle weakness leading to abdominal distension.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "In hypertonic dehydration, the tongue tends to be dry rather than overly moist.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Administering alkaline bicarbonate rapidly without attention to calcium/electrolytes can be associated with neuromuscular excitability/tetany in susceptible patients.",
+            options: ["True", "False"],
+            answer: "True",
+        }
+    ]
+},
     pediatricSurgery: {
     mcq: [
         {
