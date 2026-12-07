@@ -1,9 +1,1997 @@
 const questionBank = {
     pediatricNursing: { mcq: [], tf: [] },
     pediatricMedicine: { mcq: [], tf: [] },
-    pediatricSurgery: { mcq: [], tf: [] },
-    
-
+    pediatricSurgery: {
+    mcq: [
+        {
+            question: "Polyhydramnios is frequently observed in all of the following conditions except:",
+            options: ["Esophageal atresia.", "Duodenal atresia.", "Pyloric atresia.", "Hirschsprung's disease.", "Congenital diaphragmatic hernia."],
+            answer: "Hirschsprung's disease.",
+        },
+        {
+            question: "Which of the following statements about Hirschsprung's disease is WRONG?",
+            options: ["There are no ganglion cells seen in Auerbach's plexus.", "There is an increased incidence of Down syndrome.", "It is more common in girls.", "It may be associated with enterocolitis.", "It may involve the small intestine."],
+            answer: "It is more common in girls.",
+        },
+        {
+            question: "Which of the following statements is WRONG about infants with gastroschisis?",
+            options: ["It is associated with malrotation.", "There is a high incidence of associated anomalies.", "There is prolonged adynamic ileus following repair.", "It is complicated by intestinal atresia in 10% to 12% of cases."],
+            answer: "There is a high incidence of associated anomalies.",
+        },
+        {
+            question: "In neonates with congenital diaphragmatic hernia, which of the following statements is true?",
+            options: ["The defect is more common on the right side.", "Survival is significantly improved by administration of pulmonary vasodilators.", "An oxygen index of 20 is an indication for extracorporeal membrane oxygenation (ECMO).", "Oligohydramnios is a frequent occurrence.", "Mortality is the result of pulmonary hypoplasia."],
+            answer: "Mortality is the result of pulmonary hypoplasia.",
+        },
+        {
+            question: "In neonates with necrotizing enterocolitis, which of the following findings is an indication of significant bowel ischemia?",
+            options: ["Increased gastric residuals.", "Septic shock.", "Cardiac failure due to a patent ductus arteriosus.", "Elevated platelet count.", "Erythema of the abdominal wall."],
+            answer: "Erythema of the abdominal wall.",
+        },
+        {
+            question: "In infants with duodenal atresia all the following statements are true except:",
+            options: ["There is an increased incidence of Down syndrome.", "Duodenal atresia can be detected by prenatal ultrasound examination.", "It may occur in infants with situs inversus, malrotation, annular pancreas, and anterior portal vein.", "It is best treated by gastroenterostomy.", "There is a high incidence of associated cardiac defects."],
+            answer: "It is best treated by gastroenterostomy.",
+        },
+        {
+            question: "A 2.8-kg. neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter fail because the catheter coils in the back of the throat. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. The most likely diagnosis is:",
+            options: ["Proximal esophageal atresia without a fistula.", "Proximal esophageal atresia with a distal tracheoesophageal (TE) fistula.", "\"H-type\" TE fistula.", "Esophageal atresia with both proximal and distal TE fistula.", "Congenital esophageal stricture."],
+            answer: "Proximal esophageal atresia without a fistula.",
+        },
+        {
+            question: "Neonates with NEC may demonstrate all of the following findings on abdominal films except:",
+            options: ["Pneumatosis intestinalis.", "Portal vein air.", "Pneumoperitoneum.", "Colovesical fistula.", "Fixed and thickened bowel loops."],
+            answer: "Colovesical fistula.",
+        },
+        {
+            question: "The most common type of congenital diaphragmatic hernia is caused by:",
+            options: ["A defect in the central tendon.", "Eventration of the diaphragm in the fetus.", "A defect through the space of Larrey.", "An abnormally wide esophageal hiatus.", "A defect through the pleuroperitoneal fold."],
+            answer: "A defect through the pleuroperitoneal fold.",
+        },
+        {
+            question: "Suppurative cervical lymphadenitis in a 3-year-old child is commonly related to which of the following organisms?",
+            options: ["Staphylococcus aureus", "Atypical mycobacterial organisms", "Lymphoma with secondary pyogenic organisms", "Cat scratch"],
+            answer: "Staphylococcus aureus",
+        },
+        {
+            question: "Branchial cleft remnants most often present with which of the following clinical problems?",
+            options: ["Infection", "Airway obstruction", "Hemorrhage", "Malignant degeneration", "Pain"],
+            answer: "Infection",
+        },
+        {
+            question: "Proximity to which of the following structures places it at risk during surgical excision of a second branchial cleft remnant?",
+            options: ["Internal carotid artery", "External carotid artery", "Hypoglossal nerve", "All of the above", "None of the above"],
+            answer: "All of the above",
+        },
+        {
+            question: "Which of the following is most common after primary esophagostomy for esophageal atresia with a distal tracheoesophageal fistula?",
+            options: ["Anastomotic leak", "Esophageal stricture", "Recurrent tracheoesophageal fistula", "Gastroesophageal reflux", "Tracheomalacia requiring aortopexy"],
+            answer: "Gastroesophageal reflux",
+        },
+        {
+            question: "The operative procedure of choice for managing the most common type of choledochal cyst is which of the following?",
+            options: ["Cyst gastrostomy", "Cyst jejunostomy", "Excision with Roux-en-Y hepaticojejunostomy", "Transduodenal marsupialization", "Endoscopic sphincterotomy"],
+            answer: "Excision with Roux-en-Y hepaticojejunostomy",
+        },
+        {
+            question: "Which of the following is the most common liver tumor of childhood?",
+            options: ["Hemangioma and hemangioendothelioma", "Hepatoblastoma", "Hepatocellular carcinoma", "Mesenchymal hamaratoma"],
+            answer: "Hepatoblastoma",
+        },
+                {
+            question: "The most common cause of acute pancreatitis in childhood is which of the following?",
+            options: ["Pancreas divisum", "Cholelithiasis", "Trauma", "Valproic acid", "Annular pancreas"],
+            answer: "Trauma",
+        },
+        {
+            question: "Which of the following statements regarding gastroschisis are true?",
+            options: ["Primary fascial closure can be achieved in only about 25% of these infants", "These infants have an incidence of approximately 40% to 50% of associated anomalies", "Overall survival is approximately 80% to 90%", "When the diagnosis is known prenatally, planned cesarean section is the safest method of delivery"],
+            answer: "Overall survival is approximately 80% to 90%",
+        },
+        {
+            question: "At what age is surgical orchiopexy recommended for a child with a unilateral undescended testis?",
+            options: ["Promptly upon discovery, regardless of age", "1 year", "5 to 6 years", "Any time prior to puberty"],
+            answer: "1 year",
+        },
+        {
+            question: "The medical indications for circumcision include all the following except......",
+            options: ["Infants with a history of urinary tract infection", "Hypospadias", "Phimosis", "Vesicoureteral reflux"],
+            answer: "Hypospadias",
+        },
+        {
+            question: "The most common form of esophageal atresia (EA) is:",
+            options: ["Pure EA (no fistula)", "Pure TEF (no atresia)", "EA with distal tracheoesophageal fistula", "EA with proximal tracheoesophageal fistula"],
+            answer: "EA with distal tracheoesophageal fistula",
+        },
+        {
+            question: "A \"double bubble\" on an abdominal radiograph in an infant is characteristic of:",
+            options: ["Duodenal atresia", "Jejunal atresia", "Meconium ileus", "Pyloric stenosis"],
+            answer: "Duodenal atresia",
+        },
+        {
+            question: "The defect in gastroschisis is:",
+            options: ["To the left of the umbilicus", "To the right of the umbilicus", "Through the umbilicus", "Superior to the umbilicus"],
+            answer: "To the right of the umbilicus",
+        },
+        {
+            question: "The most common branchial cleft fistula originates from the:",
+            options: ["First branchial cleft", "Second branchial cleft", "Third branchial cleft", "Fourth branchial cleft"],
+            answer: "Second branchial cleft",
+        },
+        {
+            question: "An infant is referred to your clinic for evaluation of a neck mass. On physical examination, the patient has a left lateral neck mass with his head rotated to the opposite side. Which of the following is the most likely diagnosis?",
+            options: ["Thyroglossal duct cyst", "Torticollis", "Thymic cyst", "Lymphatic malformation"],
+            answer: "Torticollis",
+        },
+        {
+            question: "Umbilical hernia in a child - indication for surgery is/are:",
+            options: ["Failure to disappear by 3 years", ">2 cm size", "Symptomatic", "All of the above"],
+            answer: "All of the above",
+        },
+        {
+            question: "Most common type of hernia in females is:",
+            options: ["Direct inguinal hernia", "Indirect inguinal hernia", "Femoral hernia", "Umbilical hernia"],
+            answer: "Indirect inguinal hernia",
+        },
+        {
+            question: "For differentiating inguinal hernia and femoral hernia the landmark will be:",
+            options: ["Pubic symphysis", "Femoral artery", "Inferior epigastric level", "Pubic tubercle"],
+            answer: "Pubic tubercle",
+        },
+        {
+            question: "The treatment of choice for inguinal hernia in infants is:",
+            options: ["Herniotomy", "Herniorrhaphy", "Truss", "Hernioplasty"],
+            answer: "Herniotomy",
+        },
+        {
+            question: "The most common type of congenital diaphragmatic hernia is caused by:",
+            options: ["A defect in the central tendon.", "Eventration of the diaphragm in the fetus.", "A defect through the space of Larrey.", "A defect through the pleuroperitoneal fold."],
+            answer: "A defect through the pleuroperitoneal fold.",
+        },
+        {
+            question: "True about congenital hypertrophic pyloric stenosis (CHPS) is:",
+            options: ["Usually Presents at birth", "Produces non bilious vomiting", "Common in female children", "Causes hypochloremic metabolic acidosis"],
+            answer: "Produces non bilious vomiting",
+        },
+                {
+            question: "Most common site of thyroglossal cyst:",
+            options: ["Suprahyoid", "Hyoid", "Subhyoid", "Intra-thyroid"],
+            answer: "Suprahyoid",
+        },
+        {
+            question: "Which of the following investigation is used to confirm anorchia?",
+            options: ["PET", "MRI", "Laparoscopy", "USG"],
+            answer: "Laparoscopy",
+        },
+        {
+            question: "Stephen Fowler surgery is done for:",
+            options: ["Ectopic testis", "Intra-abdominal Undescended testis", "Hypospadias", "Intra-inguinal Undescended testis"],
+            answer: "Intra-abdominal Undescended testis",
+        },
+        {
+            question: "Most common site of ectopic testis:",
+            options: ["Superficial inguinal pouch", "Root of penis", "Femoral triangle", "Perineum"],
+            answer: "Perineum",
+        },
+        {
+            question: "A male newborn with history of maternal polyhydramnios. On trial of feeding, he suffered from chocking and cyanosis. The baby is drooling saliva all the time. What is the most probable diagnosis?",
+            options: ["Congenital diaphragmatic hernia.", "Cleft palate.", "Exomphalos.", "Esophageal atresia.", "Anorectal malformation."],
+            answer: "Esophageal atresia.",
+        },
+        {
+            question: "Hemangiomas are characterized by:",
+            options: ["Their rapid growth in early infancy.", "Normal endothelial turnover on pathological examination.", "Usually present since birth.", "They never regress spontaneously.", "They are either slow flow or fast flow on Doppler examination."],
+            answer: "Their rapid growth in early infancy.",
+        },
+        {
+            question: "Which of the following types of anorectal malformations will need three-staged operation for correction?",
+            options: ["A male with rectoperineal fistula.", "A female with rectovestibular fistula.", "A male with rectoprostatic fistula.", "A female with rectoperineal fistula.", "A male with skin-bowel distance 1.5 cm."],
+            answer: "A male with rectoprostatic fistula.",
+        },
+        {
+            question: "As regard to embryology of testis all are correct except:",
+            options: ["Develops from the genital ridge.", "Is embryologically an intraperitoneal structure.", "Derives its blood supply directly from aorta.", "Torsion only occurs on top of anomalous testis."],
+            answer: "Is embryologically an intraperitoneal structure.",
+        },
+        {
+            question: "The tunica vaginalis corresponds to:",
+            options: ["Internal oblique.", "Transversalis fascia.", "Peritoneum.", "None of the above."],
+            answer: "Peritoneum.",
+        },
+        {
+            question: "Empty scrotum may be due to:",
+            options: ["Testicular agenesis.", "Fetal testicular torsion.", "Arrested testis.", "Retractile testis.", "All of the above"],
+            answer: "All of the above",
+        },
+        {
+            question: "Inversion of testis may be:",
+            options: ["Anterior.", "Anterolateral.", "Lateral.", "A&C"],
+            answer: "A&C",
+        },
+        {
+            question: "All of the following are causes of unilateral testicular arrest except:",
+            options: ["Testicular dysgenesis.", "Low maternal HCG.", "Malformed inguinal canal.", "Short testicular artery."],
+            answer: "Low maternal HCG.",
+        },
+        {
+            question: "Testicular arrest is more:",
+            options: ["On left side.", "On right side.", "Equal on both sides."],
+            answer: "On right side.",
+        },
+        {
+            question: "Risk factors of testicular arrest include:",
+            options: ["+ve family history.", "Down syndrome.", "Teratogenic drugs.", "Chronic maternal illness.", "All of the above."],
+            answer: "All of the above.",
+        },
+        {
+            question: "Testicular arrest is associated with urinary anomalies in:",
+            options: ["5% of cases.", "15% of cases.", "40% of cases.", "50% of cases."],
+            answer: "15% of cases.",
+        },
+                {
+            question: "Most common site of arrest of testis is:",
+            options: ["Abdominal cavity.", "Inguinal canal.", "Pelvis.", "Superficial inguinal pouch."],
+            answer: "Inguinal canal.",
+        },
+        {
+            question: "The following are complications of arrested testis:",
+            options: ["Torsion.", "Trauma.", "Tumor.", "All of the above."],
+            answer: "All of the above.",
+        },
+        {
+            question: "The most diagnostic investigation in arrested testis is:",
+            options: ["US.", "CT.", "Laparoscopy.", "Doppler."],
+            answer: "Laparoscopy.",
+        },
+        {
+            question: "Testis not found by laparoscopy may be due to:",
+            options: ["Testicular agenesis.", "Fetal testicular torsion.", "Maldescended testis.", "All of the above."],
+            answer: "All of the above.",
+        },
+        {
+            question: "Best time for orchiopexy is:",
+            options: ["At 1st day of life.", "6-15 months.", "At 5 years.", "At puberty."],
+            answer: "6-15 months.",
+        },
+        {
+            question: "Best treatment of retractile testis is:",
+            options: ["Reassurance.", "Medical treatment.", "Orchiopexy.", "Orchidectomy."],
+            answer: "Reassurance.",
+        },
+        {
+            question: "Concerning undescended testis, the following statements are true except that it:",
+            options: ["Affects about 1% of all males", "Is commoner on the right than on the left side", "Is bilateral in about 20% of cases", "May be intra-abdominal or extra-abdominal", "Is rarely associated with inguinal hernia"],
+            answer: "Is rarely associated with inguinal hernia",
+        },
+        {
+            question: "The following statements about ectopic testis are true except that it:",
+            options: ["Is probably due to rupture of the scrotal tail of the gubernaculum.", "May lie in the groin or pubic region.", "Does not develop normally.", "Has a normal long spermatic cord.", "Can be easily replaced in the scrotum."],
+            answer: "Does not develop normally.",
+        },
+        {
+            question: "Best treatment for testicular torsion is:",
+            options: ["Resuscitation.", "Early operation to untwist the testis.", "Orchiopexy for other testis.", "All of the above in sequence."],
+            answer: "All of the above in sequence.",
+        },
+        {
+            question: "While lifting a heavy weight, an adolescent male felt sudden severe pain in the testis, groin and lower abdomen associated with vomiting, sweating and collapse. Examination revealed an acutely tender inguino-scrotal swelling with redness and edema of the overlying skin. He proved to have:",
+            options: ["Strangulated inguinal hernia", "Traumatic orchitis", "Acute epididymo-orchitis", "Torsion of the testis", "Acute filarial funiculoepididymitis"],
+            answer: "Torsion of the testis",
+        },
+        {
+            question: "Regarding choriocarcinoma all are correct except:",
+            options: ["It is a subtype of teratoma.", "Rarely gives lung metastasis.", "Secretes HCG in large amounts.", "All are true"],
+            answer: "Rarely gives lung metastasis.",
+        },
+        {
+            question: "Regarding incidence of testicular neoplasm:",
+            options: ["Most testicular neoplasms are malignant.", "Mostly occurs above 60years of age.", "Most common neoplasm is teratoma.", "All of the above."],
+            answer: "Most testicular neoplasms are malignant.",
+        },
+        {
+            question: "The 1st LN station draining testis is:",
+            options: ["Inguinal.", "Internal iliac.", "Paraaortic.", "Supraclavicular."],
+            answer: "Paraaortic.",
+        },
+        {
+            question: "Most common presentation of testicular neoplasm is:",
+            options: ["Severe dull aching pain.", "Accidentally discovered painless mass.", "Secondary hydrocele.", "Bone pain &/or haemoptysis."],
+            answer: "Accidentally discovered painless mass.",
+        },
+        {
+            question: "Radiosensitive testicular neoplasm is:",
+            options: ["Seminoma.", "Teratoma.", "None of the above.", "All of the above."],
+            answer: "Seminoma.",
+        },
+                {
+            question: "Precocious puberty is a character of:",
+            options: ["Sertoli cell tumor.", "Leydig cell tumor.", "Seminoma.", "Teratoma."],
+            answer: "Leydig cell tumor.",
+        },
+        {
+            question: "The most malignant testicular tumor is:",
+            options: ["Seminoma", "Embryonal carcinoma", "Choriocarcinoma", "Teratocarcinoma", "Teratoma"],
+            answer: "Choriocarcinoma",
+        },
+        {
+            question: "The management of testicular tumors includes the following except:",
+            options: ["Testicular biopsy", "Radical orchidectomy", "Simple orchidectomy", "Radiotherapy", "Chemotherapy"],
+            answer: "Testicular biopsy",
+        },
+        {
+            question: "What is not true of interstitial cell tumors of testes:",
+            options: ["Leydig cell tumor masculinizes.", "Sertoli cell tumor feminizes.", "Prepubertal tumors are from sertoli cell.", "Sertoli cell tumors are benign and orchidectomy is curative."],
+            answer: "Prepubertal tumors are from sertoli cell.",
+        },
+        {
+            question: "Which of the following has earlier pulmonary metastases:",
+            options: ["Seminoma.", "Teratoma.", "Choriocarcinoma.", "Embryonal cell carcinoma."],
+            answer: "Choriocarcinoma.",
+        },
+        {
+            question: "Regarding testicular tumors, the untrue is:",
+            options: ["Seminomas and teratomas are more common than non-germ cell tumors.", "Seminomas send pulmonary metastasis.", "They have an increased incidence in undescended testis.", "α-fetoprotein and β-HCG are tumor markers.", "The treatment of choice is radical orchidectomy."],
+            answer: "Seminomas send pulmonary metastasis.",
+        },
+        {
+            question: "Complications of varicocele include the following except:",
+            options: ["Sub fertility.", "Secondary hydrocele.", "Malignancy.", "Testicular atrophy."],
+            answer: "Malignancy.",
+        },
+        {
+            question: "Indications of surgical correction of varicocele include the following except:",
+            options: ["Severe persistent pain.", "Thrombophlebitis.", "Secondary varicocele.", "All cases should be treated surgically for fear of complications."],
+            answer: "All cases should be treated surgically for fear of complications.",
+        },
+        {
+            question: "The main disadvantage of palomo operation is:",
+            options: ["Testicular artery injury.", "High recurrence.", "Hernia formation.", "Injury to vas."],
+            answer: "High recurrence.",
+        },
+        {
+            question: "The vaginal hydrocele is characterized by all of the following except:",
+            options: ["Fluctuation is positive", "Eversion and excision of the tunica is the main line of treatment", "The swelling is usually found above the neck of the scrotum", "Aspiration is followed by recurrence"],
+            answer: "The swelling is usually found above the neck of the scrotum",
+        },
+        {
+            question: "Size fluctuation is a character of:",
+            options: ["Infantile hydrocele.", "Congenital hydrocele.", "Both A and B.", "None of the above."],
+            answer: "Congenital hydrocele.",
+        },
+        {
+            question: "Traction test is diagnostic of:",
+            options: ["Primary hydrocele.", "Epididymal cyst.", "Infantile hydrocele.", "Encysted hydrocele of the cord."],
+            answer: "Encysted hydrocele of the cord.",
+        },
+        {
+            question: "The following statements about spermatocele are correct except that it:",
+            options: ["Is a retention cyst in the head of the epididymis", "Usually affects elderly males", "Occurs as a painless globular swelling fixed to the upper pole of the testis", "Is usually opaque on transillumination", "Requires surgical excision"],
+            answer: "Is usually opaque on transillumination",
+        },
+        {
+            question: "Which of the following is confirmatory of encysted hydrocele of cord:",
+            options: ["No impulse on cough.", "Positive fluctuation and translucency.", "Positive traction test.", "You can get above the swelling."],
+            answer: "Positive traction test.",
+        },
+        {
+            question: "The following are examples of strangulation except:",
+            options: ["Mesenteric vascular occlusion.", "Volvulus.", "Intussusceptions.", "Meconium ileus."],
+            answer: "Meconium ileus.",
+        },
+                {
+            question: "Common causes of secondary intussusception include the following except:",
+            options: ["Small intestinal tumor.", "Cancer sigmoid.", "Meckel's diverticulum.", "Henoch shonlein purpra."],
+            answer: "Cancer sigmoid.",
+        },
+        {
+            question: "The following is/are risk factors for volvulus of pelvic colon except:",
+            options: ["Old age.", "Chronic constipation.", "Short sigmoid.", "Adhesions."],
+            answer: "Short sigmoid.",
+        },
+        {
+            question: "Conservative treatment is indicated in early uncomplicated in the following cases except:",
+            options: ["Adhesive I.O.", "Primary intussusception.", "Secondary intussusception.", "Volvulus."],
+            answer: "Secondary intussusception.",
+        },
+        {
+            question: "As regard hydrostatic barium reduction of intussusception all are correct except:",
+            options: ["Should be tried in all cases.", "Successful in about half of cases.", "Success is proved by filling of terminal ileum.", "May be complicated by perforation."],
+            answer: "Should be tried in all cases.",
+        },
+        {
+            question: "As regards Volvulus neonatorum all are correct except:",
+            options: ["Never to occur without anomalies.", "Usual presentation is screaming and non bile stained vomiting.", "Bleeding per rectum is common.", "Primary resection is usually incompatible with life."],
+            answer: "Usual presentation is screaming and non bile stained vomiting.",
+        },
+        {
+            question: "The most common cause of death in low intestinal obstruction is:",
+            options: ["Toxemia.", "Dehydration.", "Electrolyte imbalance.", "Generalized peritonitis."],
+            answer: "Toxemia.",
+        },
+        {
+            question: "Colicky pain is absent in the following types of intestinal obstruction:",
+            options: ["Strangulated hernia.", "Volvulus.", "Paralytic ileus.", "Intussusception."],
+            answer: "Paralytic ileus.",
+        },
+        {
+            question: "The following types of intestinal obstruction may present without absolute constipation except:",
+            options: ["Early cases of high I.O.", "Gall stone ileus.", "Mesenteric vascular occlusion.", "Paralytic ileus.", "Richter"],
+            answer: "Paralytic ileus.",
+        },
+        {
+            question: "Signs of strangulated intestinal obstruction include:",
+            options: ["Nasogastric suction does not relief pain.", "Rebound tenderness.", "Leucocytosis.", "All of the above."],
+            answer: "All of the above.",
+        },
+        {
+            question: "The following are recognized causes of paralytic ileus. The most common:",
+            options: ["Diabetic ketoacidosis.", "Drugs.", "Peritoneal irritation.", "Postoperative.", "Spinal injury."],
+            answer: "Postoperative.",
+        },
+        {
+            question: "As regard meconium ileus:",
+            options: ["Occur during 1st few days of neonatal life.", "Due to inspissated meconium.", "May be associated with cystic fibrosis.", "All of the above."],
+            answer: "All of the above.",
+        },
+        {
+            question: "The most common injured artery in mesenteric vascular occlusion is:",
+            options: ["Celiac artery.", "Gastroduodenal artery.", "Superior mesenteric artery.", "Inferior mesenteric artery."],
+            answer: "Superior mesenteric artery.",
+        },
+        {
+            question: "In children and adolescents, the commonest cause of intestinal obstruction is:",
+            options: ["Adhesions", "Intussusception", "Strangulated hernias", "Neoplasm", "Paralytic ileus"],
+            answer: "Strangulated hernias",
+        },
+        {
+            question: "Sigmoid volvulus has been associated with each of the following except:",
+            options: ["Chronic constipation and laxative abuse.", "Chronic rectal prolapse.", "Chronic traumatic paralysis.", "Medical management of Parkinson's disease."],
+            answer: "Chronic rectal prolapse.",
+        },
+        {
+            question: "Uncomplicated meconium ileus is best treated by:",
+            options: ["Laparotomy and evacuation", "Transverse colostomy", "N-acetyl cysteine barium enema", "Wait and watch"],
+            answer: "N-acetyl cysteine barium enema",
+        },
+                {
+            question: "Example of third space sequestration is:",
+            options: ["Burn", "Fracture hematoma", "Small bowel obstruction", "All of the above"],
+            answer: "All of the above",
+        },
+        {
+            question: "A 20-year-old man swallowed two open safety pins. X-rays show pins in the small intestine, the most appropriate management at this point is:",
+            options: ["IV antibiotics", "250 ml magnesium citrate orally", "Immediate surgery", "Serial abdominal exam & x-rays if required"],
+            answer: "Serial abdominal exam & x-rays if required",
+        },
+        {
+            question: "In generalized peritonitis, the symptomatology does not include:",
+            options: ["Fever and tachycardia.", "Severe colicky abdominal pain.", "Diffuse tenderness and rigidity.", "Silent abdomen on auscultation.", "Shifting dullness."],
+            answer: "Severe colicky abdominal pain.",
+        },
+        {
+            question: "In acute intestinal obstruction, it is untrue that:",
+            options: ["Abdomen should always be examined for laparotomy scars and external hernias.", "Signs of peritonitis indicate strangulation.", "The serum amylase is often raised.", "A rectal examination is essential.", "Plain X-ray examination is not helpful in the diagnosis."],
+            answer: "Plain X-ray examination is not helpful in the diagnosis.",
+        },
+        {
+            question: "In intestinal strangulation, it is untrue that it:",
+            options: ["Is difficult to differentiate from simple occlusion.", "May complicate closed-loop obstruction.", "Causes bleeding into the affected bowel.", "Frequently causes peritonitis.", "Requires urgent laparotomy."],
+            answer: "Is difficult to differentiate from simple occlusion.",
+        },
+        {
+            question: "In children and adolescents, the commonest cause of intestinal obstruction is:",
+            options: ["Bands and adhesions.", "Intussusception.", "Strangulated hernia.", "Neoplasm.", "Benign stricture."],
+            answer: "Strangulated hernia.",
+        },
+        {
+            question: "The commonest cause of pyloric obstruction in adults is:",
+            options: ["Prepyloric gastric ulcer.", "Benign gastric tumor.", "Carcinoma of the stomach.", "Hypertrophic pyloric stenosis.", "Chronic duodenal ulcer."],
+            answer: "Chronic duodenal ulcer.",
+        },
+        {
+            question: "Chronic pyloric obstruction produces all of the following except:",
+            options: ["Alkalosis.", "Hypokalemia.", "Hypochloremia.", "Alkaline urine.", "Dehydration."],
+            answer: "Alkaline urine.",
+        },
+        {
+            question: "A 40-year-old female presented with colicky abdominal pain, vomiting and constipation of 48 hours duration. She gave a history of previous laparotomy and examination revealed abdominal distension with loud bowel sounds. The most probable diagnosis is:",
+            options: ["Adhesive intestinal obstruction.", "Gall-stone ileus.", "Internal hernia.", "Paralytic ileus.", "Mesenteric vascular occlusion."],
+            answer: "Adhesive intestinal obstruction.",
+        },
+                {
+            question: "About infantile hypertrophic pyloric stenosis (CHIPS)?",
+            options: ["metabolic acidosis", "usually at birth", "hyperkalemia", "produces non bilious vomiting"],
+            answer: "produces non bilious vomiting",
+        },
+        {
+            question: "Best time for orchiopexy?",
+            options: ["once diagnosed", "year 1", "months 6", "years 10"],
+            answer: "months 6",
+        },
+        {
+            question: "Best time for umbilical hernia repair in infants is?",
+            options: ["complicated", "all of the above", "years 4", "large defect"],
+            answer: "years 4",
+        },
+        {
+            question: "Best treatment for retractile testis?",
+            options: ["reassurance", "laparoscopic exploration", "orchiopexy", "orchioctomy"],
+            answer: "reassurance",
+        },
+        {
+            question: "Treatment of choice for inguinal hernia in pediatrics?",
+            options: ["hernioplasty", "herniotomy", "herniorrhaphy", "shouldice repair"],
+            answer: "herniotomy",
+        },
+                {
+            question: "What is an infant called up to one month or 28 days of age?",
+            options: ["Neonate (or newborn)", "Infant", "Toddler", "Preschool child"],
+            answer: "Neonate (or newborn)",
+        },
+        {
+            question: "What is a child called up to one year of age?",
+            options: ["Neonate", "Infant", "Toddler", "Adolescent"],
+            answer: "Infant",
+        },
+        {
+            question: "What is a hernia?",
+            options: [
+                "Protrusion of an organ or tissue through an abnormal opening or weak point in the wall of the cavity containing it",
+                "Inflammation of the peritoneal lining without tissue displacement",
+                "Complete absence of the abdominal wall muscles at birth",
+                "Accumulation of fluid inside the pleural cavity"
+            ],
+            answer: "Protrusion of an organ or tissue through an abnormal opening or weak point in the wall of the cavity containing it",
+        },
+        {
+            question: "What intestinal condition can develop when the small bowel descends and gets trapped inside the hernial sac in a complicated hernia?",
+            options: ["Intestinal obstruction", "Peptic ulcer perforation", "Ulcerative colitis", "Celiac disease"],
+            answer: "Intestinal obstruction",
+        },
+        {
+            question: "What is the name of the hernia repair operation in adults?",
+            options: ["Hernioplasty", "Herniotomy", "Appendectomy", "Fundoplication"],
+            answer: "Hernioplasty",
+        },
+        {
+            question: "What is the treatment of pediatric hernia?",
+            options: [
+                "Herniotomy (performed once diagnosed, rather than waiting or placing a mesh)",
+                "Conservative observation for several years before operating",
+                "Routine mesh hernioplasty in all infants",
+                "Antibiotic therapy alone"
+            ],
+            answer: "Herniotomy (performed once diagnosed, rather than waiting or placing a mesh)",
+        },
+                {
+            question: "What does intestinal obstruction mean?",
+            options: [
+                "Complete or partial blockage preventing the normal passage of intestinal contents",
+                "Inflammation of the gallbladder wall without stones",
+                "Excessive absorption of water in the stomach",
+                "Normal peristaltic movement of the colon"
+            ],
+            answer: "Complete or partial blockage preventing the normal passage of intestinal contents",
+        },
+        {
+            question: "How does a child with intestinal obstruction present?",
+            options: [
+                "Bilious or persistent vomiting, abdominal distension, abdominal pain, and constipation",
+                "Isolated painless jaundice with dark urine only",
+                "High-grade fever with a maculopapular rash and joint pain",
+                "Dysuria and flank pain without gastrointestinal symptoms"
+            ],
+            answer: "Bilious or persistent vomiting, abdominal distension, abdominal pain, and constipation",
+        },
+        {
+            question: "What does neonatal intestinal obstruction mean?",
+            options: [
+                "Intestinal obstruction occurring in the neonatal period (first 28 days of life), often congenital",
+                "Intestinal obstruction occurring exclusively in adults over 60 years old",
+                "Temporary post-operative ileus in elderly patients",
+                "Gastroesophageal reflux in school-aged children"
+            ],
+            answer: "Intestinal obstruction occurring in the neonatal period (first 28 days of life), often congenital",
+        },
+        {
+            question: "What is the first part of the small intestine following the stomach?",
+            options: ["Duodenum", "Jejunum", "Ileum", "Sigmoid colon"],
+            answer: "Duodenum",
+        },
+        {
+            question: "What comes after the duodenum?",
+            options: ["Jejunum", "Cecum", "Rectum", "Anal canal"],
+            answer: "Jejunum",
+        },
+        {
+            question: "What comes after the jejunum?",
+            options: ["Ileum", "Pylorus", "Esophagus", "Transverse colon"],
+            answer: "Ileum",
+        },
+        {
+            question: "What comes after the ileum?",
+            options: [
+                "Cecum and ascending colon (large intestine)",
+                "Stomach",
+                "Duodenum",
+                "Gallbladder"
+            ],
+            answer: "Cecum and ascending colon (large intestine)",
+        },
+        {
+            question: "What does intestinal obstruction mean in terms of bowel passage?",
+            options: [
+                "Interruption or blockage of the passage of intestinal contents along the gastrointestinal tract",
+                "Acceleration of stool transit through the small bowel",
+                "Hypersecretion of gastric acid into the esophagus",
+                "Enlargement of mesenteric lymph nodes without luminal narrowing"
+            ],
+            answer: "Interruption or blockage of the passage of intestinal contents along the gastrointestinal tract",
+        },
+        {
+            question: "What are the causes of intestinal obstruction?",
+            options: [
+                "Congenital atresia or stenosis, annular pancreas, meconium ileus, malrotation/volvulus, intussusception, or Hirschsprung disease",
+                "Iron deficiency anemia and vitamin D deficiency alone",
+                "Acute otitis media and streptococcal pharyngitis",
+                "Benign prostatic hyperplasia and nephrolithiasis"
+            ],
+            answer: "Congenital atresia or stenosis, annular pancreas, meconium ileus, malrotation/volvulus, intussusception, or Hirschsprung disease",
+        },
+        {
+            question: "What are the four cardinal signs of intestinal obstruction?",
+            options: [
+                "Vomiting, abdominal distension, abdominal pain, and constipation",
+                "Fever, cough, hemoptysis, and chest pain",
+                "Ascites, spider nevi, palmar erythema, and gynecomastia",
+                "Polyuria, polydipsia, polyphagia, and weight loss"
+            ],
+            answer: "Vomiting, abdominal distension, abdominal pain, and constipation",
+        },
+        {
+            question: "What is the first resuscitation/supportive step for a child presenting with intestinal obstruction (such as duodenal obstruction)?",
+            options: [
+                "Insert a Ryle (nasogastric) tube, establish an intravenous (IV) line for fluids/electrolytes, and place a catheter (resuscitation)",
+                "Immediately discharge the child home on oral antacids",
+                "Start a high-fiber solid diet immediately",
+                "Perform physical therapy before any stabilization"
+            ],
+            answer: "Insert a Ryle (nasogastric) tube, establish an intravenous (IV) line for fluids/electrolytes, and place a catheter (resuscitation)",
+        },
+        {
+            question: "Why is a Ryle (nasogastric) tube inserted in a child with frequent vomiting due to intestinal obstruction?",
+            options: [
+                "To decompress the stomach and reduce the risk of aspiration and pneumonia",
+                "To measure blood pressure in the lower limbs",
+                "To replace arterial blood gas sampling",
+                "To treat urinary tract infection"
+            ],
+            answer: "To decompress the stomach and reduce the risk of aspiration and pneumonia",
+        },
+        {
+            question: "What are the causes of colonic obstruction?",
+            options: [
+                "Atresia/stenosis, Hirschsprung disease, intussusception (typically in older infants/toddlers), or volvulus",
+                "Viral conjunctivitis and allergic rhinitis",
+                "Osteoarthritis of the knee and gout",
+                "Hypothyroidism and Addison disease"
+            ],
+            answer: "Atresia/stenosis, Hirschsprung disease, intussusception (typically in older infants/toddlers), or volvulus",
+        },
+        {
+            question: "What is Hirschsprung disease?",
+            options: [
+                "A congenital motility disorder characterized by absence of ganglion cells (aganglionosis) in the distal bowel wall leading to functional obstruction",
+                "An autoimmune blistering skin disease of the palms and soles",
+                "A parasitic infection of the liver caused by schistosomiasis",
+                "A demyelinating disease of the central nervous system"
+            ],
+            answer: "A congenital motility disorder characterized by absence of ganglion cells (aganglionosis) in the distal bowel wall leading to functional obstruction",
+        },
+        {
+            question: "Which part of the bowel is affected by the absence of ganglion cells in Hirschsprung disease?",
+            options: [
+                "Starting from the anal canal/rectum (and extending proximally for a variable distance such as the sigmoid colon)",
+                "Limited strictly to the gallbladder and cystic duct",
+                "Limited strictly to the esophagus above the cricopharyngeus",
+                "Limited strictly to the renal pelvis and ureters"
+            ],
+            answer: "Starting from the anal canal/rectum (and extending proximally for a variable distance such as the sigmoid colon)",
+        },
+        {
+            question: "What are enteric ganglion cells responsible for in the bowel?",
+            options: [
+                "Coordinated relaxation (and motility/peristalsis) allowing opening of the lumen and passage of contents",
+                "Production of red blood cells in bone marrow",
+                "Secretion of insulin by pancreatic beta cells",
+                "Filtration of plasma in renal glomeruli"
+            ],
+            answer: "Coordinated relaxation (and motility/peristalsis) allowing opening of the lumen and passage of contents",
+        },
+        {
+            question: "What is the initial clinical step when evaluating a child with suspected Hirschsprung disease or intestinal obstruction?",
+            options: [
+                "Perform a thorough clinical examination (general status, hydration, vital signs, abdominal examination, and gentle per-rectal/digital examination)",
+                "Skip physical examination and prescribe long-term corticosteroids empirically",
+                "Perform an electrocardiogram only",
+                "Advise fasting for two weeks without IV fluids"
+            ],
+            answer: "Perform a thorough clinical examination (general status, hydration, vital signs, abdominal examination, and gentle per-rectal/digital examination)",
+        },
+        {
+            question: "What radiological imaging is ordered to evaluate suspected intestinal obstruction or Hirschsprung disease?",
+            options: [
+                "Plain abdominal X-ray and contrast enema (such as barium enema, after proper preparation/indications)",
+                "Chest CT angiography for pulmonary embolism only",
+                "Brain MRI with gadolinium",
+                "Dual-energy X-ray absorptiometry (DEXA) scan of the hip"
+            ],
+            answer: "Plain abdominal X-ray and contrast enema (such as barium enema, after proper preparation/indications)",
+        },
+        {
+            question: "What are the findings on a plain abdominal X-ray in intestinal obstruction?",
+            options: [
+                "Dilated bowel loops and multiple air-fluid levels",
+                "Normal bowel gas pattern with a single rib fracture",
+                "Calcified gallstones in the right upper quadrant only",
+                "Pneumothorax in the left hemithorax"
+            ],
+            answer: "Dilated bowel loops and multiple air-fluid levels",
+        },
+        {
+            question: "How is a child with Hirschsprung disease managed?",
+            options: [
+                "Resuscitate and stabilize first (IV fluids, electrolytes, antibiotics if indicated, decompression/enemas); if unstable, sick, dehydrated, septic, or underweight (<8 kg), perform a temporary stoma (colostomy) first, or if stable and >8 kg with good general condition, perform definitive pull-through surgery (such as abdominoperineal pull-through) after bowel preparation",
+                "Treat exclusively with oral antihistamines for one month",
+                "Manage solely with bed rest without addressing obstruction or sepsis",
+                "Perform appendectomy alone without examining the colon or rectum"
+            ],
+            answer: "Resuscitate and stabilize first (IV fluids, electrolytes, antibiotics if indicated, decompression/enemas); if unstable, sick, dehydrated, septic, or underweight (<8 kg), perform a temporary stoma (colostomy) first, or if stable and >8 kg with good general condition, perform definitive pull-through surgery (such as abdominoperineal pull-through) after bowel preparation",
+        },
+        {
+            question: "Does anyone have any question?",
+            options: [
+                "Ask about any unclear point regarding neonatal obstruction, Hirschsprung pathology, diagnostics, or management",
+                "No questions remain and the session is concluded",
+                "Request a unrelated cardiology lecture",
+                "Ask to skip review of the next topic"
+            ],
+            answer: "Ask about any unclear point regarding neonatal obstruction, Hirschsprung pathology, diagnostics, or management",
+        },
+                {
+            question: "What are the possible openings in the vestibule in a rectovestibular fistula?",
+            options: ["Three openings (urethra, vagina, and fistula)", "One opening only", "Four openings", "Zero openings"],
+            answer: "Three openings (urethra, vagina, and fistula)",
+        },
+        {
+            question: "What is the most common type of anorectal malformation in females?",
+            options: ["Rectovestibular fistula", "Rectourethral fistula", "Rectobladder neck fistula", "Congenital cloaca"],
+            answer: "Rectovestibular fistula",
+        },
+        {
+            question: "What is the most common type of anorectal malformation in males?",
+            options: ["Rectourethral fistula", "Rectovestibular fistula", "Congenital cloaca", "Rectal stenosis alone"],
+            answer: "Rectourethral fistula",
+        },
+        {
+            question: "Which chromosomal abnormality is associated with Down syndrome?",
+            options: ["Trisomy 21", "Trisomy 13", "Monosomy X (Turner syndrome)", "Trisomy 18"],
+            answer: "Trisomy 21",
+        },
+        {
+            question: "How many copies of chromosome 21 are typically present in Trisomy 21 (Down syndrome)?",
+            options: ["Three copies instead of two", "One copy instead of two", "Five copies instead of two", "Two normal copies with no extra chromosome"],
+            answer: "Three copies instead of two",
+        },
+        {
+            question: "Which investigation might be performed in a child with anorectal malformation?",
+            options: ["Invertogram", "Chest CT for tuberculosis", "Brain MRI with contrast", "Bone mineral density scan"],
+            answer: "Invertogram",
+        },
+        {
+            question: "What does the term \"invert\" mean?",
+            options: ["Inverted or upside down", "Dilated or widened", "Calcified or hardened", "Translucent or clear"],
+            answer: "Inverted or upside down",
+        },
+        {
+            question: "Why is a coin placed at the normal anal site during an invertogram?",
+            options: [
+                "To mark the normal anal position and measure the distance between the distal bowel gas in the rectum and the anal site to classify high vs. low anomaly",
+                "To treat constipation mechanically",
+                "To block X-ray radiation to the abdomen",
+                "To measure patient body weight"
+            ],
+            answer: "To mark the normal anal position and measure the distance between the distal bowel gas in the rectum and the anal site to classify high vs. low anomaly",
+        },
+        {
+            question: "What is the distance cutoff used to differentiate low from high anorectal malformation on an invertogram?",
+            options: ["1 to 2 cm (2 cm cutoff)", "10 to 12 cm", "20 to 25 cm", "0.1 to 0.2 mm"],
+            answer: "1 to 2 cm (2 cm cutoff)",
+        },
+        {
+            question: "What is the name of the single-stage definitive posterior sagittal operation for low anorectal malformation (1–2 cm)?",
+            options: ["Posterior sagittal anorectoplasty (PSARP)", "Appendectomy", "Cholecystectomy", "Nephrectomy"],
+            answer: "Posterior sagittal anorectoplasty (PSARP)",
+        },
+        {
+            question: "What does PSARP stand for?",
+            options: ["Posterior sagittal anorectoplasty", "Pediatric surgical abdominal resection procedure", "Peritoneal shunt and rectal pouch repair", "Proximal sigmoid anastomotic reconstruction procedure"],
+            answer: "Posterior sagittal anorectoplasty",
+        },
+        {
+            question: "How is bowel control (continence) after PSARP for a low anomaly (1–2 cm)?",
+            options: ["Good/excellent", "Completely absent in all cases", "Always worse than high anomalies", "Impossible to assess"],
+            answer: "Good/excellent",
+        },
+        {
+            question: "What is the recommended procedure if the distance between the rectum and the skin is greater than 2 cm on an invertogram?",
+            options: ["Perform a temporary colostomy (such as sigmoid colostomy) first", "Discharge the infant without intervention", "Give oral laxatives only and wait six months", "Perform a tonsillectomy"],
+            answer: "Perform a temporary colostomy (such as sigmoid colostomy) first",
+        },
+        {
+            question: "What does the term \"colostomy\" mean?",
+            options: ["Bringing the colon out to the abdominal wall (stoma) to divert stool externally", "Removing the entire small intestine and stomach", "Narrowing the esophagus with a stent", "Inserting a pacemaker into the colon"],
+            answer: "Bringing the colon out to the abdominal wall (stoma) to divert stool externally",
+        },
+        {
+            question: "Why might a sigmoid colostomy be performed even in a child who has a low anomaly with good prognosis?",
+            options: [
+                "Because of associated anomalies (such as VACTERL anomalies) or poor general condition/unfitness for immediate definitive repair",
+                "Because low anomalies never require any surgical correction",
+                "To increase dehydration and electrolyte loss",
+                "Because colostomy is always permanent in low anomalies"
+            ],
+            answer: "Because of associated anomalies (such as VACTERL anomalies) or poor general condition/unfitness for immediate definitive repair",
+        },
+        {
+            question: "What does \"cardiac\" refer to in the VACTERL association?",
+            options: ["Heart (congenital heart defects)", "Kidney (renal anomalies)", "Vertebrae (spinal anomalies)", "Limb (limb defects)"],
+            answer: "Heart (congenital heart defects)",
+        },
+        {
+            question: "What does the term \"trachea\" mean?",
+            options: ["Windpipe (trachea)", "Food pipe (esophagus)", "Urinary bladder", "Liver"],
+            answer: "Windpipe (trachea)",
+        },
+        {
+            question: "What does the term \"esophagus\" mean?",
+            options: ["Food pipe connecting pharynx to stomach (esophagus)", "Windpipe connecting larynx to bronchi", "Large bowel", "Spleen"],
+            answer: "Food pipe connecting pharynx to stomach (esophagus)",
+        },
+                {
+            question: "Which investigation is used to evaluate associated cardiac anomalies in a child with anorectal malformation (VACTERL association)?",
+            options: ["Echocardiography", "Electroencephalography (EEG)", "Audiometry", "Spirometry"],
+            answer: "Echocardiography",
+        },
+        {
+            question: "What is the prognosis for anal continence in congenital cloaca with a long common channel (>3 cm)?",
+            options: [
+                "Poor / high risk of fecal incontinence (often requiring permanent stoma after urinary and genital reconstruction)",
+                "Guaranteed 100% continence without muscle development",
+                "Self-resolving without any surgery",
+                "Unrelated to pelvic floor muscles"
+            ],
+            answer: "Poor / high risk of fecal incontinence (often requiring permanent stoma after urinary and genital reconstruction)",
+        },
+        {
+            question: "What is the most common complication after PSARP (posterior sagittal anorectoplasty)?",
+            options: ["Wound dehiscence", "Acute myocardial infarction", "Optic neuritis", "Patellar dislocation"],
+            answer: "Wound dehiscence",
+        },
+        {
+            question: "Is intussusception congenital (present at birth) or acquired later in childhood?",
+            options: ["Acquired later in childhood (not congenital)", "Always congenital at birth", "Exclusively present in newborns under 24 hours old", "A hereditary single-gene disorder present at birth"],
+            answer: "Acquired later in childhood (not congenital)",
+        },
+        {
+            question: "What does the term \"propulsive movement\" mean?",
+            options: ["Forward peristaltic contraction propelling intestinal contents distally", "Backward regurgitation of bile into the lungs", "Complete paralysis of smooth muscle", "Random vibration without transit"],
+            answer: "Forward peristaltic contraction propelling intestinal contents distally",
+        },
+        {
+            question: "What does the term \"weaning\" mean?",
+            options: ["Gradually introducing solid/semi-solid complementary foods alongside milk feeding", "Stopping all fluids completely", "Applying a plaster cast to the leg", "Measuring blood sugar after fasting"],
+            answer: "Gradually introducing solid/semi-solid complementary foods alongside milk feeding",
+        },
+        {
+            question: "What is the peak age for intussusception?",
+            options: ["4 to 9 months of age", "15 to 20 years of age", "First 12 hours of life", "Over 70 years of age"],
+            answer: "4 to 9 months of age",
+        },
+        {
+            question: "In which season are gastroenteritis and related conditions more common in children?",
+            options: ["Summer", "Winter", "Equally in all seasons without seasonal variation", "Only during eclipses"],
+            answer: "Summer",
+        },
+        {
+            question: "What does gastroenteritis cause in terms of bowel motility?",
+            options: ["Diarrhea and increased/hyperactive bowel motility", "Complete absence of bowel sounds forever", "Calcification of the stomach wall", "Shrinkage of the spleen"],
+            answer: "Diarrhea and increased/hyperactive bowel motility",
+        },
+        {
+            question: "What are the lymph nodes in the mesentery of the bowel called?",
+            options: ["Mesenteric lymph nodes", "Cervical lymph nodes", "Axillary lymph nodes", "Popliteal lymph nodes"],
+            answer: "Mesenteric lymph nodes",
+        },
+        {
+            question: "In a child with intussusception, do the two telescoping bowel segments cause intestinal obstruction?",
+            options: ["Yes, intestinal obstruction", "No, never causes obstruction", "Only causes urinary obstruction without bowel involvement", "Only affects the nasal passages"],
+            answer: "Yes, intestinal obstruction",
+        },
+        {
+            question: "What are the cardinal signs of intestinal obstruction?",
+            options: ["Vomiting, abdominal distension, abdominal pain, and absolute constipation", "Rash, joint swelling, and hair loss", "Double vision, tinnitus, and tremor", "Hoarseness, nasal congestion, and sneezing"],
+            answer: "Vomiting, abdominal distension, abdominal pain, and absolute constipation",
+        },
+        {
+            question: "What is the first step in managing a child diagnosed with intussusception and intestinal obstruction?",
+            options: [
+                "Start initial resuscitation/supportive measures first (IV fluids, antibiotics, nasogastric/Ryle tube decompression)",
+                "Go straight to surgery without fluids or decompression",
+                "Send the child home with no treatment",
+                "Give a large oral meal immediately"
+            ],
+            answer: "Start initial resuscitation/supportive measures first (IV fluids, antibiotics, nasogastric/Ryle tube decompression)",
+        },
+        {
+            question: "How is the risk level assessed in a child with intussusception after resuscitation?",
+            options: [
+                "It depends on clinical assessment (risk assessment: duration of symptoms, vital signs/shock/dehydration, abdominal exam for guarding/rigidity, labs like WBC/CRP, and red currant jelly stool)",
+                "Every child is automatically non-risk regardless of peritonitis or shock",
+                "Every child is automatically in septic shock",
+                "Risk cannot be assessed"
+            ],
+            answer: "It depends on clinical assessment (risk assessment: duration of symptoms, vital signs/shock/dehydration, abdominal exam for guarding/rigidity, labs like WBC/CRP, and red currant jelly stool)",
+        },
+        {
+            question: "What is the diagnostic ultrasound sign of intussusception resembling an archery target?",
+            options: ["Target sign", "Butterfly sign", "Apple-core sign", "String sign"],
+            answer: "Target sign",
+        },
+        {
+            question: "What is the second diagnostic ultrasound sign of intussusception resembling a kidney?",
+            options: ["Pseudokidney sign", "Mercedes-Benz sign", "Double-bubble sign", "Bat-wing sign"],
+            answer: "Pseudokidney sign",
+        },
+        {
+            question: "What is the appropriate management for an uncomplicated (non-high-risk) child with intussusception?",
+            options: [
+                "Perform non-operative reduction (pneumatic/air or hydrostatic reduction under guidance, after preparation/setting)",
+                "Leave the child in the ward with no treatment",
+                "Discharge home immediately without reduction or surgery",
+                "Perform a craniotomy"
+            ],
+            answer: "Perform non-operative reduction (pneumatic/air or hydrostatic reduction under guidance, after preparation/setting)",
+        },
+                {
+            question: "Why is a general examination of the newborn right after delivery (whether normal or cesarean) so important?",
+            options: [
+                "To check for any congenital anomalies, examine the anal opening and testes/scrotum, and record findings in the medical record",
+                "To check blood pressure only",
+                "To delay checking the baby until adulthood",
+                "To avoid keeping a medical record"
+            ],
+            answer: "To check for any congenital anomalies, examine the anal opening and testes/scrotum, and record findings in the medical record",
+        },
+        {
+            question: "Where do the testes originally develop before descending along their normal path?",
+            options: [
+                "Near the kidneys / retroperitoneal / abdominal area (inferior to the kidneys) before descending through the inguinal canal into the scrotum",
+                "Inside the lungs",
+                "Inside the skull",
+                "Inside the heart"
+            ],
+            answer: "Near the kidneys / retroperitoneal / abdominal area (inferior to the kidneys) before descending through the inguinal canal into the scrotum",
+        },
+        {
+            question: "Why is the scrotum located outside the body cavity with a lower temperature than core body temperature?",
+            options: [
+                "Because a slightly lower temperature than core body temperature is suitable for normal testicular function, hormone production (such as testosterone), and spermatogenesis",
+                "Because high core body temperature improves sperm production",
+                "Because the scrotum has no role in temperature regulation",
+                "Because bone marrow is produced inside the scrotum"
+            ],
+            answer: "Because a slightly lower temperature than core body temperature is suitable for normal testicular function, hormone production (such as testosterone), and spermatogenesis",
+        },
+        {
+            question: "What is an ascending testis?",
+            options: [
+                "A testis that was present normally in the scrotum at birth and later moved/ascended upward (either congenitally or acquired, such as after inguinal hernia repair due to fibrosis/adhesions)",
+                "A testis that never formed",
+                "A testis located inside the stomach",
+                "A condition that only affects the eyes"
+            ],
+            answer: "A testis that was present normally in the scrotum at birth and later moved/ascended upward (either congenitally or acquired, such as after inguinal hernia repair due to fibrosis/adhesions)",
+        },
+        {
+            question: "What is a retractile testis (false undescended testis)?",
+            options: [
+                "A testis that moves up and down due to cremasteric muscle contraction (such as with fear or cold), is palpable in the scrotum or can be brought down to the bottom of the scrotum, and does not usually need surgery",
+                "A testis that is always absent from birth",
+                "A malignant tumor of the liver",
+                "A condition treated with antibiotics alone for a year"
+            ],
+            answer: "A testis that moves up and down due to cremasteric muscle contraction (such as with fear or cold), is palpable in the scrotum or can be brought down to the bottom of the scrotum, and does not usually need surgery",
+        },
+        {
+            question: "At what age is surgical intervention typically performed for a true undescended testis?",
+            options: ["Around 6 months of age", "At 30 years of age", "Only after retirement", "In the first minute of life without evaluation"],
+            answer: "Around 6 months of age",
+        },
+        {
+            question: "What are the main risks if an undescended testis is left untreated inside the abdomen or high up?",
+            options: [
+                "Torsion (twisting/ischemia), atrophy (shrinking/death of testicular tissue), and malignant transformation over time (such as seminoma)",
+                "Improved vision and hearing",
+                "Growth of extra teeth",
+                "Lowering of blood sugar"
+            ],
+            answer: "Torsion (twisting/ischemia), atrophy (shrinking/death of testicular tissue), and malignant transformation over time (such as seminoma)",
+        },
+        {
+            question: "What is the name of the surgical procedure that brings the testis down and fixes it in the scrotum?",
+            options: ["Orchiopexy", "Appendectomy", "Tonsillectomy", "Splenectomy"],
+            answer: "Orchiopexy",
+        },
+        {
+            question: "What approach is used when a testis is impalpable or inside the abdomen to find it and determine whether it is present or atrophic?",
+            options: ["Laparoscopic exploration", "Dental X-ray", "Electrocardiogram (ECG)", "Otoscopy"],
+            answer: "Laparoscopic exploration",
+        },
+        {
+            question: "What is the older operation that divides/ligates the testicular vessels and relies on collateral blood supply (such as along the vas deferens) to bring a high testis down?",
+            options: ["Fowler-Stephens procedure", "Cataract extraction", "Knee replacement", "Thyroidectomy"],
+            answer: "Fowler-Stephens procedure",
+        },
+        {
+            question: "What is the difference between the vas deferens and the testicular vessels?",
+            options: [
+                "The vas deferens carries sperm (and bilateral division causes infertility), while the testicular vessels supply blood to the testis",
+                "Both carry bile from the gallbladder",
+                "Neither has any role in reproduction or blood supply",
+                "The vas deferens pumps blood to the brain"
+            ],
+            answer: "The vas deferens carries sperm (and bilateral division causes infertility), while the testicular vessels supply blood to the testis",
+        },
+                {
+            question: "How is the Shahat two-stage technique described?",
+            options: [
+                "A two-stage procedure (about 3 months apart) that preserves the spermatic cord/vessels and vas deferens while gradually lengthening/bringing the testis down into the scrotum",
+                "A single-stage procedure that removes both kidneys",
+                "A non-surgical dietary plan",
+                "A procedure performed on the ear"
+            ],
+            answer: "A two-stage procedure (about 3 months apart) that preserves the spermatic cord/vessels and vas deferens while gradually lengthening/bringing the testis down into the scrotum",
+        },
+        {
+            question: "At what age does congenital hypertrophic pyloric stenosis typically present in infants?",
+            options: ["Around 4 to 6 weeks of age (about 1 to 1.5 months after birth)", "At 18 years of age", "At 65 years of age", "During adolescence only"],
+            answer: "Around 4 to 6 weeks of age (about 1 to 1.5 months after birth)",
+        },
+        {
+            question: "Is vomiting in pyloric stenosis typically non-bilious (yellowish/acidic stomach contents without bile) or bilious?",
+            options: [
+                "Non-bilious (above the ampulla of Vater / bile duct opening in the second part of the duodenum)",
+                "Always green/bilious from birth",
+                "Fecal vomiting only",
+                "Coughing up blood only"
+            ],
+            answer: "Non-bilious (above the ampulla of Vater / bile duct opening in the second part of the duodenum)",
+        },
+        {
+            question: "What classic force/pattern of vomiting is described in pyloric stenosis?",
+            options: ["Projectile vomiting", "Mild drooling only", "Vomiting only after exercising at age 10", "No vomiting at all"],
+            answer: "Projectile vomiting",
+        },
+        {
+            question: "What abdominal mass may be palpated in pyloric stenosis?",
+            options: ["An \"olive-like\" mass in the right upper quadrant / epigastric region", "A mass in the ankle", "A mass inside the eye", "A mass on the scalp"],
+            answer: "An \"olive-like\" mass in the right upper quadrant / epigastric region",
+        },
+        {
+            question: "Which direction does visible gastric peristalsis move across the upper abdomen in pyloric stenosis?",
+            options: ["From left to right", "From right to left only", "Vertically from the neck to the feet", "There is no movement at all"],
+            answer: "From left to right",
+        },
+        {
+            question: "Which ultrasound measurement indicates pyloric muscle hypertrophy (thickening) in pyloric stenosis?",
+            options: ["Pyloric muscle thickness greater than 4 mm", "Muscle thickness less than 0.01 mm", "Thickness of 50 cm", "Heart rate greater than 200 bpm"],
+            answer: "Pyloric muscle thickness greater than 4 mm",
+        },
+        {
+            question: "Which ultrasound measurement indicates elongation of the pyloric channel in pyloric stenosis?",
+            options: ["Pyloric channel length greater than 16 mm", "Channel length less than 0.1 mm", "Length of 100 cm", "Length of 1 micrometer"],
+            answer: "Pyloric channel length greater than 16 mm",
+        },
+        {
+            question: "What acid-base and electrolyte disturbance occurs with persistent vomiting of gastric acid (HCl) and fluid loss in pyloric stenosis?",
+            options: [
+                "Hypochloremic, hypokalemic metabolic alkalosis (with dehydration)",
+                "Respiratory acidosis with hyperkalemia only",
+                "Severe hyperchloremia only",
+                "No electrolyte or acid-base change ever occurs"
+            ],
+            answer: "Hypochloremic, hypokalemic metabolic alkalosis (with dehydration)",
+        },
+        {
+            question: "What is the first management priority before taking a dehydrated infant with pyloric stenosis to the operating room?",
+            options: [
+                "Resuscitation and correction of dehydration, electrolytes, and acid-base imbalance (IV fluids, potassium once urine output is established, and nasogastric/Ryle tube decompression if needed)",
+                "Immediate surgery without checking hydration or electrolytes",
+                "Discharging the infant home with no fluids",
+                "Giving solid food immediately before anesthesia"
+            ],
+            answer: "Resuscitation and correction of dehydration, electrolytes, and acid-base imbalance (IV fluids, potassium once urine output is established, and nasogastric/Ryle tube decompression if needed)",
+        },
+        {
+            question: "What is the standard surgical operation for pyloric stenosis?",
+            options: [
+                "Ramstedt pyloromyotomy (splitting the thickened pyloric muscle longitudinally down to the submucosa without opening the mucosa)",
+                "Complete gastrectomy and liver transplant",
+                "Appendectomy",
+                "Cholecystectomy"
+            ],
+            answer: "Ramstedt pyloromyotomy (splitting the thickened pyloric muscle longitudinally down to the submucosa without opening the mucosa)",
+        },
+        {
+    question: "What is a hernia in general?",
+    options: [
+        "Protrusion/ herniation of an organ or tissue through an opening (orifice) or defect in the wall containing it",
+        "Complete removal of the lungs",
+        "Inflammation of the eyelids only",
+        "A fracture of the femur"
+    ],
+    answer: "Protrusion/ herniation of an organ or tissue through an opening (orifice) or defect in the wall containing it"
+},
+{
+    question: "What does the diaphragm separate in the body?",
+    options: [
+        "The abdominal cavity from the thoracic (chest) cavity",
+        "The left eye from the right eye",
+        "The stomach from the esophagus only",
+        "The kidneys from the bladder"
+    ],
+    answer: "The abdominal cavity from the thoracic (chest) cavity"
+},
+{
+    question: "How many normal openings (orifices) are typically present in the diaphragm?",
+    options: [
+        "Three normal orifices (for the inferior vena cava, aorta, and esophagus)",
+        "Ten openings",
+        "Zero openings",
+        "Six openings"
+    ],
+    answer: "Three normal orifices (for the inferior vena cava, aorta, and esophagus)"
+},
+{
+    question: "What is the congenital diaphragmatic hernia located in the anterior part of the diaphragm?",
+    options: [
+        "Morgagni hernia",
+        "Bochdalek hernia",
+        "Inguinal hernia",
+        "Umbilical hernia"
+    ],
+    answer: "Morgagni hernia"
+},
+{
+    question: "What is the congenital diaphragmatic hernia located in the posterior part of the diaphragm?",
+    options: [
+        "Bochdalek hernia",
+        "Morgagni hernia",
+        "Femoral hernia",
+        "Incisional hernia"
+    ],
+    answer: "Bochdalek hernia"
+},
+{
+    question: "Why do infants with a large congenital diaphragmatic hernia often present with severe respiratory distress right after birth?",
+    options: [
+        "Because abdominal contents (such as stomach, liver, spleen, or intestines) herniate into the chest cavity, compressing the lung(s) and impairing lung development",
+        "Because the infant has no diaphragm at all",
+        "Because of high blood sugar only",
+        "Because the baby cries too loudly"
+    ],
+    answer: "Because abdominal contents (such as stomach, liver, spleen, or intestines) herniate into the chest cavity, compressing the lung(s) and impairing lung development"
+},
+{
+    question: "What is pulmonary hypoplasia in the context of congenital diaphragmatic hernia?",
+    options: [
+        "Underdevelopment of the lung tissue due to compression/space limitation in utero",
+        "Overgrowth of the nasal bones",
+        "Excess hair growth on the chest",
+        "Normal full-sized lungs in every patient"
+    ],
+    answer: "Underdevelopment of the lung tissue due to compression/space limitation in utero"
+},
+{
+    question: "What serious vascular complication can occur when herniated contents compress the lung and pulmonary blood vessels?",
+    options: [
+        "Pulmonary hypertension",
+        "Hypotension only in the toes",
+        "Cataracts",
+        "Constipation alone"
+    ],
+    answer: "Pulmonary hypertension"
+},
+{
+    question: "Why is pulmonary hypertension considered so critical/fatal in congenital diaphragmatic hernia?",
+    options: [
+        "Because high pressure in the pulmonary circulation severely impairs oxygenation and circulation and can be fatal if uncontrolled",
+        "Because it lowers heart rate to zero permanently",
+        "Because it makes the baby taller immediately",
+        "Because it only affects fingernails"
+    ],
+    answer: "Because high pressure in the pulmonary circulation severely impairs oxygenation and circulation and can be fatal if uncontrolled"
+},
+{
+    question: "On physical examination of a newborn with a large left-sided congenital diaphragmatic hernia, what may be noticed about the abdomen?",
+    options: [
+        "A scaphoid (sunken/flat) abdomen because abdominal contents have moved into the chest",
+        "Massive abdominal swelling in all cases",
+        "Green skin across the entire abdomen",
+        "Complete absence of skin"
+    ],
+    answer: "A scaphoid (sunken/flat) abdomen because abdominal contents have moved into the chest"
+},
+{
+    question: "What may be heard on auscultation of the chest if bowel loops are present in the thoracic cavity?",
+    options: [
+        "Bowel sounds in the chest and shifted/unequal breath or heart sounds",
+        "Only normal silence with no heart or lung sounds",
+        "Clicking in the knee joint",
+        "Gurgling in the ear canal only"
+    ],
+    answer: "Bowel sounds in the chest and shifted/unequal breath or heart sounds"
+},
+{
+    question: "Which imaging study helps confirm the diagnosis by showing abdominal contents/bowel loops or air-filled loops in the chest?",
+    options: [
+        "Chest and abdominal X-ray (chest X-ray / thoracoabdominal X-ray)",
+        "Dental X-ray",
+        "Hand X-ray for bone age",
+        "Eye ultrasound"
+    ],
+    answer: "Chest and abdominal X-ray (chest X-ray / thoracoabdominal X-ray)"
+},
+{
+    question: "Why is bag-mask ventilation generally avoided or used with caution in favor of controlled airway management/ventilation strategies in suspected congenital diaphragmatic hernia?",
+    options: [
+        "Because forcing air/gas into the stomach and herniated bowel can distend the bowel in the chest and worsen lung compression",
+        "Because air cures the diaphragmatic defect immediately",
+        "Because masks are not available in hospitals",
+        "Because it decreases stomach size"
+    ],
+    answer: "Because forcing air/gas into the stomach and herniated bowel can distend the bowel in the chest and worsen lung compression"
+},
+{
+    question: "Why is a nasogastric (Ryle) tube placed for decompression in congenital diaphragmatic hernia?",
+    options: [
+        "To decompress the stomach and reduce gas/fluid distension pressing on the lungs",
+        "To feed solid food immediately",
+        "To measure blood pressure",
+        "To splint the arm"
+    ],
+    answer: "To decompress the stomach and reduce gas/fluid distension pressing on the lungs"
+},
+{
+    question: "Why is echocardiography performed before surgical repair in congenital diaphragmatic hernia?",
+    options: [
+        "To evaluate the degree of pulmonary hypertension and cardiac status/function",
+        "To check vision acuity",
+        "To measure kidney stones",
+        "To test hearing thresholds"
+    ],
+    answer: "To evaluate the degree of pulmonary hypertension and cardiac status/function"
+},
+{
+    question: "Is congenital diaphragmatic hernia treated as a medical stabilization priority first before definitive surgical repair?",
+    options: [
+        "Yes; stabilizing oxygenation, ventilation, vital signs, and pulmonary hypertension first before operative repair",
+        "No; never stabilize before surgery under any circumstances",
+        "No; surgery is never needed in any case",
+        "It is cured only by drinking water"
+    ],
+    answer: "Yes; stabilizing oxygenation, ventilation, vital signs, and pulmonary hypertension first before operative repair"
+},
+{
+    question: "What does surgical repair of a diaphragmatic hernia involve?",
+    options: [
+        "Returning (reducing) the herniated abdominal contents back into the abdominal cavity and closing/repairing the diaphragmatic defect",
+        "Removing the entire diaphragm permanently",
+        "Transplanting a new head",
+        "Cutting the optic nerve"
+    ],
+    answer: "Returning (reducing) the herniated abdominal contents back into the abdominal cavity and closing/repairing the diaphragmatic defect"
+},
+{
+    question: "Why is a chest tube placed after thoracic/diaphragmatic repair?",
+    options: [
+        "To drain air/fluid and help re-expand the lung while monitoring the pleural space",
+        "To give oral medications",
+        "To tie the umbilical cord",
+        "To measure height"
+    ],
+    answer: "To drain air/fluid and help re-expand the lung while monitoring the pleural space"
+},
+        {
+    question: "What is esophageal atresia (EA)?",
+    options: [
+        "A congenital condition in which the esophagus is interrupted/closed (atretic) rather than forming a continuous tube to the stomach",
+        "A temporary enlargement of the gallbladder after meals",
+        "An acquired fracture of the collarbone in adolescents",
+        "Inflammation of the outer ear canal only"
+    ],
+    answer: "A congenital condition in which the esophagus is interrupted/closed (atretic) rather than forming a continuous tube to the stomach"
+},
+{
+    question: "What is a tracheoesophageal fistula (TEF)?",
+    options: [
+        "An abnormal connection (fistula) between the trachea (windpipe) and the esophagus",
+        "A normal valve at the base of the tongue",
+        "A benign cyst on the wrist",
+        "A fracture of the hip joint"
+    ],
+    answer: "An abnormal connection (fistula) between the trachea (windpipe) and the esophagus"
+},
+{
+    question: "In esophageal atresia / tracheoesophageal fistula classification (such as Type A, B, C, D, H), which type is described as the most common (around 85% of cases)?",
+    options: [
+        "Type C (esophageal atresia with a distal tracheoesophageal fistula)",
+        "Type A alone in 100% of cases",
+        "Type H in 95% of cases",
+        "None of the types occur in newborns"
+    ],
+    answer: "Type C (esophageal atresia with a distal tracheoesophageal fistula)"
+},
+{
+    question: "How is Type A described in the lecture?",
+    options: [
+        "Esophageal atresia without a fistula (upper and lower esophageal pouches separated, no connection to the trachea)",
+        "Two fistulas only with a completely normal esophagus",
+        "A condition limited to adults over age 50",
+        "Complete absence of the heart"
+    ],
+    answer: "Esophageal atresia without a fistula (upper and lower esophageal pouches separated, no connection to the trachea)"
+},
+{
+    question: "How is Type B described in the lecture?",
+    options: [
+        "Esophageal atresia with a proximal tracheoesophageal fistula (connecting the upper pouch to the trachea)",
+        "Normal swallowing with no upper pouch",
+        "A fistula between the stomach and the knee",
+        "Absence of the left kidney only"
+    ],
+    answer: "Esophageal atresia with a proximal tracheoesophageal fistula (connecting the upper pouch to the trachea)"
+},
+{
+    question: "How is Type H described in the lecture?",
+    options: [
+        "An H-shaped fistula (a single fistula connecting a continuous/non-atretic esophagus to the trachea)",
+        "Complete absence of both lungs",
+        "A tumor of the thyroid gland",
+        "A tear of the Achilles tendon"
+    ],
+    answer: "An H-shaped fistula (a single fistula connecting a continuous/non-atretic esophagus to the trachea)"
+},
+{
+    question: "What early clinical sign is classically seen in a newborn with esophageal atresia due to inability to swallow saliva?",
+    options: [
+        "Excessive drooling / salivation / foamy secretions (\"bubbly\" saliva) requiring frequent suctioning",
+        "Immediate ability to eat solid meals at 1 hour of age",
+        "Severe lower-leg swelling only",
+        "Hearing loss at birth"
+    ],
+    answer: "Excessive drooling / salivation / foamy secretions (\"bubbly\" saliva) requiring frequent suctioning"
+},
+{
+    question: "What happens when a nasogastric / feeding tube (Ryle tube, e.g., size 10) is passed into the upper esophageal pouch in esophageal atresia?",
+    options: [
+        "It meets resistance/stops and may coil in the upper pouch, which can be seen on a chest X-ray",
+        "It passes smoothly into the small intestine with no resistance in every case",
+        "It immediately cures the fistula",
+        "It measures blood glucose"
+    ],
+    answer: "It meets resistance/stops and may coil in the upper pouch, which can be seen on a chest X-ray"
+},
+{
+    question: "Why is aspiration pneumonia a major risk in infants with esophageal atresia / tracheoesophageal fistula?",
+    options: [
+        "Because saliva/secretions (and in some types, gastric/reflux contents) can enter the airway/trachea and reach the lungs",
+        "Because newborns never breathe air",
+        "Because suctioning is forbidden in hospitals",
+        "Because the esophagus produces excess bile"
+    ],
+    answer: "Because saliva/secretions (and in some types, gastric/reflux contents) can enter the airway/trachea and reach the lungs"
+},
+{
+    question: "Why can abdominal distension with air/gas occur in Type C (distal fistula)?",
+    options: [
+        "Because air from the trachea/airway can pass through the distal fistula into the lower esophagus, stomach, and bowel",
+        "Because the baby swallows large rocks",
+        "Because gas is produced inside the skull",
+        "Because the diaphragm is completely removed"
+    ],
+    answer: "Because air from the trachea/airway can pass through the distal fistula into the lower esophagus, stomach, and bowel"
+},
+{
+    question: "What does the mnemonic / acronym \"VACTERL\" refer to in association with esophageal atresia / TEF?",
+    options: [
+        "Associated congenital anomalies involving Vertebral, Anal (anorectal), Cardiac, Tracheo-Esophageal, Renal, and Limb systems",
+        "Types of antibiotics given for acne",
+        "Stages of sleep in adults",
+        "Layers of the skin only"
+    ],
+    answer: "Associated congenital anomalies involving Vertebral, Anal (anorectal), Cardiac, Tracheo-Esophageal, Renal, and Limb systems"
+},
+{
+    question: "Why is evaluating cardiac status / anomalies so important before deciding on definitive surgical repair in an infant with esophageal atresia / TEF?",
+    options: [
+        "Because severe or unstable congenital heart anomalies increase operative risk and influence whether staged repair vs. single-stage primary repair is safer",
+        "Because heart rate is not measured before anesthesia",
+        "Because cardiac anomalies only appear at age 40",
+        "Because the heart has no role in oxygenation"
+    ],
+    answer: "Because severe or unstable congenital heart anomalies increase operative risk and influence whether staged repair vs. single-stage primary repair is safer"
+},
+{
+    question: "What does ligation of the fistula achieve during surgical repair?",
+    options: [
+        "It closes/divides the abnormal connection between the trachea and esophagus to prevent ongoing air leak and aspiration through the fistula",
+        "It removes both lungs",
+        "It lengthens the femur",
+        "It stops urine production"
+    ],
+    answer: "It closes/divides the abnormal connection between the trachea and esophagus to prevent ongoing air leak and aspiration through the fistula"
+},
+{
+    question: "What is primary anastomosis in esophageal atresia repair?",
+    options: [
+        "Joining/reconnecting the upper and lower esophageal segments in a single operation when the infant is stable and the gap between segments is short enough",
+        "Leaving the esophagus disconnected forever without any follow-up",
+        "Removing the stomach and spleen",
+        "Performing a skin graft on the forehead"
+    ],
+    answer: "Joining/reconnecting the upper and lower esophageal segments in a single operation when the infant is stable and the gap between segments is short enough"
+},
+{
+    question: "When a staged approach is used (such as ligating the fistula and placing a gastrostomy for feeding when the baby is unstable, has major cardiac anomalies, or has a long gap), what is a gastrostomy used for?",
+    options: [
+        "Providing enteral nutrition/feeding directly into the stomach until definitive esophageal continuity is established",
+        "Draining cerebrospinal fluid from the spine",
+        "Testing eyesight",
+        "Measuring oxygen saturation"
+    ],
+    answer: "Providing enteral nutrition/feeding directly into the stomach until definitive esophageal continuity is established"
+},
+{
+    question: "Why is a chest tube placed after thoracotomy/thoracic repair and monitored postoperatively?",
+    options: [
+        "To drain air/fluid from the pleural space, help lung re-expansion, and monitor for complications such as air leak, pneumothorax, or bleeding/leakage",
+        "To administer oral milk feeds",
+        "To immobilize the ankle",
+        "To check pupil size"
+    ],
+    answer: "To drain air/fluid from the pleural space, help lung re-expansion, and monitor for complications such as air leak, pneumothorax, or bleeding/leakage"
+},
+{
+    question: "Why is a follow-up X-ray (such as a chest X-ray) important after esophageal atresia / TEF surgery?",
+    options: [
+        "To check chest tube position/lung expansion/air or fluid collections and evaluate for any leak at the esophageal anastomosis before or during advancing feeds",
+        "To check bone density in the foot",
+        "To diagnose dental cavities",
+        "To measure hair growth"
+    ],
+    answer: "To check chest tube position/lung expansion/air or fluid collections and evaluate for any leak at the esophageal anastomosis before or during advancing feeds"
+},
+        {
+            question: "Concerning infantile intussusception the following statements are true except that it:",
+            options: ["Usually occurs during the first year of life.", "Causes recurrent attacks of severe colicky abdominal pain.", "Is characterized by the passage of \"red-currant jelly\" stool.", "Can be diagnosed without radiological examination.", "Always requires urgent operation."],
+            answer: "Always requires urgent operation.",
+        }
+    ],
+    tf: [
+        {
+            question: "Most common type of esophageal atresia is type 2",
+            options: ["True", "False"],
+            answer: "False",
+        },
+                {
+            question: "A retractile testis is a true undescended testis that always requires urgent surgery at 6 months of age.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "An ascending testis may be noticed after a previously descended testis moves upward, including after inguinal surgery due to adhesions or fibrosis.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Cutting the vas deferens on both sides can lead to infertility because it blocks sperm transport.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Pyloric stenosis is typically present in a 20-year-old adult with bilious vomiting and diarrhea.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "An infant with pyloric stenosis and severe dehydration/electrolyte imbalance should be resuscitated and corrected before undergoing surgery.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "In pyloromyotomy, the surgeon cuts the hypertrophied muscle while avoiding perforation of the gastric/duodenal mucosa.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+    question: "Morgagni hernia is classically located anteriorly in the diaphragm, whereas Bochdalek hernia is located posteriorly.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Every infant with congenital diaphragmatic hernia has severe symptoms at birth; small defects can never be asymptomatic or present later.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Pulmonary hypoplasia and pulmonary hypertension are major contributors to morbidity and mortality in congenital diaphragmatic hernia.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "During resuscitation of a newborn with congenital diaphragmatic hernia, decompressing the stomach with a nasogastric tube helps prevent bowel distension from further compressing the lungs.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Surgical repair of congenital diaphragmatic hernia is performed only after stabilizing the baby's respiratory status, vital signs, and pulmonary hypertension.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "A traumatic diaphragmatic injury after a severe accident is congenital rather than acquired.",
+    options: ["True", "False"],
+    answer: "False"
+},
+        {
+    question: "Type C (esophageal atresia with a distal tracheoesophageal fistula) is the most common form, accounting for roughly 85% of cases.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "In Type A esophageal atresia, there is a fistula connecting the lower esophagus to the trachea in every patient.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Frequent suctioning of oral/pharyngeal secretions helps reduce the risk of aspiration in a newborn awaiting esophageal atresia / TEF evaluation and repair.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "An anastomotic leak after esophageal repair is harmless and never requires monitoring or prompt attention.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Infants with esophageal atresia / tracheoesophageal fistula should be screened for associated congenital anomalies, including cardiac defects as part of VACTERL.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Single-stage primary anastomosis is always chosen regardless of whether the infant is unstable or has a wide gap between the esophageal ends.",
+    options: ["True", "False"],
+    answer: "False"
+},
+        {
+            question: "In congenital cloaca, there is a single common channel for the urinary, genital, and gastrointestinal tracts.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "In a child with anorectal malformation, the anal area must be examined before waiting for imaging.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "On plain abdominal X-ray in intestinal obstruction, multiple air-fluid levels are seen.",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "During an invertogram, the child is placed prone with the pelvis elevated and a radio-opaque marker (such as a coin) at the expected anal site so the distance from distal gas to the anal marker can be measured.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "In VACTERL syndrome, every patient must have all anomalies simultaneously rather than one or more components.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "In a child with intussusception and signs of perforation, peritonitis (guarding/rigidity), shock/dehydration, or red currant jelly stool, non-operative air/hydrostatic reduction is safe and preferred over surgical exploration.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+                {
+            question: "Clinical examination and imaging (such as contrast enema) alone are sufficient to definitively confirm Hirschsprung disease without taking a tissue biopsy.",
+            options: ["True", "False"],
+            answer: "False",
+        },
+                {
+            question: "Most common malignant tumour following neglected undescended testis is choriocarcinoma",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Hydrostatic reduction for intussusception may cause septic peritonitis",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "The most accurate diagnostic tool for UDT is laparoscopy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Most common type of anorectal malformation is rectourethral fistula",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Hydrocele should be operated once diagnosed",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Repair of esophageal atresia can be done using thoracoscopy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Most common presentation of a baby with esophageal atresia is excessive salivation",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Baby with CDH should be put in mechanical ventilator strictly after birth",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Bochdaleck type of CDH means an anterior defect",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Most common presentation of CDH is cyanosis",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "VACTREL is associative syndrome including TEF and anorectal malformation",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Pulmonary hypertension is highly associated with CDH",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "CHIPS is characterized by projectile bilious vomiting",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "CHIPS is diagnosed with pyloric thickness less than 4mm",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Most common complication of baby with CHIPS is Dehydration and shock",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "CHIPS is surgically operated by Ramstedt pyloromyotomy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "High ARMs is surgically managed by PSARP",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Rectovestibular fistula is considered most common type of ARM in males",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Hirschsprung disease means absence of ganglion cells in colonic submucosa",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "In patient with Hirschsprung disease, Transition zone is found between two ganglionic zone",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "HD is responding well for medical ttt",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Operation done for HD is TEPT",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Delayed passage of meconium is highly suggestive for HD",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Idiopathic constipation is early presented rather than HD",
+            options: ["True", "False"],
+            answer: "False",
+        },
+                {
+            question: "Non palpable UDT should be managed by laparoscopy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Most suitable time for operation for UDT is one year",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Operation of choice for palpable UDT is orchiopexy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Vas deferens should be cut during orchiopexy",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Orchiopexy means fixation of testis in subdartos pouch",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Rectal biopsy is golden role for diagnosis of HD",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Coiled ryle is confirmatory radiographic sign for TEF",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Repair of congenital inguinal hernia can be delayed for age of one year",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Repair of umbilical hernia should be done at birth",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Operation of choice for congenital inguinal hernia is mesh repair",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Pampiniform plexus is from the content of spermatic cord",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Post wall of inguinal canal is formed from fascia transversalis",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Operation of choice for cleft palate is millard's repair",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Operation of choice for ileal atresia is kimura operation",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Operation of choice for long segment HD is laparoscopic assisted TEPT",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Obstructed inguinal hernia is presented with non bilious vomiting",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Incisional hernia means hernia on top of previous scar",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Cleft lip repair should be done at age of one year",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "High ARM should be operated for pena colostomy at birth",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Cleft palate repair better be done at age of 10 months",
+            options: ["True", "False"],
+            answer: "True",
+        },
+                {
+            question: "Congenital hydrocele should be operated at birth",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Circumcision can be done using plastibells",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Circumcision should be done in baby with hypospadias",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "One complication of non circumcision is recurrent balanitis",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Bleeding is the most serious complication after circumcision",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Incarcerated inguinal hernia is presented with acute abdomen",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Palatoplasty is done using vicryl sutures",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Buried penis is common complication after overcircumcision",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "One of serious complication of HD is intestinal obstruction",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Hypovolemic shock is associated with hypertension",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Hemorrhage is a common cause for septic shock",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Case with NIO should be managed with nasogastric tube",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "In cases having laparotomy..oral feeding started two hours postoperatively?",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Duodenal web can cause partial intestinal obstruction?",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Rectal biopsy with ganglionic colon should go for colectomy",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Management of wilms tumor is radical nephrectomy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Symptoms of pyloric stenosis started two days after birth",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "First radiological tool for diagnosis of CDH is xray",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Peeping testis can be managed either open approach or laparoscopic",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Baby with TEF should be suctioned very well",
+            options: ["True", "False"],
+            answer: "True",
+        },
+                {
+            question: "Nursing care for abdominal exploration regarding ryle tubes and drains",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Hypospadias means presence of urethral opening above its normal site",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "TIP repair is common operation for hypospadias repair",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Urethrocutaneous fistula means track between urinary bladder and penile skin",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Circumcision can be done using gomco clamp",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Circumcision must be done without anesthesia",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Inguinal hernia in pediatrics cannot be done using laparoscopy",
+            options: ["True", "False"],
+            answer: "False",
+        },
+        {
+            question: "Prolene is nonabsorbable sutures",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Appendectomy better be done using laparoscopy",
+            options: ["True", "False"],
+            answer: "True",
+        },
+        {
+            question: "Wound care is important for guarding against wound infection",
+            options: ["True", "False"],
+            answer: "True",
+        },
+    ]
+},
 evidenceBasedPractice: {
     mcq: [
         {
