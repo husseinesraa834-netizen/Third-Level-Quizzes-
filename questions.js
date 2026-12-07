@@ -3,6 +3,2305 @@ const questionBank = {
     pediatricMedicine: {
     mcq: [
         {
+    question: "Which of the following is a predisposing factor for rheumatic fever?",
+    options: [
+        "High socioeconomic status",
+        "Viral pharyngitis",
+        "Family history of rheumatic fever",
+        "Vaccination history"
+    ],
+    answer: "Family history of rheumatic fever"
+},
+{
+    question: "What is the peak age for the presentation of rheumatic fever?",
+    options: [
+        "2 years",
+        "5 years",
+        "8 years",
+        "15 years"
+    ],
+    answer: "8 years"
+},
+{
+    question: "Which of the following best describes the type of arthritis seen in rheumatic fever?",
+    options: [
+        "Non-inflammatory and chronic",
+        "Fixed and localized",
+        "Migratory and affects large joints",
+        "Degenerative and symmetrical"
+    ],
+    answer: "Migratory and affects large joints"
+},
+{
+    question: "Which of the following best describes carditis in rheumatic fever?",
+    options: [
+        "It affects only the heart valves",
+        "It involves all layers of the heart (pancarditis)",
+        "It is limited to the myocardium only",
+        "It causes acute coronary artery inflammation"
+    ],
+    answer: "It involves all layers of the heart (pancarditis)"
+},
+{
+    question: "What is the characteristic finding during auscultation in pericarditis associated with rheumatic fever?",
+    options: [
+        "Muffled heart sounds",
+        "Pericardial friction rub",
+        "Continuous murmur",
+        "S3 gallop"
+    ],
+    answer: "Pericardial friction rub"
+},
+{
+    question: "What is a possible complication of myocarditis in rheumatic fever?",
+    options: [
+        "Hypertension",
+        "Heart failure",
+        "Renal failure",
+        "Stroke"
+    ],
+    answer: "Heart failure"
+},
+{
+    question: "Which of the following murmur findings strongly suggests rheumatic carditis?",
+    options: [
+        "Continuous murmur since birth",
+        "Murmur heard best when lying on the left side",
+        "Systolic murmur heard only during fever",
+        "Change in character of a previously known murmur"
+    ],
+    answer: "Murmur heard best when lying on the left side"
+},
+{
+    question: "Which of the following best describes the typical presentation of Sydenham chorea in rheumatic fever?",
+    options: [
+        "Occurs 8 months after streptococcal infection with involuntary movements and emotional instability",
+        "Occurs 2 weeks after streptococcal infection with muscle cramps and fever",
+        "Occurs 2–6 months after streptococcal infection with involuntary movements and emotional instability",
+        "Occurs 2 years after streptococcal infection with generalized fatigue and joint stiffness"
+    ],
+    answer: "Occurs 2–6 months after streptococcal infection with involuntary movements and emotional instability"
+},
+{
+    question: "Which of the following combinations is sufficient to diagnose an initial attack of rheumatic fever according to the Jones criteria?",
+    options: [
+        "1 major + 1 minor + evidence of streptococcal infection",
+        "2 major + no evidence of streptococcal infection",
+        "2 minor + evidence of streptococcal infection",
+        "1 major + 2 minor + evidence of streptococcal infection"
+    ],
+    answer: "1 major + 2 minor + evidence of streptococcal infection"
+},
+{
+    question: "Which of the following combinations is acceptable for diagnosing a recurrent attack of rheumatic fever?",
+    options: [
+        "1 major only",
+        "3 minor manifestations without evidence of GABHS infection",
+        "3 minor manifestations with evidence of GABHS infection",
+        "1 major and 1 minor with evidence of GABHS infection"
+    ],
+    answer: "3 minor manifestations with evidence of GABHS infection"
+},
+{
+    question: "Which of the following drugs is the treatment of choice for arthritis in rheumatic fever?",
+    options: [
+        "Penicillin",
+        "Paracetamol",
+        "Salicylates (aspirin)",
+        "Steroids"
+    ],
+    answer: "Salicylates (aspirin)"
+},
+{
+    question: "Which of the following drugs is commonly used to treat severe carditis in rheumatic fever?",
+    options: [
+        "Ibuprofen",
+        "Paracetamol",
+        "Steroid (prednisone)",
+        "Amoxicillin"
+    ],
+    answer: "Steroid (prednisone)"
+},
+{
+    question: "In the primary prevention of rheumatic fever, what is the appropriate dose of benzathine penicillin G for a child weighing 20 kg?",
+    options: [
+        "1,200,000 IU IM",
+        "600,000 IU IM",
+        "400,000 IU IM",
+        "No antibiotic needed"
+    ],
+    answer: "600,000 IU IM"
+},
+{
+    question: "How is rheumatic fever best classified?",
+    options: [
+        "Autoimmune degenerative disease",
+        "Inflammatory disease following streptococcal infection",
+        "Genetic cardiac malformation",
+        "Viral illness affecting the joints"
+    ],
+    answer: "Inflammatory disease following streptococcal infection"
+},
+{
+    question: "Which of the following is necessary for diagnosing rheumatic fever?",
+    options: [
+        "Positive rheumatoid factor",
+        "Elevated ESR alone",
+        "Evidence of recent streptococcal infection",
+        "Low hemoglobin level"
+    ],
+    answer: "Evidence of recent streptococcal infection"
+},
+{
+    question: "Which of the following is a typical feature of arthritis in rheumatic fever?",
+    options: [
+        "It affects small joints and is non-painful",
+        "It is a painless swelling with no redness or heat",
+        "It causes painful, hot, red, and swollen joints with fever",
+        "It is associated with deformity and joint destruction"
+    ],
+    answer: "It causes painful, hot, red, and swollen joints with fever"
+},
+{
+    question: "All of the following are considered major criteria of rheumatic fever EXCEPT:",
+    options: [
+        "Carditis",
+        "Subcutaneous nodules",
+        "Erythema marginatum",
+        "Fever"
+    ],
+    answer: "Fever"
+},
+{
+    question: "All of the following are considered minor criteria of rheumatic fever EXCEPT:",
+    options: [
+        "Arthralgia",
+        "Elevated ESR or CRP",
+        "Fever",
+        "Chorea"
+    ],
+    answer: "Chorea"
+},
+{
+    question: "Which of the following is most likely associated with systemic venous congestion?",
+    options: [
+        "Dyspnea and orthopnea",
+        "Pink frothy sputum",
+        "Elevated jugular venous pressure (right-sided heart failure)",
+        "Fine crackles heard over lung bases"
+    ],
+    answer: "Elevated jugular venous pressure (right-sided heart failure)"
+},
+{
+    question: "Which of the following symptoms is most commonly associated with pulmonary congestion?",
+    options: [
+        "Leg swelling",
+        "Abdominal distension",
+        "Shortness of breath with tachypnea and wheezing",
+        "Neck vein distension"
+    ],
+    answer: "Shortness of breath with tachypnea and wheezing"
+},
+{
+    question: "Which of the following correctly defines anemia?",
+    options: [
+        "Increase in RBC count above normal for age and sex",
+        "Reduction in hemoglobin only without change in RBC count",
+        "Reduction in RBC count or Hb% below normal ranges for age and sex (-2 SD)",
+        "Reduction in hematocrit only regardless of age"
+    ],
+    answer: "Reduction in RBC count or Hb% below normal ranges for age and sex (-2 SD)"
+},
+{
+    question: "Which of the following best defines hemolytic anemia?",
+    options: [
+        "RBC lifespan longer than 120 days",
+        "Decreased RBC production in bone marrow",
+        "Increased RBC destruction >1% per day or lifespan <100 days",
+        "Iron deficiency due to chronic blood loss"
+    ],
+    answer: "Increased RBC destruction >1% per day or lifespan <100 days"
+},
+{
+    question: "What is the expected normal hemoglobin level in a healthy 2-month-old infant?",
+    options: [
+        "13.5 g/dL",
+        "12.0 g/dL",
+        "9.0 g/dL",
+        "10.5 g/dL"
+    ],
+    answer: "9.0 g/dL"
+},
+{
+    question: "A 3-year-old child has a hemoglobin level of 10 g/dL. How is this value classified?",
+    options: [
+        "Normal for age",
+        "Below normal for age",
+        "Above normal for age",
+        "Normal for neonates only"
+    ],
+    answer: "Below normal for age"
+},
+{
+    question: "Which of the following hemoglobin levels is considered normal for a 17-year-old male adolescent?",
+    options: [
+        "10.5 g/dL",
+        "11.5 g/dL",
+        "12.0 g/dL",
+        "13.0 g/dL"
+    ],
+    answer: "13.0 g/dL"
+},
+        {
+    question: "A 5-year-old boy has a hemoglobin level of 10.5 g/dL during a routine check-up. What should be the expected normal hemoglobin level for his age?",
+    options: [
+        "9.0 g/dL",
+        "10.0 g/dL",
+        "11.5 g/dL",
+        "13.0 g/dL"
+    ],
+    answer: "11.5 g/dL"
+},
+{
+    question: "A 2-year-old child presents with irritability, poor attention span, frequent breath-holding spells, and delayed motor development. Which deficiency is most likely responsible?",
+    options: [
+        "Vitamin D deficiency",
+        "Iodine deficiency",
+        "Iron deficiency",
+        "Vitamin B12 deficiency"
+    ],
+    answer: "Iron deficiency"
+},
+{
+    question: "Which of the following is a recognized central nervous system manifestation of iron deficiency in children?",
+    options: [
+        "Night blindness and photophobia",
+        "Breath-holding spells and decreased attention span",
+        "Seizures and hypotonia",
+        "Visual hallucinations and euphoria"
+    ],
+    answer: "Breath-holding spells and decreased attention span"
+},
+{
+    question: "What is the earliest clinical improvement observed after starting iron therapy in a child with iron deficiency anemia?",
+    options: [
+        "Increase in hemoglobin level",
+        "Normalization of serum ferritin",
+        "Improvement in irritability and attention span",
+        "Correction of papilledema"
+    ],
+    answer: "Improvement in irritability and attention span"
+},
+{
+    question: "Which of the following best describes the type of anemia commonly seen in iron deficiency?",
+    options: [
+        "Normocytic normochromic anemia",
+        "Macrocytic hypochromic anemia",
+        "Microcytic hypochromic anemia",
+        "Macrocytic normochromic anemia"
+    ],
+    answer: "Microcytic hypochromic anemia"
+},
+{
+    question: "Which laboratory pattern is most typical of active iron deficiency anemia?",
+    options: [
+        "Increased serum iron and increased ferritin",
+        "Decreased serum ferritin and serum iron, increased iron-binding capacity",
+        "Normal serum iron, increased ferritin, decreased iron-binding capacity",
+        "Increased serum iron and decreased iron-binding capacity"
+    ],
+    answer: "Decreased serum ferritin and serum iron, increased iron-binding capacity"
+},
+{
+    question: "Which of the following statements about glucose-6-phosphate dehydrogenase (G6PD) deficiency is correct?",
+    options: [
+        "It is an autosomal dominant disorder affecting both sexes equally",
+        "It is an X-linked disorder that commonly affects males",
+        "It is more common in females due to hormonal effects",
+        "It is a mitochondrial disorder transmitted only through mothers"
+    ],
+    answer: "It is an X-linked disorder that commonly affects males"
+},
+{
+    question: "Which of the following can trigger hemolytic episodes in patients with G6PD deficiency?",
+    options: [
+        "Paracetamol, dairy products, and citrus fruits",
+        "Sulfonamides, fava beans, naphthalene, and antipyretics",
+        "Antacids, bananas, and multivitamins",
+        "Iron supplements and antihistamines"
+    ],
+    answer: "Sulfonamides, fava beans, naphthalene, and antipyretics"
+},
+{
+    question: "Which of the following is a common presentation during an acute hemolytic crisis in G6PD deficiency?",
+    options: [
+        "Hypertension, rash, and bradycardia",
+        "Pallor, jaundice, and dark red urine",
+        "Fever, sweating, and blurred vision",
+        "Cyanosis, dry mouth, and constipation"
+    ],
+    answer: "Pallor, jaundice, and dark red urine"
+},
+{
+    question: "What is the most common type of anemia seen in glucose-6-phosphate dehydrogenase (G6PD) deficiency?",
+    options: [
+        "Microcytic hypochromic anemia",
+        "Normocytic normochromic anemia",
+        "Macrocytic hyperchromic anemia",
+        "Dimorphic anemia"
+    ],
+    answer: "Normocytic normochromic anemia"
+},
+{
+    question: "Which of the following is commonly seen in the gastrointestinal manifestations of iron deficiency?",
+    options: [
+        "Polyphagia, epistaxis, and tremors",
+        "Anorexia, pica, atrophic glossitis, and dysphagia",
+        "Hyperphagia, vomiting, and ascites",
+        "Hematemesis, bradycardia, and constipation"
+    ],
+    answer: "Anorexia, pica, atrophic glossitis, and dysphagia"
+},
+{
+    question: "All of the following can trigger hemolytic episodes in G6PD deficiency EXCEPT:",
+    options: [
+        "Fava beans",
+        "Vitamin C",
+        "Antimalarial drugs",
+        "Hypertension"
+    ],
+    answer: "Hypertension"
+},
+{
+    question: "Which of the following is true regarding the management of G6PD deficiency with hemolytic anemia?",
+    options: [
+        "Whole blood transfusion is preferred if Hb <9 g/dL",
+        "Avoidance of oxidative drugs is not necessary",
+        "Treatment involves giving packed RBCs if Hb drops below 9 g/dL",
+        "Iron supplements are the first-line treatment"
+    ],
+    answer: "Treatment involves giving packed RBCs if Hb drops below 9 g/dL"
+},
+{
+    question: "What is the mode of inheritance of hereditary spherocytosis?",
+    options: [
+        "X-linked recessive",
+        "Autosomal recessive",
+        "Autosomal dominant",
+        "Mitochondrial"
+    ],
+    answer: "Autosomal dominant"
+},
+{
+    question: "What is the confirmatory diagnostic test used for hereditary spherocytosis?",
+    options: [
+        "Coombs test",
+        "Hemoglobin electrophoresis",
+        "Osmotic fragility test",
+        "Reticulocyte count"
+    ],
+    answer: "Osmotic fragility test"
+},
+{
+    question: "How is hereditary spherocytosis best classified?",
+    options: [
+        "Acute anemia",
+        "Chronic hemolytic anemia",
+        "Megaloblastic anemia",
+        "Aplastic anemia"
+    ],
+    answer: "Chronic hemolytic anemia"
+},
+{
+    question: "What is the definitive treatment option for severe hereditary spherocytosis?",
+    options: [
+        "Iron therapy",
+        "Splenectomy",
+        "Blood transfusion",
+        "Bone marrow transplant"
+    ],
+    answer: "Splenectomy"
+},
+{
+    question: "What is the mode of inheritance of thalassemia?",
+    options: [
+        "Autosomal dominant",
+        "Autosomal recessive",
+        "X-linked recessive",
+        "Mitochondrial"
+    ],
+    answer: "Autosomal recessive"
+},
+{
+    question: "Which type of thalassemia is also known as Cooley's anemia?",
+    options: [
+        "Beta-thalassemia minor",
+        "Alpha-thalassemia trait",
+        "Beta-thalassemia major",
+        "Beta-thalassemia intermediate"
+    ],
+    answer: "Beta-thalassemia major"
+},
+{
+    question: "Which type of beta-thalassemia is characterized by a hemoglobin level usually higher than 7 g/dL?",
+    options: [
+        "Minor",
+        "Intermediate",
+        "Major",
+        "Alpha trait"
+    ],
+    answer: "Intermediate"
+},
+{
+    question: "Which of the following is the most common form of beta-thalassemia?",
+    options: [
+        "Alpha-thalassemia major",
+        "Beta-thalassemia minor",
+        "Beta-thalassemia intermediate",
+        "Beta-thalassemia major"
+    ],
+    answer: "Beta-thalassemia major"
+},
+{
+    question: "Which of the following symptoms in thalassemia is caused by hemolysis (destruction of RBCs)?",
+    options: [
+        "Dizziness",
+        "Bone pain",
+        "Dark-colored urine",
+        "Abdominal swelling"
+    ],
+    answer: "Dark-colored urine"
+},
+{
+    question: "Which of the following is a manifestation of anemia in beta-thalassemia major?",
+    options: [
+        "Anorexia",
+        "Hepatomegaly",
+        "Skeletal deformities",
+        "Thalassemic facies"
+    ],
+    answer: "Anorexia"
+},
+{
+    question: "Which of the following is caused by increased medullary erythropoiesis?",
+    options: [
+        "Dyspnea on effort",
+        "Cardiac decompensation",
+        "Skeletal deformities",
+        "Hepatomegaly"
+    ],
+    answer: "Skeletal deformities"
+},
+{
+    question: "What causes hepatomegaly in beta-thalassemia major?",
+    options: [
+        "Cardiac failure",
+        "Iron deficiency",
+        "Extramedullary erythropoiesis",
+        "Bone marrow suppression"
+    ],
+    answer: "Extramedullary erythropoiesis"
+},
+{
+    question: "All of the following are complications of beta-thalassemia major EXCEPT:",
+    options: [
+        "Hemosiderosis",
+        "Pigment gallstones",
+        "Liver cirrhosis",
+        "Nephrotic syndrome"
+    ],
+    answer: "Nephrotic syndrome"
+},
+        {
+    question: "Which of the following is not commonly seen as a complication of thalassemia?",
+    options: [
+        "Aplastic crisis",
+        "Pulmonary hemosiderosis",
+        "Hyperthyroidism",
+        "Cardiac complications"
+    ],
+    answer: "Hyperthyroidism"
+},
+{
+    question: "What type of anemia is typically seen in patients with thalassemia?",
+    options: [
+        "Macrocytic hyperchromic",
+        "Normocytic normochromic",
+        "Microcytic hypochromic",
+        "Hemolytic normocytic"
+    ],
+    answer: "Microcytic hypochromic"
+},
+{
+    question: "Which of the following findings is increased in the peripheral blood of a patient with beta-thalassemia major?",
+    options: [
+        "Reticulocyte count",
+        "Platelet count",
+        "MCV",
+        "Neutrophils"
+    ],
+    answer: "Reticulocyte count"
+},
+{
+    question: "Which of the following red blood cell abnormalities is commonly seen in the peripheral blood smear of a patient with thalassemia?",
+    options: [
+        "Schistocytes",
+        "Target cells",
+        "Spherocytes",
+        "Tear drop cells"
+    ],
+    answer: "Target cells"
+},
+{
+    question: "Which of the following laboratory findings best differentiates thalassemia from iron deficiency anemia?",
+    options: [
+        "Decreased hemoglobin",
+        "Increased reticulocyte count",
+        "Elevated serum ferritin",
+        "Microcytic hypochromic RBCs"
+    ],
+    answer: "Elevated serum ferritin"
+},
+{
+    question: "Which of the following is most likely to be decreased in a patient with beta-thalassemia major?",
+    options: [
+        "Serum iron",
+        "Total iron-binding capacity (TIBC)",
+        "Serum ferritin",
+        "Reticulocyte count"
+    ],
+    answer: "Total iron-binding capacity (TIBC)"
+},
+{
+    question: "What is the most accurate investigation used to confirm the diagnosis of beta-thalassemia?",
+    options: [
+        "Complete blood count (CBC)",
+        "Reticulocyte count",
+        "Hemoglobin electrophoresis",
+        "Peripheral blood smear"
+    ],
+    answer: "Hemoglobin electrophoresis"
+},
+{
+    question: "Ultrasound is helpful in patients with thalassemia for detecting which of the following?",
+    options: [
+        "Spherocytes",
+        "Pigment gallstones",
+        "Bone deformities",
+        "Target cells"
+    ],
+    answer: "Pigment gallstones"
+},
+{
+    question: "Cardiomegaly seen on echocardiography in patients with thalassemia is mainly due to:",
+    options: [
+        "Chronic infections",
+        "Vitamin B12 deficiency",
+        "Iron overload",
+        "Dehydration"
+    ],
+    answer: "Iron overload"
+},
+{
+    question: "The most common life-threatening complications of beta-thalassemia major involve which of the following organs?",
+    options: [
+        "Lungs, brain, pancreas",
+        "Heart, liver, spleen",
+        "Kidney, intestines, lungs",
+        "Bones, skin, lymph nodes"
+    ],
+    answer: "Heart, liver, spleen"
+},
+{
+    question: "What is the target hemoglobin level to be maintained in a patient with beta-thalassemia major?",
+    options: [
+        "6–7 g/dL",
+        "7–8 g/dL",
+        "8–9.5 g/dL",
+        "Above 12 g/dL"
+    ],
+    answer: "8–9.5 g/dL"
+},
+{
+    question: "In beta-thalassemia major, what is the appropriate treatment if the hemoglobin level drops below 8 g/dL?",
+    options: [
+        "Whole blood transfusion",
+        "Platelet transfusion",
+        "Packed red blood cell transfusion",
+        "Bone marrow biopsy"
+    ],
+    answer: "Packed red blood cell transfusion"
+},
+{
+    question: "In which of the following situations is splenectomy indicated in beta-thalassemia major?",
+    options: [
+        "Mild anemia with stable spleen size",
+        "Low ferritin levels",
+        "Huge spleen with hypersplenism",
+        "Normal hemoglobin with no symptoms"
+    ],
+    answer: "Huge spleen with hypersplenism"
+},
+{
+    question: "Hypersplenism in beta-thalassemia is diagnosed when all of the following are present EXCEPT:",
+    options: [
+        "Splenomegaly",
+        "Pancytopenia",
+        "Hypoactive bone marrow",
+        "Hyperactive bone marrow"
+    ],
+    answer: "Hypoactive bone marrow"
+},
+{
+    question: "What is the most appropriate treatment for hypersplenism with massive splenomegaly in a patient with beta-thalassemia major?",
+    options: [
+        "Iron chelation therapy",
+        "Splenectomy",
+        "Bone marrow transplant",
+        "Folic acid supplementation"
+    ],
+    answer: "Splenectomy"
+},
+{
+    question: "Which of the following is true regarding splenectomy in beta-thalassemia major?",
+    options: [
+        "It is preferred before age 2 to avoid splenic complications",
+        "No vaccination is needed before the surgery",
+        "It is performed after age 5, with proper vaccination",
+        "Vaccines are only given after the surgery"
+    ],
+    answer: "It is performed after age 5, with proper vaccination"
+},
+{
+    question: "What is the correct postoperative antibiotic protocol following splenectomy in beta-thalassemia major?",
+    options: [
+        "Antibiotics are not required after splenectomy",
+        "Antibiotics should be given for 2 days only",
+        "Antibiotics are given for at least 2 weeks to prevent infection",
+        "Antibiotics are given only if fever occurs"
+    ],
+    answer: "Antibiotics are given for at least 2 weeks to prevent infection"
+},
+{
+    question: "What is the most appropriate treatment plan for a child with beta-thalassemia major suffering from chronic anemia and iron overload?",
+    options: [
+        "Bone marrow transplantation + Vitamin B12",
+        "Iron supplementation + Splenectomy",
+        "Bone marrow transplantation + Iron chelation therapy",
+        "Oral folic acid + Corticosteroids"
+    ],
+    answer: "Bone marrow transplantation + Iron chelation therapy"
+},
+{
+    question: "During premarital screening, an HbA2 level above which of the following values suggests a beta-thalassemia carrier state?",
+    options: [
+        "2.5%",
+        "3.0%",
+        "3.5%",
+        "4.5%"
+    ],
+    answer: "3.5%"
+},
+{
+    question: "What is the correct definition of diarrhea?",
+    options: [
+        "Passage of blood with stool",
+        "Decrease in stool frequency and consistency",
+        "Increase in stool frequency and/or fluidity compared to the individual's normal pattern",
+        "Passage of formed stool more than three times per day"
+    ],
+    answer: "Increase in stool frequency and/or fluidity compared to the individual's normal pattern"
+},
+{
+    question: "Which type of diarrhea is defined as lasting more than 14 days but less than 30 days?",
+    options: [
+        "Acute diarrhea",
+        "Chronic diarrhea",
+        "Persistent diarrhea",
+        "Recurrent diarrhea"
+    ],
+    answer: "Persistent diarrhea"
+},
+{
+    question: "Acute diarrhea is defined as diarrhea that lasts for:",
+    options: [
+        "Less than 7 days",
+        "Less than 10 days",
+        "Less than 14 days",
+        "More than 14 days"
+    ],
+    answer: "Less than 14 days"
+},
+{
+    question: "Chronic diarrhea is defined as diarrhea that continues for:",
+    options: [
+        "More than 14 days",
+        "More than 3 weeks",
+        "More than 4 weeks",
+        "More than 6 weeks"
+    ],
+    answer: "More than 4 weeks"
+},
+{
+    question: "What is the medical term used when diarrhea is caused by an infection of the intestines?",
+    options: [
+        "Enterocolitis",
+        "Colitis",
+        "Gastroenteritis",
+        "Gastritis"
+    ],
+    answer: "Gastroenteritis"
+},
+{
+    question: "Which of the following is the most common viral cause of diarrhea in children?",
+    options: [
+        "Adenovirus",
+        "Norovirus",
+        "Rotavirus",
+        "Hepatitis A virus"
+    ],
+    answer: "Rotavirus"
+},
+        {
+    question: "Which of the following infections can cause diarrhea even though it originates outside the gastrointestinal tract?",
+    options: [
+        "Rotavirus",
+        "Salmonella",
+        "Otitis media",
+        "Giardia lamblia"
+    ],
+    answer: "Otitis media"
+},
+{
+    question: "Which of the following is a non-infectious cause of diarrhea?",
+    options: [
+        "Rotavirus",
+        "Giardia lamblia",
+        "Anxiety",
+        "Shigella"
+    ],
+    answer: "Anxiety"
+},
+{
+    question: "What is the correct definition of dysentery?",
+    options: [
+        "Increase in frequency and fluidity of stool",
+        "Passage of black tarry stool",
+        "Presence of blood in stool",
+        "Foul-smelling, fatty stool"
+    ],
+    answer: "Presence of blood in stool"
+},
+{
+    question: "Which of the following is a common cause of secretory diarrhea?",
+    options: [
+        "Shigella",
+        "Magnesium salts",
+        "Giardia",
+        "Lactose intolerance"
+    ],
+    answer: "Giardia"
+},
+{
+    question: "Invasive diarrhea is typically associated with:",
+    options: [
+        "Viral infection",
+        "Parasitic invasion with inflammation",
+        "Osmotic imbalance from lactose",
+        "Antibiotic use"
+    ],
+    answer: "Parasitic invasion with inflammation"
+},
+{
+    question: "Which of the following is an example of osmotic diarrhea?",
+    options: [
+        "Cholera",
+        "Shigella",
+        "Lactose intolerance",
+        "Giardia"
+    ],
+    answer: "Lactose intolerance"
+},
+{
+    question: "What is the primary mechanism by which viral diarrhea (Rotavirus) develops?",
+    options: [
+        "Invasion of colonic mucosa with inflammation",
+        "Inhibition of intestinal motility",
+        "Destruction of villus tips leading to impaired absorption",
+        "Stimulation of bile acid secretion"
+    ],
+    answer: "Destruction of villus tips leading to impaired absorption"
+},
+{
+    question: "What is the definition of dehydration?",
+    options: [
+        "Excess accumulation of fluid in body cavities",
+        "Increase in extracellular fluid volume",
+        "Abnormal loss of body water and electrolytes",
+        "Increase in blood volume and pressure"
+    ],
+    answer: "Abnormal loss of body water and electrolytes"
+},
+{
+    question: "Which of the following can cause dehydration?",
+    options: [
+        "Increased blood pressure",
+        "Excessive sweating and vomiting",
+        "High protein intake",
+        "Constipation"
+    ],
+    answer: "Excessive sweating and vomiting"
+},
+{
+    question: "Clinical signs of dehydration in children typically begin to appear after what percentage of body weight is lost?",
+    options: [
+        "2%",
+        "3%",
+        "5%",
+        "10%"
+    ],
+    answer: "5%"
+},
+{
+    question: "What is the normal range of serum sodium level in mEq/L?",
+    options: [
+        "120-130",
+        "125-140",
+        "135-145",
+        "145-155"
+    ],
+    answer: "135-145"
+},
+{
+    question: "In isotonic dehydration, the serum sodium level is typically:",
+    options: [
+        "<130 mEq/L",
+        "Between 130-150 mEq/L",
+        ">150 mEq/L",
+        "<120 mEq/L"
+    ],
+    answer: "Between 130-150 mEq/L"
+},
+{
+    question: "A child presenting with very dry tongue, intense thirst, and irritability is likely suffering from which type of dehydration?",
+    options: [
+        "Isotonic",
+        "Hypotonic",
+        "Hypertonic",
+        "Normovolemic"
+    ],
+    answer: "Hypertonic"
+},
+{
+    question: "Which of the following is a typical feature of hypotonic dehydration?",
+    options: [
+        "Serum sodium above 150 mEq/L",
+        "Woody tongue",
+        "Cellular dehydration",
+        "Convulsions due to brain edema"
+    ],
+    answer: "Convulsions due to brain edema"
+},
+{
+    question: "A child with dehydration presents with rapid deep breathing. What is the most likely acid-base disturbance?",
+    options: [
+        "Metabolic alkalosis",
+        "Respiratory alkalosis",
+        "Metabolic acidosis",
+        "Respiratory acidosis"
+    ],
+    answer: "Metabolic acidosis"
+},
+{
+    question: "Hypokalemia is typically associated with which of the following clinical signs?",
+    options: [
+        "Bradycardia",
+        "Woody tongue",
+        "Abdominal distension",
+        "Excessive salivation"
+    ],
+    answer: "Abdominal distension"
+},
+{
+    question: "What is the main cause of metabolic acidosis in a dehydrated child with severe diarrhea?",
+    options: [
+        "Excessive glucose in blood",
+        "Excess loss of bicarbonate",
+        "Increased potassium intake",
+        "Vomiting"
+    ],
+    answer: "Excess loss of bicarbonate"
+},
+{
+    question: "Which of the following potassium levels indicates hypokalemia?",
+    options: [
+        "2.8 mEq/L",
+        "4.3 mEq/L",
+        "5.1 mEq/L",
+        "5.8 mEq/L"
+    ],
+    answer: "2.8 mEq/L"
+},
+{
+    question: "A child who lost less than 5% of their body weight due to diarrhea is classified as having:",
+    options: [
+        "Moderate dehydration",
+        "Severe dehydration",
+        "Mild dehydration",
+        "No dehydration"
+    ],
+    answer: "Mild dehydration"
+},
+{
+    question: "A child with diarrhea is diagnosed with severe dehydration. What is the most likely percentage of body weight lost?",
+    options: [
+        "Less than 5%",
+        "Between 5% and 10%",
+        "More than 10%",
+        "Exactly 5%"
+    ],
+    answer: "More than 10%"
+},
+        {
+    question: "A child with diarrhea has lost about 7% of their body weight and shows signs of dry mouth and increased thirst. What is the most likely degree of dehydration?",
+    options: [
+        "No dehydration",
+        "Mild dehydration",
+        "Moderate dehydration",
+        "Severe dehydration"
+    ],
+    answer: "Moderate dehydration"
+},
+{
+    question: "In Plan A of diarrhea management (no dehydration), what is the correct action a mother should take after each episode of diarrhea?",
+    options: [
+        "Give antibiotics to stop diarrhea",
+        "Give the child half a cup (100 ml) of ORS solution",
+        "Stop breastfeeding immediately",
+        "Give the child one liter of water at once"
+    ],
+    answer: "Give the child half a cup (100 ml) of ORS solution"
+},
+{
+    question: "In Plan B management of some dehydration, how much ORS should be given to the child?",
+    options: [
+        "50 ml per kg body weight",
+        "75 ml per kg body weight",
+        "100 ml per kg body weight",
+        "200 ml per kg body weight"
+    ],
+    answer: "75 ml per kg body weight"
+},
+{
+    question: "In Plan C for managing severe dehydration, what is the correct initial fluid therapy if the child is in shock?",
+    options: [
+        "ORS 100 ml/kg over 4 hours",
+        "Ringer lactate 20 ml/kg bolus",
+        "Glucose water 5% 50 ml/kg",
+        "Normal saline 10 ml/kg slowly"
+    ],
+    answer: "Ringer lactate 20 ml/kg bolus"
+},
+{
+    question: "A child with severe dehydration but no signs of shock is admitted to the hospital. What is the correct fluid management?",
+    options: [
+        "Ringer lactate 20 ml/kg bolus",
+        "ORS 75 ml/kg orally",
+        "IV fluids 100 ml/kg over 6 hours",
+        "No treatment required"
+    ],
+    answer: "IV fluids 100 ml/kg over 6 hours"
+},
+{
+    question: "A 2-year-old child has had mild diarrhea since yesterday. He is alert, drinks well, his eyes are normal, tears are present, tongue is moist, and skin pinch returns quickly. What is the appropriate management?",
+    options: [
+        "Start IV fluids and admit the child to hospital",
+        "Give antibiotics and antidiarrheal medications",
+        "Give oral rehydration solution at 75 ml/kg over 4 hours and observe",
+        "Give extra fluids at home, continue feeding, and advise the mother about warning signs"
+    ],
+    answer: "Give extra fluids at home, continue feeding, and advise the mother about warning signs"
+},
+{
+    question: "A 1.5-year-old girl presents with 2-day history of diarrhea. She is restless and drinks eagerly. Her eyes are sunken, no tears are present, tongue is dry, and skin pinch returns slowly. What is the appropriate treatment?",
+    options: [
+        "Encourage breastfeeding only and send her home",
+        "Give oral rehydration solution 75 ml/kg over 4 hours and reassess",
+        "Start IV fluids immediately",
+        "Withhold feeding for 24 hours"
+    ],
+    answer: "Give oral rehydration solution 75 ml/kg over 4 hours and reassess"
+},
+{
+    question: "A 3-year-old boy is brought to the ER after 3 days of severe diarrhea. He is lethargic, drinks poorly, has very sunken eyes, no tears, very dry tongue, and skin pinch returns very slowly. What is the best initial management?",
+    options: [
+        "Begin oral fluids slowly at home",
+        "Give IV Ringer lactate 100 ml/kg monitor, and support airway and oxygen if needed",
+        "Give only antibiotics and send home",
+        "Give high doses of glucose and stop feeding"
+    ],
+    answer: "Give IV Ringer lactate 100 ml/kg monitor, and support airway and oxygen if needed"
+},
+{
+    question: "What is the most common age group affected by tonsillopharyngitis?",
+    options: [
+        "Below 1 year",
+        "1-3 years",
+        "4-7 years",
+        "10-12 years"
+    ],
+    answer: "4-7 years"
+},
+{
+    question: "What is the most common cause of tonsillopharyngitis?",
+    options: [
+        "Bacterial infection",
+        "Fungal infection",
+        "Viral infection",
+        "Allergic reaction"
+    ],
+    answer: "Viral infection"
+},
+{
+    question: "Which of the following viruses is commonly associated with conjunctivitis, rhinitis, and hoarseness in tonsillopharyngitis?",
+    options: [
+        "Coxsackie virus",
+        "Epstein-Barr virus",
+        "Streptococcus",
+        "Adenovirus"
+    ],
+    answer: "Adenovirus"
+},
+{
+    question: "Which bacterial organism is most commonly associated with severe tonsillopharyngitis and complications?",
+    options: [
+        "Staphylococcus aureus",
+        "Streptococcus pneumoniae",
+        "Group A beta-hemolytic streptococcus",
+        "Mycoplasma pneumoniae"
+    ],
+    answer: "Group A beta-hemolytic streptococcus"
+},
+{
+    question: "Which of the following clinical features is most likely found in streptococcal tonsillopharyngitis?",
+    options: [
+        "Hoarseness",
+        "Conjunctivitis",
+        "Pseudomembrane and yellow pus",
+        "Vesicles and ulcers"
+    ],
+    answer: "Pseudomembrane and yellow pus"
+},
+{
+    question: "The presence of vesicles and ulcers in the oropharynx suggests infection with:",
+    options: [
+        "Epstein-Barr virus",
+        "Coxsackie virus",
+        "Adenovirus",
+        "Rhinovirus"
+    ],
+    answer: "Coxsackie virus"
+},
+{
+    question: "Epstein-Barr virus typically causes which of the following in tonsillopharyngitis?",
+    options: [
+        "Skin rash",
+        "Laryngospasm",
+        "Generalized lymphadenopathy",
+        "Hepatic failure"
+    ],
+    answer: "Generalized lymphadenopathy"
+},
+{
+    question: "Which of the following is not a possible complication of tonsillopharyngitis?",
+    options: [
+        "Otitis media",
+        "Acute glomerulonephritis",
+        "Bronchial asthma",
+        "Rheumatic fever"
+    ],
+    answer: "Bronchial asthma"
+},
+{
+    question: "What is the first-line diagnostic tool for confirming streptococcal tonsillopharyngitis?",
+    options: [
+        "X-ray",
+        "Chest CT",
+        "Throat swab",
+        "Urine analysis"
+    ],
+    answer: "Throat swab"
+},
+{
+    question: "The recommended duration of antibiotic treatment for streptococcal tonsillopharyngitis is:",
+    options: [
+        "3 days",
+        "5 days",
+        "7 days",
+        "10 days"
+    ],
+    answer: "10 days"
+},
+{
+    question: "Which of the following is an absolute indication for tonsillectomy?",
+    options: [
+        "Mild recurrent sore throat",
+        "Hoarseness of voice",
+        "Airway obstruction",
+        "Fever"
+    ],
+    answer: "Airway obstruction"
+},
+{
+    question: "Tonsillectomy is considered if the child had how many attacks in one year?",
+    options: [
+        "3",
+        "4",
+        "6 or more",
+        "10"
+    ],
+    answer: "6 or more"
+},
+        {
+    question: "If the abnormal breath sound is bronchial in origin, it is most likely:",
+    options: [
+        "Inspiratory",
+        "Expiratory",
+        "Biphasic",
+        "Continuous"
+    ],
+    answer: "Expiratory"
+},
+{
+    question: "If the abnormal breath sound is of laryngeal origin, it is most likely:",
+    options: [
+        "Expiratory",
+        "Inspiratory",
+        "Biphasic",
+        "Continuous"
+    ],
+    answer: "Inspiratory"
+},
+{
+    question: "Stridor is caused by:",
+    options: [
+        "Complete airway obstruction",
+        "Partial upper airway obstruction",
+        "Nasal congestion",
+        "Bronchial asthma"
+    ],
+    answer: "Partial upper airway obstruction"
+},
+{
+    question: "Which part of the airway is commonly involved in stridor?",
+    options: [
+        "Alveoli",
+        "Bronchioles",
+        "Larynx and trachea",
+        "Nasopharynx"
+    ],
+    answer: "Larynx and trachea"
+},
+{
+    question: "In laryngomalacia, stridor appears:",
+    options: [
+        "Immediately at birth",
+        "Few days after birth",
+        "At 1 year old",
+        "After 2 years"
+    ],
+    answer: "Few days after birth"
+},
+{
+    question: "Which gender is more commonly affected by laryngomalacia?",
+    options: [
+        "Female",
+        "Male",
+        "Equal in both",
+        "Depends on delivery mode"
+    ],
+    answer: "Male"
+},
+{
+    question: "Which position improves symptoms in laryngomalacia?",
+    options: [
+        "Supine",
+        "Prone",
+        "Sitting",
+        "Lateral"
+    ],
+    answer: "Prone"
+},
+{
+    question: "A feature of mild laryngomalacia:",
+    options: [
+        "Constant cyanosis",
+        "Stridor only when baby is disturbed",
+        "Severe dyspnea at rest",
+        "Requires immediate surgery"
+    ],
+    answer: "Stridor only when baby is disturbed"
+},
+{
+    question: "Which of the following is true about laryngomalacia?",
+    options: [
+        "Always requires surgery",
+        "Self-limited by age 1-2 years",
+        "Caused by bacteria",
+        "Causes productive cough"
+    ],
+    answer: "Self-limited by age 1-2 years"
+},
+{
+    question: "The most common virus causing acute viral laryngitis:",
+    options: [
+        "Measles virus",
+        "Adenovirus",
+        "Parainfluenza virus",
+        "Influenza B"
+    ],
+    answer: "Parainfluenza virus"
+},
+{
+    question: "Typical age group affected by acute viral laryngitis:",
+    options: [
+        "Newborns",
+        "<3 months",
+        "3 months - 3 years",
+        ">5 years"
+    ],
+    answer: "3 months - 3 years"
+},
+{
+    question: "Symptoms of acute viral laryngitis include all EXCEPT:",
+    options: [
+        "Croupy cough",
+        "Hoarseness",
+        "High-grade fever",
+        "Mild rhinitis"
+    ],
+    answer: "High-grade fever"
+},
+{
+    question: "Which is the most common cause of laryngotracheobronchitis?",
+    options: [
+        "RSV",
+        "Adenovirus",
+        "Parainfluenza virus",
+        "Bacterial infection"
+    ],
+    answer: "Parainfluenza virus"
+},
+{
+    question: "A distinguishing feature of laryngotracheobronchitis:",
+    options: [
+        "Only inspiratory stridor",
+        "No respiratory distress",
+        "Both inspiratory and expiratory stridor",
+        "No fever"
+    ],
+    answer: "Both inspiratory and expiratory stridor"
+},
+{
+    question: "Respiratory distress is common in:",
+    options: [
+        "Acute viral laryngitis",
+        "Laryngomalacia (mild cases)",
+        "Laryngotracheobronchitis",
+        "Rhinitis"
+    ],
+    answer: "Laryngotracheobronchitis"
+},
+{
+    question: "Which of the following is a treatment option for laryngomalacia in severe cases?",
+    options: [
+        "Antibiotics",
+        "Tracheostomy",
+        "Nasal decongestants",
+        "Antivirals"
+    ],
+    answer: "Tracheostomy"
+},
+{
+    question: "A 2-year-old child suddenly wakes up at night with a loud barking cough and hoarseness. He has no fever and symptoms improve within a few hours. What is the most likely diagnosis?",
+    options: [
+        "Acute epiglottitis",
+        "Acute viral laryngitis",
+        "Acute spasmodic laryngitis",
+        "Laryngomalacia"
+    ],
+    answer: "Acute spasmodic laryngitis"
+},
+{
+    question: "Which of the following is NOT typically seen in acute epiglottitis?",
+    options: [
+        "Muffled voice",
+        "Severe barking cough",
+        "Drooling",
+        "High fever"
+    ],
+    answer: "Severe barking cough"
+},
+{
+    question: "Which of the following signs strongly suggests a diagnosis of acute epiglottitis over acute spasmodic laryngitis?",
+    options: [
+        "Hoarseness and croupy cough",
+        "Inspiratory stridor only at night",
+        "Preference for upright posture and dysphagia",
+        "Rapid improvement with no treatment"
+    ],
+    answer: "Preference for upright posture and dysphagia"
+},
+{
+    question: "What is the most appropriate immediate management for a child suspected to have acute epiglottitis with respiratory distress?",
+    options: [
+        "Start corticosteroids at home",
+        "Give ibuprofen and observe",
+        "Perform emergency intubation or tracheostomy",
+        "Give bronchodilator inhaler"
+    ],
+    answer: "Perform emergency intubation or tracheostomy"
+},
+        {
+    question: "What is the causative organism most commonly associated with acute epiglottitis?",
+    options: [
+        "Parainfluenza virus",
+        "Hemophilus influenzae type B",
+        "Streptococcus pneumoniae",
+        "Respiratory syncytial virus"
+    ],
+    answer: "Hemophilus influenzae type B"
+},
+{
+    question: "Which of the following features differentiates acute spasmodic laryngitis from acute epiglottitis?",
+    options: [
+        "Onset during the night",
+        "Associated with drooling",
+        "Sudden severe symptoms",
+        "Recurrent episodes"
+    ],
+    answer: "Recurrent episodes"
+},
+{
+    question: "Which of the following treatments is NOT used in acute spasmodic laryngitis?",
+    options: [
+        "Nebulized adrenaline",
+        "Corticosteroids",
+        "Mechanical ventilation in severe cases",
+        "Analgesics"
+    ],
+    answer: "Analgesics"
+},
+{
+    question: "What is the most common cause of acute bronchiolitis in infants?",
+    options: [
+        "Influenza virus",
+        "Parainfluenza virus",
+        "Respiratory syncytial virus (RSV)",
+        "Adenovirus"
+    ],
+    answer: "Respiratory syncytial virus (RSV)"
+},
+{
+    question: "Which of the following is the most important line of treatment in severe acute bronchiolitis?",
+    options: [
+        "Antibiotics",
+        "Corticosteroids",
+        "Humidified oxygen",
+        "Bronchodilators"
+    ],
+    answer: "Humidified oxygen"
+},
+{
+    question: "A child presents with severe asthma attack that does not respond to bronchodilators for more than 24 hours. He is drowsy, has bradycardia, and absent wheezes. What is the most likely diagnosis?",
+    options: [
+        "Acute viral bronchiolitis",
+        "Bronchopneumonia",
+        "Status asthmaticus",
+        "Acute laryngitis"
+    ],
+    answer: "Status asthmaticus"
+},
+{
+    question: "A 5-year-old child with pneumonia is drowsy, has dyspnea, pleuritic chest pain, and fever 39°C. On chest exam: expiratory grunt and flaring of nostrils. What type of pneumonia is most likely?",
+    options: [
+        "Interstitial pneumonia",
+        "Lobar pneumonia",
+        "Viral pneumonia",
+        "Bronchopneumonia"
+    ],
+    answer: "Lobar pneumonia"
+},
+{
+    question: "Which of the following complications is most commonly seen at the onset of pneumonia caused by H. influenzae?",
+    options: [
+        "Meningitis",
+        "Otitis media",
+        "Lung abscess",
+        "Heart failure"
+    ],
+    answer: "Otitis media"
+},
+{
+    question: "What is the best first-line empirical antibiotic therapy for a hospitalized child with pneumonia?",
+    options: [
+        "Ampicillin alone",
+        "3rd generation cephalosporin ± amoxicillin",
+        "Vancomycin only",
+        "Macrolide only"
+    ],
+    answer: "3rd generation cephalosporin ± amoxicillin"
+},
+{
+    question: "A child with pneumonia shows increased respiratory rate, retractions, and grunting. Which of the following should be added to the management?",
+    options: [
+        "Oxygen therapy if O2 saturation is below 90%",
+        "Antihistamines",
+        "Corticosteroids as first line",
+        "Stop oral feeding immediately"
+    ],
+    answer: "Oxygen therapy if O2 saturation is below 90%"
+},
+{
+    question: "Which of the following signs is most specific for acute bronchiolitis in infants?",
+    options: [
+        "Productive cough",
+        "Bilateral wheezing and chest hyperinflation",
+        "Purulent sputum",
+        "Recurrent epistaxis"
+    ],
+    answer: "Bilateral wheezing and chest hyperinflation"
+},
+{
+    question: "Which of the following is considered a danger sign in pneumonia requiring urgent hospital admission?",
+    options: [
+        "Mild fever",
+        "Feeding well",
+        "Chest retractions and grunting",
+        "Nasal congestion only"
+    ],
+    answer: "Chest retractions and grunting"
+},
+{
+    question: "Which of the following organisms is commonly associated with interstitial pneumonia in children?",
+    options: [
+        "Klebsiella pneumoniae",
+        "Mycoplasma pneumoniae",
+        "Streptococcus pneumoniae",
+        "Haemophilus influenzae"
+    ],
+    answer: "Mycoplasma pneumoniae"
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than:",
+    options: [
+        "One month",
+        "Six months",
+        "Three months",
+        "One week"
+    ],
+    answer: "One month"
+},
+        {
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Intrauterine",
+        "Syringe",
+        "Blood transfusion (Blood Products)",
+        "Feco-oral"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distension?",
+    options: [
+        "Hypokalemia",
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hypercalcemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Treatment Plan B for dehydration is to give oral fluids:",
+    options: [
+        "100 ml/kg",
+        "50 ml/kg",
+        "75 ml/kg",
+        "200 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "What is the incubation period for hepatitis A?",
+    options: [
+        "2 months",
+        "One month",
+        "4 months",
+        "Three months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Sense of incomplete evacuation",
+        "Blood in stool",
+        "Pus in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "The infant is lethargic in cases of diarrhea in:",
+    options: [
+        "No dehydration",
+        "Mild dehydration",
+        "Moderate dehydration",
+        "Severe dehydration"
+    ],
+    answer: "Severe dehydration"
+},
+{
+    question: "In infants with some dehydration, treatment is:",
+    options: [
+        "100 ml/kg IV fluids",
+        "100 ml/kg oral fluids",
+        "75 ml/kg oral fluids",
+        "75 ml/kg IV fluids"
+    ],
+    answer: "75 ml/kg oral fluids"
+},
+{
+    question: "Hypertonic dehydration has:",
+    options: [
+        "Normal tongue",
+        "Dry tongue",
+        "Woody tongue",
+        "Wet tongue"
+    ],
+    answer: "Woody tongue"
+},
+{
+    question: "Dysentery means:",
+    options: [
+        "Blood in stool",
+        "Pus in stool",
+        "Green stool",
+        "Mucus in stool"
+    ],
+    answer: "Blood in stool"
+},
+{
+    question: "Persistent diarrhea means diarrhea lasting more than:",
+    options: [
+        "1 month",
+        "7 days",
+        "14 days",
+        "21 days"
+    ],
+    answer: "14 days"
+},
+{
+    question: "Which of the following is modified ORS?",
+    options: [
+        "ORS with sodium",
+        "ORS with glucose",
+        "ORS with potassium",
+        "ORS with zinc"
+    ],
+    answer: "ORS with zinc"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Feco-oral",
+        "Intrauterine",
+        "Syringe",
+        "Blood Products"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distension?",
+    options: [
+        "Hypocalcemia",
+        "Hypokalemia",
+        "Hypercalcemia",
+        "Hyperkalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "What is the incubation period for hepatitis A?",
+    options: [
+        "2 months",
+        "One month",
+        "Three months",
+        "4 months"
+    ],
+    answer: "One month"
+},
+        {
+    question: "What is the incubation period for hepatitis A?",
+    options: [
+        "2 months",
+        "One month",
+        "Months",
+        "Three months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than:",
+    options: [
+        "One month",
+        "Six months",
+        "Three months",
+        "One week"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Intrauterine",
+        "Syringe",
+        "Blood transfusion (Blood Products)",
+        "Feco-oral"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distension?",
+    options: [
+        "Hypokalemia",
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hypercalcemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Treatment Plan B for dehydration is to give oral fluids:",
+    options: [
+        "100 ml/kg",
+        "50 ml/kg",
+        "75 ml/kg",
+        "200 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Sense of incomplete evacuation",
+        "Blood in stool",
+        "Pus in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+        {
+    question: "Chronic diarrhea is more than:",
+    options: [
+        "Three months",
+        "Six months",
+        "One week",
+        "One month"
+    ],
+    answer: "One month"
+},
+{
+    question: "Treatment Plan B of dehydration is to give fluids:",
+    options: [
+        "100 ml/kg",
+        "50 ml/kg",
+        "200 ml/kg",
+        "75 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "What is the incubation period of hepatitis A?",
+    options: [
+        "Two months",
+        "One month",
+        "Three months",
+        "Four months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following causes abdominal distention?",
+    options: [
+        "Hypokalemia",
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hyperkalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Sense of incomplete evacuation",
+        "Mucus in stool",
+        "Blood in stool",
+        "Pus in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Intrauterine",
+        "Syringes",
+        "Blood products",
+        "Feco-oral"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "What is the incubation period of hepatitis A?",
+    options: [
+        "One month",
+        "Four months",
+        "Three months",
+        "Two months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Feco-oral",
+        "Intrauterine",
+        "Syringes",
+        "Blood products"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distention?",
+    options: [
+        "Hyperkalemia",
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hypokalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Blood in stool",
+        "Pus in stool",
+        "Sense of incomplete evacuation"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "What is the most common organism causing acute bronchiolitis?",
+    options: [
+        "Rhinovirus",
+        "Influenza virus",
+        "Adenovirus",
+        "Respiratory syncytial virus"
+    ],
+    answer: "Respiratory syncytial virus"
+},
+{
+    question: "Chronic diarrhea is more than:",
+    options: [
+        "Three months",
+        "One month",
+        "One week",
+        "Six months"
+    ],
+    answer: "One month"
+},
+{
+    question: "What is the effective treatment of acute bronchiolitis?",
+    options: [
+        "Bronchodilators and steroids",
+        "Antivirals",
+        "Hydration and humidified oxygen",
+        "Antibiotics"
+    ],
+    answer: "Hydration and humidified oxygen"
+},
+{
+    question: "Treatment Plan B of dehydration is to give fluids:",
+    options: [
+        "50 ml/kg",
+        "75 ml/kg",
+        "100 ml/kg",
+        "200 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "What is the most common cause of epiglottitis?",
+    options: [
+        "Influenza virus",
+        "Haemophilus influenzae bacteria type B",
+        "Rhinovirus",
+        "Respiratory syncytial virus"
+    ],
+    answer: "Haemophilus influenzae bacteria type B"
+},
+{
+    question: "What is the worst degree of respiratory distress?",
+    options: [
+        "Tachypnea",
+        "Retractions",
+        "Grunting",
+        "Cyanosis"
+    ],
+    answer: "Cyanosis"
+},
+        {
+    question: "Which of the following causes abdominal distention?",
+    options: [
+        "Hyperkalemia",
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hypokalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Blood in stool",
+        "Pus in stool",
+        "Sense of incomplete evacuation"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "What is the most common organism causing acute bronchiolitis?",
+    options: [
+        "Rhinovirus",
+        "Influenza virus",
+        "Adenovirus",
+        "Respiratory syncytial virus"
+    ],
+    answer: "Respiratory syncytial virus"
+},
+{
+    question: "Chronic diarrhea is more than:",
+    options: [
+        "Three months",
+        "One month",
+        "One week",
+        "Six months"
+    ],
+    answer: "One month"
+},
+{
+    question: "What is the effective treatment of acute bronchiolitis?",
+    options: [
+        "Bronchodilators and steroids",
+        "Antivirals",
+        "Hydration and humidified oxygen",
+        "Antibiotics"
+    ],
+    answer: "Hydration and humidified oxygen"
+},
+{
+    question: "Treatment Plan B of dehydration is to give fluids:",
+    options: [
+        "50 ml/kg",
+        "75 ml/kg",
+        "100 ml/kg",
+        "200 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "What is the most common cause of epiglottitis?",
+    options: [
+        "Influenza virus",
+        "Haemophilus influenzae bacteria",
+        "Rhinovirus",
+        "Respiratory syncytial virus"
+    ],
+    answer: "Haemophilus influenzae bacteria"
+},
+{
+    question: "What is the worst degree of respiratory distress?",
+    options: [
+        "Tachypnea",
+        "Retractions",
+        "Grunting",
+        "Cyanosis"
+    ],
+    answer: "Cyanosis"
+},
+        {
+    question: "Chronic diarrhea is more than:",
+    options: [
+        "Three months",
+        "Six months",
+        "One week",
+        "One month"
+    ],
+    answer: "One month"
+},
+{
+    question: "Treatment Plan B of dehydration is to give fluids:",
+    options: [
+        "100 ml/kg",
+        "50 ml/kg",
+        "200 ml/kg",
+        "75 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Sense of incomplete evacuation",
+        "Mucus in stool",
+        "Blood in stool",
+        "Pus in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Intrauterine",
+        "Syringes",
+        "Blood products",
+        "Feco-oral"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distention?",
+    options: [
+        "Hypokalemia",
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hyperkalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "What is the incubation period of hepatitis A?",
+    options: [
+        "Two months",
+        "One month",
+        "Three months",
+        "Four months"
+    ],
+    answer: "One month"
+},
+{
+    question: "What is the incubation period of hepatitis A?",
+    options: [
+        "One month",
+        "Four months",
+        "Three months",
+        "Two months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Feco-oral",
+        "Intrauterine",
+        "Syringes",
+        "Blood products"
+    ],
+    answer: "Feco-oral"
+},
+        {
+    question: "Which route of transmission of hepatitis A?",
+    options: [
+        "Oral",
+        "Blood",
+        "Parenteral"
+    ],
+    answer: "Oral"
+},
+{
+    question: "What is the incubation period of hepatitis A?",
+    options: [
+        "2 months",
+        "1 month",
+        "4 months",
+        "3 months"
+    ],
+    answer: "1 month"
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than:",
+    options: [
+        "One month",
+        "Six months",
+        "Three months",
+        "One week"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Intrauterine",
+        "Syringe",
+        "Blood products",
+        "Feco-oral"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Which of the following causes abdominal distension?",
+    options: [
+        "Hypokalemia",
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hypercalcemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Treatment Plan B for dehydration is to give oral fluids:",
+    options: [
+        "100 ml/kg",
+        "50 ml/kg",
+        "75 ml/kg",
+        "200 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Sense of incomplete evacuation",
+        "Blood in stool",
+        "Pus in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "The infant is lethargic in cases of diarrhea in:",
+    options: [
+        "No dehydration",
+        "Mild dehydration",
+        "Moderate dehydration",
+        "Severe dehydration"
+    ],
+    answer: "Severe dehydration"
+},
+{
+    question: "In infants with some dehydration, treatment is:",
+    options: [
+        "100 ml/kg IV fluids",
+        "100 ml/kg oral fluids",
+        "75 ml/kg oral fluids",
+        "75 ml/kg IV fluids"
+    ],
+    answer: "75 ml/kg oral fluids"
+},
+{
+    question: "Hypertonic dehydration has:",
+    options: [
+        "Normal tongue",
+        "Dry tongue",
+        "Woody tongue",
+        "Wet tongue"
+    ],
+    answer: "Woody tongue"
+},
+{
+    question: "Dysentery means:",
+    options: [
+        "Blood in stool",
+        "Pus in stool",
+        "Green stool",
+        "Mucus in stool"
+    ],
+    answer: "Blood in stool"
+},
+{
+    question: "Persistent diarrhea means diarrhea lasting more than:",
+    options: [
+        "1 month",
+        "7 days",
+        "14 days",
+        "21 days"
+    ],
+    answer: "14 days"
+},
+{
+    question: "Which of the following is modified ORS?",
+    options: [
+        "ORS with sodium",
+        "ORS with glucose",
+        "ORS with potassium",
+        "ORS with Zinc"
+    ],
+    answer: "ORS with Zinc"
+},
+{
+    question: "Stridor is:",
+    options: [
+        "Inspiratory sound",
+        "Expiratory sound",
+        "Bronchial narrowing",
+        "Both inspiratory and expiratory sound"
+    ],
+    answer: "Inspiratory sound"
+},
+{
+    question: "What is the inheritance pattern of beta-thalassemia?",
+    options: [
+        "Autosomal dominant",
+        "Sex-linked recessive",
+        "Sex-linked dominant",
+        "Autosomal recessive"
+    ],
+    answer: "Autosomal recessive"
+},
+{
+    question: "Persistent diarrhea is diarrhea lasting more than:",
+    options: [
+        "1 month",
+        "21 days",
+        "7 days",
+        "14 days"
+    ],
+    answer: "14 days"
+},
+{
+    question: "What is the incubation period for hepatitis A?",
+    options: [
+        "4 months",
+        "Three months",
+        "One month",
+        "2 months"
+    ],
+    answer: "One month"
+},
+{
+    question: "Which of the following causes abdominal distension?",
+    options: [
+        "Hypercalcemia",
+        "Hypocalcemia",
+        "Hyperkalemia",
+        "Hypokalemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "Treatment Plan B for dehydration is to give oral fluids:",
+    options: [
+        "75 ml/kg",
+        "50 ml/kg",
+        "200 ml/kg",
+        "100 ml/kg"
+    ],
+    answer: "75 ml/kg"
+},
+{
+    question: "Which of the following causes abdominal distention in diarrhea?",
+    options: [
+        "Hyperkalemia",
+        "Hypocalcemia",
+        "Hypokalemia",
+        "Hypercalcemia"
+    ],
+    answer: "Hypokalemia"
+},
+{
+    question: "What is the best diagnostic clue for acute bronchiolitis?",
+    options: [
+        "Clinical",
+        "Laboratory",
+        "Bronchoscopy",
+        "Radiological"
+    ],
+    answer: "Clinical"
+},
+{
+    question: "What is the most common cause of acute bronchiolitis?",
+    options: [
+        "Mycoplasma",
+        "Rhinovirus",
+        "Respiratory syncytial virus (RSV)",
+        "Adenovirus"
+    ],
+    answer: "Respiratory syncytial virus (RSV)"
+},
+{
+    question: "Which of the following is the most dangerous?",
+    options: [
+        "Laryngomalacia",
+        "Acute viral laryngitis",
+        "Acute epiglottitis",
+        "Midnight croup"
+    ],
+    answer: "Acute epiglottitis"
+},
+{
+    question: "Tenesmus means:",
+    options: [
+        "Mucus in stool",
+        "Pus in stool",
+        "Sense of incomplete evacuation",
+        "Blood in stool"
+    ],
+    answer: "Sense of incomplete evacuation"
+},
+{
+    question: "Which of the following is a complication of hepatitis A?",
+    options: [
+        "Hepatocellular carcinoma",
+        "Liver cirrhosis",
+        "Chronic hepatitis",
+        "Acute fulminant hepatitis"
+    ],
+    answer: "Acute fulminant hepatitis"
+},
+{
+    question: "Which of the following is correct regarding hepatitis C?",
+    options: [
+        "No treatment",
+        "There is no treatment or vaccine",
+        "No vaccine",
+        "There is treatment and vaccine"
+    ],
+    answer: "No vaccine"
+},
+{
+    question: "Which of the following is the route of transmission of hepatitis A?",
+    options: [
+        "Feco-oral",
+        "Syringes",
+        "Blood products",
+        "Intrauterine"
+    ],
+    answer: "Feco-oral"
+},
+{
+    question: "Chronic diarrhea is lasting more than:",
+    options: [
+        "One month",
+        "One week",
+        "Three months",
+        "Six months"
+    ],
+    answer: "One month"
+},
+        {
             question: "What is the cut-off point (duration) used to distinguish acute diarrhea from persistent diarrhea?",
             options: [
                 "Fewer than 7 days",
@@ -2556,6 +4855,691 @@ const questionBank = {
     ],
 
     tf: [
+        {
+    question: "Diarrhea is the passage of more than three soft stools per day.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The route of transmission of hepatitis A is oral.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The incubation period of hepatitis A is one month.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than 3 weeks.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Gastroenteritis is diarrhea due to an infectious etiology.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The most common cause of diarrhea in children is rotavirus.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Diarrhea due to an extraintestinal cause is called parenteral diarrhea.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Viral diarrhea is caused by a virus that invades the villus crypt.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Clinical signs of dehydration appear if there is a weight loss of less than 5%.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In hypertonic dehydration, the serum sodium level is elevated above 150 mEq/L.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Serum potassium is less than 3 mEq/L.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hypokalemia causes abdominal distension.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Metabolic acidosis is routinely treated by giving bicarbonate.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Patients drink eagerly in some types of dehydration.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The patient is lethargic and floppy in severe dehydration.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Patients with no signs of dehydration are treated in the hospital.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Oral rehydration solution (ORS) is diluted in 200 ml of water.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Blood in the stool is one of the warning signs in Plan A.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Some dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Severe dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Severe dehydration is treated with IV fluids at 75 ml/kg.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In diarrhea treatment, feeding must be stopped.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Dysenteric diarrhea is an indication for antimicrobial treatment.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Gastroenteritis is mainly caused by dissemination of infection outside the GIT.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Intussusception is a surgical complication associated with gastroenteritis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic carditis is pancarditis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic arthritis is migratory.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic fever occurs following Staphylococcus infection.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Arthralgia is a major criterion for rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Two major criteria and two minor criteria are required to diagnose rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Steroids such as prednisone are given to treat rheumatic carditis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "1,900,000 IU of Benzathine Penicillin is given to children weighing less than 27.1 kg.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In rheumatic carditis, cardiac size is decreased.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Orthopnea is a manifestation of systemic venous congestion.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hepatitis A is transmitted through the placenta from mother to fetus.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hepatitis B is independent from other viruses.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hepatitis B can be transmitted through a shared syringe.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Hepatitis A can cause chronic hepatitis and liver cirrhosis.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Acute bronchiolitis is caused by respiratory syncytial virus (RSV).",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Lobar pneumonia is localized to one or more segments or lobes.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Stridor is an expiratory sound.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Acute epiglottitis is caused by Haemophilus influenzae.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Laryngomalacia occurs in older children.",
+    options: ["True", "False"],
+    answer: "False"
+},
+        {
+    question: "Hypokalemia causes abdominal distension.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Metabolic acidosis is treated by IV sodium bicarbonate.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Patients drink eagerly in some dehydration.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "The patient is lethargic and floppy in severe dehydration.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Patients with no signs of dehydration are treated in the hospital.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Oral rehydration therapy (ORS) is diluted in 200 ml of water.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Blood in stools is one of the warning signs of Plan A.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Some dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Severe dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Severe dehydration is treated with IV fluids at 75 ml/kg.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In diarrhea treatment, you must stop feeding.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Dysenteric diarrhea is an indication for antimicrobial treatment.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Diarrhea is the passage of more than three soft stools.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than 3 weeks.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Gastroenteritis is diarrhea due to an infectious etiology.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Viral diarrhea is caused by a virus invading the villus crypt.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Clinical signs of dehydration appear if there is a weight loss of less than 5%.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In hypertonic dehydration, the serum sodium level is elevated above 150 mEq/L.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Normal serum potassium is less than 3 mEq/L.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Laryngomalacia occurs in older children.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hepatitis A is transmitted through the placenta from mother to fetus.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Hepatitis B is independent from other viruses.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Hepatitis B can be transmitted through a shared syringe.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Hepatitis A can cause chronic hepatitis and liver cirrhosis.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Acute bronchiolitis is caused by respiratory syncytial virus (RSV).",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Lobar pneumonia is localized to one or more lung segments or lobes.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Stridor is an expiratory sound.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Acute epiglottitis is caused by Haemophilus influenzae.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Gastroenteritis is mainly caused by dissemination of infection outside the GIT.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Intussusception is a surgical complication of gastroenteritis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic carditis is pancarditis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic arthritis is migratory.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Rheumatic fever occurs following Staphylococcus infection.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Arthralgia is a major criterion for rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Two major criteria and two minor criteria are required to diagnose rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Steroids such as Prednisone are given to treat rheumatic carditis.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "1,200,000 IU of Benzathine Penicillin is given to children weighing less than 27 kg.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "In rheumatic carditis, cardiac size is decreased.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Orthopnea is a manifestation of systemic venous congestion.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "The most common cause of diarrhea is rotavirus.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Diarrhea due to an extraintestinal cause is called parenteral diarrhea.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Diarrhea occurs more than 3 times per day.",
+    options: ["True", "False"],
+    answer: "False"
+},
+{
+    question: "Normal serum potassium is 3–5 mEq/L.",
+    options: ["True", "False"],
+    answer: "True"
+},
+{
+    question: "Dysentery is an indication to start medication in diarrhea.",
+    options: ["True", "False"],
+    answer: "True"
+},
+        {
+    question: "Diarrhea is passing watery stool more than 3 times per day.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Chronic diarrhea lasts more than 3 weeks.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Gastroenteritis is caused by intestinal infection.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Signs of dehydration appear when fluid loss is less than 5% of body weight.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In hypertonic dehydration, the sodium level is above 150 mEq/L.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Hypokalemia causes abdominal distention.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Acute diarrhea with no dehydration should be treated in the hospital.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Patients drink eagerly in some dehydration.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "ORS should be prepared by properly dissolving the packet contents in 200 ml of clean water.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Metabolic acidosis is treated with an IV infusion of sodium bicarbonate.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Intussusception is a surgical complication of gastroenteritis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Disseminated intravascular coagulopathy can be caused by severe dehydration.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Hepatitis A is transmitted through the placenta.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Hepatitis B and C can be transmitted through shared syringes, the placenta, and sexual contact.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Hepatitis A can cause liver failure or liver cirrhosis.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "An enlarged tender liver is a sign of congestive heart failure.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Orthopnea is a manifestation of systemic congestion.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Acute bronchiolitis is mainly caused by respiratory syncytial virus.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Lobar pneumonia is localized in a segment or part of the lung.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Stridor is an expiratory sound.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Acute epiglottitis is caused by Haemophilus influenzae.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Laryngomalacia is common in older children.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Rheumatic arthritis is migratory.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Rheumatic carditis can involve pancarditis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "In carditis, cardiac size decreases.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Prednisone is given to treat carditis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Give 1,200,000 units of penicillin to children weighing less than 27 kg.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Arthralgia is a major criterion for rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Rheumatic fever occurs after Staphylococcus infection.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Two major and two minor criteria are required to diagnose rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+        {
+    question: "Rheumatic fever is mainly caused by a delayed immunologic reaction to GABHS pharyngeal infection, not skin infection.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Streptococcal skin infections are considered a main cause of rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Rheumatic fever is frequently reported in children under 2 years old.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "There is a low incidence of rheumatic fever in children under 5 years old.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Arthritis is considered one of the minor criteria in the Modified Jones Criteria for diagnosing rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In the initial attack of rheumatic fever, one major manifestation alone is sufficient for diagnosis.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In recurrent attacks of rheumatic fever, three minor manifestations alone without evidence of streptococcal infection are sufficient for diagnosis.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "A child weighing more than 27 kg should receive 600,000 IU of Benzathine Penicillin G for primary prevention of rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Hypokalemia causes abdominal distension.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Metabolic acidosis is treated by IV sodium bicarbonate.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Patients drink eagerly in some dehydration.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Patients are lethargic and floppy in severe dehydration.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Patients with no signs of dehydration are treated in the hospital.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Oral rehydration solution (ORS) is diluted in 200 ml of water.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Blood in stools is one of the warning signs of Plan A.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Some dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Severe dehydration is treated with IV fluids.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Severe dehydration is treated with 75 ml of IV fluid.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In diarrhea treatment, you must stop feeding.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Diarrhea is the passage of more than three soft stools.",
+    options: ["True", "False"],
+    answer: "False",
+},
         {
             question: "Acute diarrhea is defined as diarrhea lasting fewer than 14 days.",
             options: ["True", "False"],
