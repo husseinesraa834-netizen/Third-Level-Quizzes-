@@ -4860,6 +4860,151 @@ const questionBank = {
     options: ["True", "False"],
     answer: "True"
 },
+        {
+    question: "Intussusception is a surgical complication of gastroenteritis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Rheumatic carditis is pancarditis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Rheumatic arthritis is migratory.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Rheumatic fever occurs following Staphylococcus infection.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Arthralgia is a major criterion for rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Two major criteria and two minor criteria are required to diagnose rheumatic fever.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Steroids such as prednisone are given to treat rheumatic carditis.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "1,200,000 IU of Benzathine Penicillin is given to children weighing less...",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In rheumatic carditis, cardiac size is decreased.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Orthopnea is a manifestation of systemic venous congestion.",
+    options: ["True", "False"],
+    answer: "False",
+},
+        {
+    question: "Dysenteric diarrhea is an indication for antimicrobial treatment.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Diarrhea is the passage of more than three soft stools.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Chronic diarrhea is diarrhea lasting more than 3 weeks.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "The most common cause of diarrhea is rotavirus.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Diarrhea due to an extraintestinal cause is called parenteral diarrhea.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Viral diarrhea is caused by a virus invading the villus crypts.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Clinical signs of dehydration appear if there is fluid loss of less than 5%.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In hypertonic dehydration, serum sodium is elevated above 150 mEq/L.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Normal serum potassium (K) is less than 3 mEq/L.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Laryngomalacia occurs in older children.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Hepatitis A is transmitted through the placenta from mother to fetus.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Hepatitis B is independent of other viruses.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Hepatitis B can be transmitted through shared syringes.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Hepatitis A can cause chronic hepatitis and liver cirrhosis.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Acute bronchiolitis is caused by respiratory syncytial virus (RSV).",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Lobar pneumonia is localized to one or more segments or lobes.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Stridor is an expiratory sound.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "Acute epiglottitis is caused by Haemophilus influenzae.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Gastroenteritis is mainly caused by the dissemination of infection outside the GIT.",
+    options: ["True", "False"],
+    answer: "True",
+},
 {
     question: "The route of transmission of hepatitis A is oral.",
     options: ["True", "False"],
