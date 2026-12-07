@@ -457,6 +457,29 @@ function restoreProgress() {
         selectedMode = progress.mode;
         currentIndex = progress.index;
 
+        // Restore the mode screen after exiting the quiz
+        if (progress.screen === "mode") {
+            const department = departments[selectedDepartment];
+
+            const subject = department?.subjects?.find(
+                subject => subject.key === selectedSubject
+            );
+
+            if (!subject) {
+                clearProgress();
+                return;
+            }
+
+            document.getElementById("subject-selected-title").textContent =
+                subject.name;
+
+            hideAllScreens();
+
+            document.getElementById("mode-screen").classList.remove("hidden");
+
+            return;
+        }
+
         currentQuestions = buildQuestionList();
 
         if (currentQuestions.length === 0) {
@@ -513,10 +536,12 @@ function restoreProgress() {
 
 window.addEventListener("load", restoreProgress);
 
+
 function exitQuiz() {
-    saveProgress("quiz");
+    saveProgress("mode");
 
     hideAllScreens();
 
     document.getElementById("mode-screen").classList.remove("hidden");
 }
+
