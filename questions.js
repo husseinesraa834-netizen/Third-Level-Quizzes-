@@ -6475,6 +6475,106 @@ const questionBank = {
     pediatricSurgery: {
     mcq: [
         {
+    question: "Most common anorectal malformation in females is:",
+    options: ["Rectovaginal fistula", "Rectourethral fistula", "Rectovestibular fistula", "Cloaca"],
+    answer: "Rectovestibular fistula",
+},
+{
+    question: "A male neonate with imperforate anus and stool passing with urination. He is most probably having:",
+    options: ["Rectoperineal fistula", "Rectovesical fistula", "Rectal stenosis", "Rectal atresia"],
+    answer: "Rectovesical fistula",
+},
+{
+    question: "Female child aged 7 months suffering from greenish vomiting and red currant jelly stool for 1 day duration. The baby looks tired with faint crying. Complete blood count showing leukocytosis 18000. Best management for this case:",
+    options: ["Exploration", "Pneumatic reduction", "Hydrostatic reduction", "Barium enema"],
+    answer: "Exploration",
+},
+{
+    question: "A 3-day-old male patient with a rectovesical fistula. Best management for this case is:",
+    options: ["PSARP", "Colostomy", "Rule tube", "Rectal pull-through"],
+    answer: "Colostomy",
+},
+{
+    question: "A 2.8-kg neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter failed. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. Diagnosis?",
+    options: ["Congenital esophageal stricture", "Esophageal atresia with proximal and distal fistula", "H-type tracheoesophageal fistula", "Esophageal atresia with distal tracheoesophageal fistula", "Esophageal atresia with proximal tracheoesophageal fistula"],
+    answer: "Esophageal atresia with proximal tracheoesophageal fistula",
+},
+{
+    question: "Most probable diagnosis of the shown X-ray case?",
+    options: ["Esophageal atresia without fistula", "Esophageal atresia with distal fistula", "Esophageal atresia with proximal fistula", "Intussusception"],
+    answer: "Esophageal atresia with distal fistula",
+},
+{
+    question: "Most common location of ectopic testes is:",
+    options: ["Inguinal canal", "Thigh", "Superficial inguinal pouch", "Perineal"],
+    answer: "Superficial inguinal pouch",
+},
+{
+    question: "On barium enema, the aganglionic segment in Hirschsprung disease appears:",
+    options: ["Dilated and spastic", "Narrow and contracted", "Normal in caliber", "Thickened and ulcerated"],
+    answer: "Narrow and contracted",
+},
+{
+    question: "At what age does IHPS most commonly present?",
+    options: ["First 24 hours of life", "1–2 weeks", "3–6 weeks", "3–6 months"],
+    answer: "3–6 weeks",
+},
+{
+    question: "What is the first step in management of a newborn with a high anorectal malformation and no anal opening?",
+    options: ["Immediate surgical repair", "Creation of a diverting colostomy", "Oral laxatives", "Observation only"],
+    answer: "Creation of a diverting colostomy",
+},
+{
+    question: "Which electrolyte disturbance is most commonly associated with IHPS?",
+    options: ["Hyperkalemia and metabolic acidosis", "Hypokalemia and metabolic alkalosis", "Hyponatremia and metabolic acidosis", "Hypernatremia and metabolic alkalosis"],
+    answer: "Hypokalemia and metabolic alkalosis",
+},
+{
+    question: "Which of the following best distinguishes a congenital hydrocele from an acquired infantile hydrocele?",
+    options: ["Presence of fluid in the epididymis", "History of trauma", "Patency of the processus vaginalis", "Thickening of the scrotal wall", "Absence of transillumination"],
+    answer: "Patency of the processus vaginalis",
+},
+{
+    question: "A 2-month-old male presents with intermittent swelling in the right groin that increases with crying and disappears during sleep. What is the most likely diagnosis?",
+    options: ["Congenital hydrocele", "Undescended testis", "Direct inguinal hernia", "Indirect inguinal hernia"],
+    answer: "Indirect inguinal hernia",
+},
+{
+    question: "What finding helps differentiate a communicating hydrocele from a congenital inguinal hernia?",
+    options: ["Positive transillumination", "Compressibility", "Inguinal canal thickening", "Ability to auscultate bowel sounds in the scrotum", "Painless scrotal swelling"],
+    answer: "Ability to auscultate bowel sounds in the scrotum",
+},
+{
+    question: "Which of the following is the primary cause of mortality in congenital diaphragmatic hernia?",
+    options: ["Compression of the heart", "Sepsis", "Pulmonary hypoplasia", "Hypovolemic shock"],
+    answer: "Pulmonary hypoplasia",
+},
+{
+    question: "The most common age group for intussusception is:",
+    options: ["Newborn", "2 to 6 months", "6 to 18 months", "More than 5 years"],
+    answer: "6 to 18 months",
+},
+{
+    question: "Best initial diagnostic and therapeutic method for intussusception:",
+    options: ["Abdominal CT", "Diagnostic laparoscopy", "Contrast enema", "Upper GI study"],
+    answer: "Contrast enema",
+},
+{
+    question: "Duodenal atresia is most commonly associated with which genetic disorder?",
+    options: ["Turner syndrome", "Marfan syndrome", "Down syndrome", "Klinefelter syndrome"],
+    answer: "Down syndrome",
+},
+{
+    question: "The \"soap bubble\" appearance on an abdominal X-ray of a neonate is classically associated with:",
+    options: ["Duodenal atresia", "Hirschsprung disease", "Meconium ileus", "Pyloric stenosis"],
+    answer: "Meconium ileus",
+},
+{
+    question: "Meconium ileus is most commonly associated with:",
+    options: ["Duodenal atresia", "Hirschsprung disease", "Intussusception", "Cystic fibrosis"],
+    answer: "Cystic fibrosis",
+},
+        {
             question: "Polyhydramnios is frequently observed in all of the following conditions except:",
             options: ["Esophageal atresia.", "Duodenal atresia.", "Pyloric atresia.", "Hirschsprung's disease.", "Congenital diaphragmatic hernia."],
             answer: "Hirschsprung's disease.",
@@ -7961,6 +8061,36 @@ const questionBank = {
         }
     ],
     tf: [
+        {
+    question: "Plain X-ray of a baby with duodenal atresia shows double bubble sign.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "In intussusception, the \"target sign\" is best seen on contrast enema.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "In congenital diaphragmatic hernia, the herniated abdominal contents compress the ipsilateral lung causing pulmonary hypoplasia.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "Bilious vomiting is a common feature in infantile hypertrophic pyloric stenosis.",
+    options: ["True", "False"],
+    answer: "False",
+},
+{
+    question: "The presence of a palpable \"olive\" mass in the right side of epigastrium is considered diagnostic of IHPS.",
+    options: ["True", "False"],
+    answer: "True",
+},
+{
+    question: "The first step in managing a newborn with congenital diaphragmatic hernia is immediate surgical repair.",
+    options: ["True", "False"],
+    answer: "False",
+},
         {
             question: "Most common type of esophageal atresia is type 2",
             options: ["True", "False"],
