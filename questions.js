@@ -5,291 +5,6 @@ const questionBank = {
     pediatricNursing: {
         mcq: [
         {
-            question: "Nursing interventions for β-thalassemia include all EXCEPT:",
-            options: ["Promoting infection prevention", "Monitoring for transfusion reactions", "Encouraging physical therapy and rest", "Administering aspirin to reduce iron overload"],
-            answer: "Administering aspirin to reduce iron overload"
-        },
-        {
-            question: "Precipitating factor or trigger of sickle cell crises is:",
-            options: ["Hypoxia", "Alkalosis", "Hypertension", "Fluid overload"],
-            answer: "Hypoxia"
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
-            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "The important aim of treatment plan for children with sickle cell anemia is:",
-            options: ["Adequate oxygenation & hemodilution", "Balanced diet", "Regular exercises", "Psychotherapy"],
-            answer: "Adequate oxygenation & hemodilution"
-        },
-        {
-            question: "The most life-threatening complication that occurs in children with hemophilia is:",
-            options: ["Epistaxis", "Intracranial hemorrhage", "Hemarthroses", "Abdominal bleeding"],
-            answer: "Intracranial hemorrhage"
-        },
-        {
-            question: "It hemorrhages into the joint cavities, especially elbows, knees, and ankles, with joint stiffness, warmth, redness, swelling, and severe pain:",
-            options: ["Hematopoiesis", "Hematoma", "Hemarthrosis", "Hemochromatosis"],
-            answer: "Hemarthrosis"
-        },
-        {
-            question: "For relieving symptoms in vaso-occlusive crises in children with sickle cell anemia, the nurse should apply:",
-            options: ["Dry compresses", "Warm compresses", "Anticoagulant application", "Cold compresses"],
-            answer: "Warm compresses"
-        },
-        {
-            question: "The most common manifestations of β-Thalassemia Major are the following EXCEPT:",
-            options: ["Markedly enlarged spleen", "Decrease ferritin level", "Enlarged head and maxilla", "Hemosiderosis"],
-            answer: "Decrease ferritin level"
-        },
-        {
-            question: "The severity of hemophilia depends on:",
-            options: ["Gender of patient", "Clotting factor activity", "Age at diagnosis", "Vitamin K intake"],
-            answer: "Clotting factor activity",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Select the options that simulate the formation of antibodies:",
-            options: ["Antibiotic", "Antibodies", "Antibiol", "Antigen"],
-            answer: "Antigen"
-        },
-        {
-            question: "One of the following type of immunity in which antibodies produced after recovery from sickness:",
-            options: ["Artificial passive immunity", "Natural active immunity", "Natural passive immunity", "Artificial active immunity"],
-            answer: "Natural active immunity"
-        },
-        {
-            question: "Antibodies produced after recovery from sickness.",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural active immunity",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most important vitamin in treatment of measles is:",
-            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
-            answer: "Vitamin A",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most important vitamin in treatment of measles.",
-            options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
-            answer: "Vitamin A",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "One of the following type of immunity in which antibodies produced as a result from vaccination is known as:",
-            options: ["Artificial active immunity", "Natural active immunity", "Natural passive immunity", "Artificial passive immunity"],
-            answer: "Artificial active immunity"
-        },
-        {
-            question: "Antibodies produced as a result from vaccination is known as",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Artificial active immunity",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
-            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
-            answer: "Incubation period",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
-            options: ["Communicability period", "Incubation period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most common communicable disease caused by bacteria:",
-            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
-            answer: "Diphtheria",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then vesicle in:",
-            options: ["Rubella", "Measles", "Chicken pox", "Mumps"],
-            answer: "Chicken pox",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
-            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
-            answer: "Chicken pox",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "After a vaginal birth, a preterm neonate is to receive oxygen via mask. While administering the oxygen, the nurse would place the neonate in the:",
-            options: ["Left side, with the neck slightly flexed", "Abdomen, with the head down", "Back, with the neck slightly extended", "Back, with the head turned to the left side"],
-            answer: "Back, with the neck slightly extended"
-        },
-        {
-            question: "The following signs indicate that the infant is sick:",
-            options: ["Birth weight of 1500 g (or less)", "Delivery by Caesarean section", "Apnoea", "Preterm delivery"],
-            answer: "Apnoea"
-        },
-        {
-            question: "Which intervention is not a treatment for RDS?",
-            options: ["Oxygen administration", "Administration of surfactant", "Monitor blood glucose", "Thermoregulation"],
-            answer: "Monitor blood glucose"
-        },
-        {
-            question: "The importance of monitoring a high-risk infant is:",
-            options: ["Obtain hospital records", "Detect problems", "Treat the neonate", "Reassure the parents"],
-            answer: "Detect problems"
-        },
-        {
-            question: "The first step in the management of a high-risk infant is:",
-            options: ["Monitor the vital signs", "Identify the expected problem", "Take steps to prevent the problem", "Treat clinical problem as early as possible"],
-            answer: "Identify the expected problem"
-        },
-        {
-            question: "Assessment of a term neonate at 2 hours after birth reveals a heart rate of < 100 bpm, periods of apnea approximately 25 to 30 seconds, mild cyanosis around the mouth. The nurse notifies the health care provider based on the interpretation that these findings may be:",
-            options: ["Intraventricular hemorrhage", "Epiglottitis", "Respiratory arrest", "Bronchial pneumonia"],
-            answer: "Respiratory arrest"
-        },
-        {
-            question: "Is the most common type of apnea among neonates:",
-            options: ["Obstructed apnea", "Apnea of prematurity", "Mixed apnea", "Central apnea"],
-            answer: "Mixed apnea",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-term 2024 (Second term)"]
-        },
-        {
-            question: "The correct technique for suctioning a newborn's mouth and nose is to:",
-            options: ["Suction the nose first, then the mouth", "Suction deeply and aggressively to clear all fluids", "Avoid suctioning unless there is visible obstruction", "Suction the mouth first, then the nose"],
-            answer: "Suction the mouth first, then the nose"
-        },
-        {
-            question: "The Moro reflex is correctly elicited by:",
-            options: ["Allowing the infant's head to drop back slightly (simulating a sensation of falling)", "Stroking the side of the infant's mouth", "Placing pressure on the infant's palms"],
-            answer: "Allowing the infant's head to drop back slightly (simulating a sensation of falling)"
-        },
-        {
-            question: "To prevent heat loss during immediate care, the nurse should:",
-            options: ["Pre-warm towels and hats, use a preheated radiant warmer, and dry quickly", "Place the infant on a cold scale only for a moment", "Bathe the newborn immediately to remove vernix", "Keep the infant wrapped in a single dry blanket"],
-            answer: "Pre-warm towels and hats, use a preheated radiant warmer, and dry quickly"
-        },
-        {
-            question: "The Apgar score is assessed at 1 and 6 minutes of life. Which of the following is NOT a component of the Apgar score?",
-            options: ["Heart rate", "Reflex irritability", "Blood pressure", "Respiratory effort"],
-            answer: "Blood pressure"
-        },
-        {
-            question: "Clinically, a portion of lung that collapsed is known as:",
-            options: ["Respiratory acidosis", "Retractor", "Atelectasis", "Hypoxemia"],
-            answer: "Atelectasis"
-        },
-        {
-            question: "Which vital sign finding in a newborn requires immediate intervention?",
-            options: ["Axillary temperature of 36.5°C (97.7°F)", "Blood pressure of 65/40 mmHg", "Respiratory rate of 70 breaths/min with grunting and nasal flaring", "Apical heart rate of 120 bpm while sleeping"],
-            answer: "Respiratory rate of 70 breaths/min with grunting and nasal flaring",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "The Ballard Scale (New Ballard Score) is used primarily to:",
-            options: ["Determine birth weight percentiles", "Estimate gestational age based on neuromuscular and physical maturity", "Calculate caloric requirements", "Assess for signs of neonatal sepsis"],
-            answer: "Estimate gestational age based on neuromuscular and physical maturity"
-        },
-        {
-            question: "When assessing for jaundice, the nurse should:",
-            options: ["Assume jaundice in the first 24 hours is physiologic", "Only be concerned if the face and chest are yellow", "Rely solely on visual inspection in daylight", "Check the sclera and press on the skin over a bony prominence (sternum) to assess for blanching and yellow color"],
-            answer: "Check the sclera and press on the skin over a bony prominence (sternum) to assess for blanching and yellow color"
-        },
-        {
-            question: "Milia are:",
-            options: ["Large red pustules", "Small pinpoint white papules", "Yellow crusts", "Bluish nodules"],
-            answer: "Small pinpoint white papules"
-        },
-        {
-            question: "Small, white, pearl-like epidermal cysts on the newborn's face are called:",
-            options: ["Neonatal acne", "Milia", "Erythema toxicum", "Milaria"],
-            answer: "Milia"
-        },
-        {
-            question: "The axillary temperature of a newborn should be maintained between:",
-            options: ["36.5°C - 37.5°C (97.7°F - 99.5°F)", "38.0°C - 38.5°C (100.4°F - 101.3°F)", "37.5°C - 38.0°C (99.5°F - 100.4°F)", "35.5°C - 36.0°C (95.9°F - 96.8°F)"],
-            answer: "36.5°C - 37.5°C (97.7°F - 99.5°F)"
-        },
-        {
-            question: "The recommended best practice for umbilical cord clamping in a vigorous term newborn is to:",
-            options: ["Delay clamping for at least 30-60 seconds", "Milk the cord towards the infant three times before clamping", "Delay clamping only if the infant is preterm", "Clamp and cut immediately (within 15 seconds)"],
-            answer: "Delay clamping for at least 30-60 seconds"
-        },
-        {
-            question: "The recommended method for drying the newborn is to:",
-            options: ["Quickly wipe and then leave wet to promote bonding", "Use pre-warmed towels and dry thoroughly, especially the head", "Only dry if the baby appears cold", "Use cool towels to stimulate breathing"],
-            answer: "Use pre-warmed towels and dry thoroughly, especially the head"
-        },
-        {
-            question: "The nurse assesses a 15-hour-old infant and finds jaundice. The priority action the nurse needs to take:",
-            options: ["Notify the health care provider of the finding", "Continue with normal newborn care", "Wait and assess the skin color when the infant is over 24 hours old", "Provide an extra feeding for the infant"],
-            answer: "Notify the health care provider of the finding"
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Antibodies produced after recovery from sickness represent:",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural active immunity",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
-            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
-            answer: "Hand-and-foot syndrome",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Active immunity is:",
-            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
-            answer: "Antibodies produced by the body itself",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Artificial passive immunity means:",
-            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
-            answer: "Antibodies obtained through injection of serum",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
-            options: ["Incubation period", "Communicability period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A neonate with RDS is receiving continuous positive airway pressure (CPAP). What assessment finding indicates a positive response to CPAP therapy?",
             options: ["Improved chest excursion and decreased work of breathing", "Increased retractions and nasal flaring", "Decreased oxygen saturation", "Presence of grunting during exhalation"],
             answer: "Improved chest excursion and decreased work of breathing",
@@ -859,6 +574,291 @@ const questionBank = {
             repeatedIn: ["Quizzes", "High Risk Neonate"]
         },
         {
+            question: "Nursing interventions for β-thalassemia include all EXCEPT:",
+            options: ["Promoting infection prevention", "Monitoring for transfusion reactions", "Encouraging physical therapy and rest", "Administering aspirin to reduce iron overload"],
+            answer: "Administering aspirin to reduce iron overload"
+        },
+        {
+            question: "Precipitating factor or trigger of sickle cell crises is:",
+            options: ["Hypoxia", "Alkalosis", "Hypertension", "Fluid overload"],
+            answer: "Hypoxia"
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
+            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "The important aim of treatment plan for children with sickle cell anemia is:",
+            options: ["Adequate oxygenation & hemodilution", "Balanced diet", "Regular exercises", "Psychotherapy"],
+            answer: "Adequate oxygenation & hemodilution"
+        },
+        {
+            question: "The most life-threatening complication that occurs in children with hemophilia is:",
+            options: ["Epistaxis", "Intracranial hemorrhage", "Hemarthroses", "Abdominal bleeding"],
+            answer: "Intracranial hemorrhage"
+        },
+        {
+            question: "It hemorrhages into the joint cavities, especially elbows, knees, and ankles, with joint stiffness, warmth, redness, swelling, and severe pain:",
+            options: ["Hematopoiesis", "Hematoma", "Hemarthrosis", "Hemochromatosis"],
+            answer: "Hemarthrosis"
+        },
+        {
+            question: "For relieving symptoms in vaso-occlusive crises in children with sickle cell anemia, the nurse should apply:",
+            options: ["Dry compresses", "Warm compresses", "Anticoagulant application", "Cold compresses"],
+            answer: "Warm compresses"
+        },
+        {
+            question: "The most common manifestations of β-Thalassemia Major are the following EXCEPT:",
+            options: ["Markedly enlarged spleen", "Decrease ferritin level", "Enlarged head and maxilla", "Hemosiderosis"],
+            answer: "Decrease ferritin level"
+        },
+        {
+            question: "The severity of hemophilia depends on:",
+            options: ["Gender of patient", "Clotting factor activity", "Age at diagnosis", "Vitamin K intake"],
+            answer: "Clotting factor activity",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Select the options that simulate the formation of antibodies:",
+            options: ["Antibiotic", "Antibodies", "Antibiol", "Antigen"],
+            answer: "Antigen"
+        },
+        {
+            question: "One of the following type of immunity in which antibodies produced after recovery from sickness:",
+            options: ["Artificial passive immunity", "Natural active immunity", "Natural passive immunity", "Artificial active immunity"],
+            answer: "Natural active immunity"
+        },
+        {
+            question: "Antibodies produced after recovery from sickness.",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural active immunity",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most important vitamin in treatment of measles is:",
+            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
+            answer: "Vitamin A",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most important vitamin in treatment of measles.",
+            options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+            answer: "Vitamin A",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "One of the following type of immunity in which antibodies produced as a result from vaccination is known as:",
+            options: ["Artificial active immunity", "Natural active immunity", "Natural passive immunity", "Artificial passive immunity"],
+            answer: "Artificial active immunity"
+        },
+        {
+            question: "Antibodies produced as a result from vaccination is known as",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Artificial active immunity",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)"]
+        },
+        {
+            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
+            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
+            answer: "Incubation period",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
+            options: ["Communicability period", "Incubation period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most common communicable disease caused by bacteria:",
+            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
+            answer: "Diphtheria",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then vesicle in:",
+            options: ["Rubella", "Measles", "Chicken pox", "Mumps"],
+            answer: "Chicken pox",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
+            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
+            answer: "Chicken pox",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "After a vaginal birth, a preterm neonate is to receive oxygen via mask. While administering the oxygen, the nurse would place the neonate in the:",
+            options: ["Left side, with the neck slightly flexed", "Abdomen, with the head down", "Back, with the neck slightly extended", "Back, with the head turned to the left side"],
+            answer: "Back, with the neck slightly extended"
+        },
+        {
+            question: "The following signs indicate that the infant is sick:",
+            options: ["Birth weight of 1500 g (or less)", "Delivery by Caesarean section", "Apnoea", "Preterm delivery"],
+            answer: "Apnoea"
+        },
+        {
+            question: "Which intervention is not a treatment for RDS?",
+            options: ["Oxygen administration", "Administration of surfactant", "Monitor blood glucose", "Thermoregulation"],
+            answer: "Monitor blood glucose"
+        },
+        {
+            question: "The importance of monitoring a high-risk infant is:",
+            options: ["Obtain hospital records", "Detect problems", "Treat the neonate", "Reassure the parents"],
+            answer: "Detect problems"
+        },
+        {
+            question: "The first step in the management of a high-risk infant is:",
+            options: ["Monitor the vital signs", "Identify the expected problem", "Take steps to prevent the problem", "Treat clinical problem as early as possible"],
+            answer: "Identify the expected problem"
+        },
+        {
+            question: "Assessment of a term neonate at 2 hours after birth reveals a heart rate of < 100 bpm, periods of apnea approximately 25 to 30 seconds, mild cyanosis around the mouth. The nurse notifies the health care provider based on the interpretation that these findings may be:",
+            options: ["Intraventricular hemorrhage", "Epiglottitis", "Respiratory arrest", "Bronchial pneumonia"],
+            answer: "Respiratory arrest"
+        },
+        {
+            question: "Is the most common type of apnea among neonates:",
+            options: ["Obstructed apnea", "Apnea of prematurity", "Mixed apnea", "Central apnea"],
+            answer: "Mixed apnea",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-term 2024 (Second term)"]
+        },
+        {
+            question: "The correct technique for suctioning a newborn's mouth and nose is to:",
+            options: ["Suction the nose first, then the mouth", "Suction deeply and aggressively to clear all fluids", "Avoid suctioning unless there is visible obstruction", "Suction the mouth first, then the nose"],
+            answer: "Suction the mouth first, then the nose"
+        },
+        {
+            question: "The Moro reflex is correctly elicited by:",
+            options: ["Allowing the infant's head to drop back slightly (simulating a sensation of falling)", "Stroking the side of the infant's mouth", "Placing pressure on the infant's palms"],
+            answer: "Allowing the infant's head to drop back slightly (simulating a sensation of falling)"
+        },
+        {
+            question: "To prevent heat loss during immediate care, the nurse should:",
+            options: ["Pre-warm towels and hats, use a preheated radiant warmer, and dry quickly", "Place the infant on a cold scale only for a moment", "Bathe the newborn immediately to remove vernix", "Keep the infant wrapped in a single dry blanket"],
+            answer: "Pre-warm towels and hats, use a preheated radiant warmer, and dry quickly"
+        },
+        {
+            question: "The Apgar score is assessed at 1 and 6 minutes of life. Which of the following is NOT a component of the Apgar score?",
+            options: ["Heart rate", "Reflex irritability", "Blood pressure", "Respiratory effort"],
+            answer: "Blood pressure"
+        },
+        {
+            question: "Clinically, a portion of lung that collapsed is known as:",
+            options: ["Respiratory acidosis", "Retractor", "Atelectasis", "Hypoxemia"],
+            answer: "Atelectasis"
+        },
+        {
+            question: "Which vital sign finding in a newborn requires immediate intervention?",
+            options: ["Axillary temperature of 36.5°C (97.7°F)", "Blood pressure of 65/40 mmHg", "Respiratory rate of 70 breaths/min with grunting and nasal flaring", "Apical heart rate of 120 bpm while sleeping"],
+            answer: "Respiratory rate of 70 breaths/min with grunting and nasal flaring",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)"]
+        },
+        {
+            question: "The Ballard Scale (New Ballard Score) is used primarily to:",
+            options: ["Determine birth weight percentiles", "Estimate gestational age based on neuromuscular and physical maturity", "Calculate caloric requirements", "Assess for signs of neonatal sepsis"],
+            answer: "Estimate gestational age based on neuromuscular and physical maturity"
+        },
+        {
+            question: "When assessing for jaundice, the nurse should:",
+            options: ["Assume jaundice in the first 24 hours is physiologic", "Only be concerned if the face and chest are yellow", "Rely solely on visual inspection in daylight", "Check the sclera and press on the skin over a bony prominence (sternum) to assess for blanching and yellow color"],
+            answer: "Check the sclera and press on the skin over a bony prominence (sternum) to assess for blanching and yellow color"
+        },
+        {
+            question: "Milia are:",
+            options: ["Large red pustules", "Small pinpoint white papules", "Yellow crusts", "Bluish nodules"],
+            answer: "Small pinpoint white papules"
+        },
+        {
+            question: "Small, white, pearl-like epidermal cysts on the newborn's face are called:",
+            options: ["Neonatal acne", "Milia", "Erythema toxicum", "Milaria"],
+            answer: "Milia"
+        },
+        {
+            question: "The axillary temperature of a newborn should be maintained between:",
+            options: ["36.5°C - 37.5°C (97.7°F - 99.5°F)", "38.0°C - 38.5°C (100.4°F - 101.3°F)", "37.5°C - 38.0°C (99.5°F - 100.4°F)", "35.5°C - 36.0°C (95.9°F - 96.8°F)"],
+            answer: "36.5°C - 37.5°C (97.7°F - 99.5°F)"
+        },
+        {
+            question: "The recommended best practice for umbilical cord clamping in a vigorous term newborn is to:",
+            options: ["Delay clamping for at least 30-60 seconds", "Milk the cord towards the infant three times before clamping", "Delay clamping only if the infant is preterm", "Clamp and cut immediately (within 15 seconds)"],
+            answer: "Delay clamping for at least 30-60 seconds"
+        },
+        {
+            question: "The recommended method for drying the newborn is to:",
+            options: ["Quickly wipe and then leave wet to promote bonding", "Use pre-warmed towels and dry thoroughly, especially the head", "Only dry if the baby appears cold", "Use cool towels to stimulate breathing"],
+            answer: "Use pre-warmed towels and dry thoroughly, especially the head"
+        },
+        {
+            question: "The nurse assesses a 15-hour-old infant and finds jaundice. The priority action the nurse needs to take:",
+            options: ["Notify the health care provider of the finding", "Continue with normal newborn care", "Wait and assess the skin color when the infant is over 24 hours old", "Provide an extra feeding for the infant"],
+            answer: "Notify the health care provider of the finding"
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Antibodies produced after recovery from sickness represent:",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural active immunity",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
+            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
+            answer: "Hand-and-foot syndrome",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Active immunity is:",
+            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
+            answer: "Antibodies produced by the body itself",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Artificial passive immunity means:",
+            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
+            answer: "Antibodies obtained through injection of serum",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
+            options: ["Incubation period", "Communicability period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
             question: "The nurse observes a newborn's head to be elongated, with overriding sagittal sutures. The nurse documents this as:",
             options: ["Caput succedancum", "Molding", "Craniosynostosis", "Cephalohematoma"],
             answer: "Molding",
@@ -1267,227 +1267,6 @@ const questionBank = {
             answer: "Stage I",
             repeatCount: 2,
             repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
-        },
-        {
-            question: "A child with congenital heart disease is at risk for infective endocarditis. What is the nurse's priority teaching for the parents?",
-            options: ["Administering anticoagulant therapy at home", "Encouraging a diet high in iron", "Need for prophylactic antibiotics before dental procedures", "Importance of regular exercise"],
-            answer: "Need for prophylactic antibiotics before dental procedures",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "While feeding a 3-month-old infant, who has Tetralogy of Fallot, you notice the infant's skin begins to bluish and the breathing rate has increased. Your immediate nursing action is to",
-            options: ["Continue feeding and place the infant on oxygen", "Stop feeding and provide suction", "Stop feeding, administer oxygen and place the infant in the knee-chest position", "Continue feeding, and assess the infant's heart rate and rhythm"],
-            answer: "Stop feeding, administer oxygen and place the infant in the knee-chest position",
-            repeatCount: 2,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)"]
-        },
-        {
-            question: "A child with congenital heart disease is receiving digoxin. The nurse notes that the child's heart rate is 58 beats per minute. What is the priority nursing action?",
-            options: ["Administer the next scheduled dose of digoxin", "Hold the digoxin and notify the healthcare provider", "Assess for signs of digoxin toxicity", "Document the findings and continue monitoring"],
-            answer: "Hold the digoxin and notify the healthcare provider",
-            repeatCount: 2,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)"]
-        },
-        {
-            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tiered?",
-            options: ["Standing", "Squatting", "Sitting", "Supine"],
-            answer: "Squatting",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Constipation is usually one of the first signs due to some disease except:",
-            options: ["Anal fissure", "Imperforate anus", "Pyloric stenosis", "Hirschsprung's disease"],
-            answer: "Pyloric stenosis"
-        },
-        {
-            question: "The clinical manifestation of Chlamydia Trachomatis includes all of the following except:",
-            options: ["Edema and congestion of conjunctiva", "Minimal discharge developing 1-2 week after birth & lasting several weeks of recurrences", "Fever"],
-            answer: "Fever"
-        },
-        {
-            question: "The predominant manifestation of gonorrhea is developed from:",
-            options: ["2-5 days after birth", "1:3 weeks after birth", "2-3 months after birth"],
-            answer: "2-5 days after birth"
-        },
-        {
-            question: "Impetigo Neonatorum is one of hospital acquisition infection characterized by bullas vesicular lesions the initial management of these lesions is:",
-            options: ["Warm saline compresses, systematic antibiotics and corticosteroids", "Systematic antibiotics and corticosteroids only", "Let it exposed and give antibiotics"],
-            answer: "Warm saline compresses, systematic antibiotics and corticosteroids"
-        },
-        {
-            question: "The specific and early clinical manifestation of necrotizing enterocolitis is:",
-            options: ["Distended abdomen (often shiny)", "Blood in stool or gastric content", "Bilious Vomiting"],
-            answer: "Distended abdomen (often shiny)"
-        },
-        {
-            question: "The causative organism of oral moniliasis is:",
-            options: ["Candida Albicans", "Staphylococcus aurous", "Streptococcus aurous"],
-            answer: "Candida Albicans"
-        },
-        {
-            question: "The most common neonatal sepsis and meningitis infections seen within 24 hours after birth are caused by which organism",
-            options: ["Escherichia coli", "Group B beta-hemolytic streptococci", "Chlamydia trachomatis", "Candida albicans"],
-            answer: "Group B beta-hemolytic streptococci",
-            repeatCount: 2,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)"]
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect which of the following?",
-            options: ["Pallor and dehydration", "Skin rash and joint pain", "Cough and dyspnea", "Bruising, fever, and weakness"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "What is the bleeding tendency of a child with a severe degree of hemophilia?",
-            options: ["Petechial rash", "Nosebleeds after minor trauma", "Spontaneous bleeding without trauma", "Menorrhagia"],
-            answer: "Spontaneous bleeding without trauma"
-        },
-        {
-            question: "Which of the following are precipitating factors or triggers of sickle cell anemia?",
-            options: ["Hypoxia", "Severe bleeding", "Trauma", "All of the above"],
-            answer: "All of the above"
-        },
-        {
-            question: "What is the gold standard investigation to confirm thalassemia?",
-            options: ["CBC", "Peripheral smear", "Hemoglobin electrophoresis", "Serum ferritin"],
-            answer: "Hemoglobin electrophoresis"
-        },
-        {
-            question: "What is a main manifestation of sickle cell anemia?",
-            options: ["Jaundice", "Ischemia", "Bleeding", "Hepatomegaly"],
-            answer: "Ischemia"
-        },
-        {
-            question: "Vaso-occlusive crisis in sickle cell anemia commonly affects skeletal system causing:",
-            options: ["Hand-foot syndrome (dactylitis)", "Osteomyelitis", "Rickets", "Club foot"],
-            answer: "Hand-foot syndrome (dactylitis)"
-        },
-        {
-            question: "What is the gold standard for diagnosing G6PD deficiency?",
-            options: ["CBC", "Hemoglobin electrophoresis", "Rapid fluorescent spot test", "Reticulocyte count"],
-            answer: "Rapid fluorescent spot test"
-        },
-        {
-            question: "During which age range is a child at most risk for iron deficiency anemia?",
-            options: ["0-6 months", "6-24 months", "2-4 years", "After 5 years"],
-            answer: "6-24 months"
-        },
-        {
-            question: "If iron is given intramuscularly, which technique should be used?",
-            options: ["Subcutaneous method", "Z-track method", "Straight injection", "Deltoid push method"],
-            answer: "Z-track method"
-        },
-        {
-            question: "What is the term for bleeding in the joints, often seen in hemophilia?",
-            options: ["Hemarthrosis", "Epistaxis", "Ecchymosis", "Hematemesis"],
-            answer: "Hemarthrosis"
-        },
-        {
-            question: "What complication occurs in children with beta-thalassemia due to repeated blood transfusions?",
-            options: ["Anemia", "Hepatomegaly", "Excess iron deposition", "Splenomegaly"],
-            answer: "Excess iron deposition"
-        },
-        {
-            question: "Deposition of excess iron with tissue damage is called:",
-            options: ["Hemochromatosis", "Hemosiderosis", "Thalassemia", "Pancytopenia"],
-            answer: "Hemochromatosis"
-        },
-        {
-            question: "Deposition of excess iron without tissue damage is called:",
-            options: ["Hemochromatosis", "Iron overload", "Hemoglobinopathy", "Hemosiderosis"],
-            answer: "Hemosiderosis"
-        },
-        {
-            question: "Treatment that is given to decrease hemosiderosis or hemochromatosis:",
-            options: ["Vitamin C", "Blood transfusion", "Chelation therapy (Deferoxamine)", "Iron supplements"],
-            answer: "Chelation therapy (Deferoxamine)"
-        },
-        {
-            question: "Most common leukemia in children is:",
-            options: ["Chronic myeloid leukemia", "Acute lymphoid leukemia", "Hodgkin lymphoma", "Acute myeloid leukemia"],
-            answer: "Acute lymphoid leukemia"
-        },
-        {
-            question: "The most common type of anemia in children with leukemia is:",
-            options: ["Iron deficiency anemia", "Aplastic anemia", "Pancytopenia anemia", "Hemolytic anemia"],
-            answer: "Pancytopenia anemia"
-        },
-        {
-            question: "A child with blue extremities, the nursing intervention is:",
-            options: ["Start antibiotics", "Call the doctor immediately", "Work with him in servo and cover him with blanket", "Give oxygen"],
-            answer: "Work with him in servo and cover him with blanket"
-        },
-        {
-            question: "Which viral infection is absent in children but present in adults and adolescents?",
-            options: ["Measles", "Mumps", "Rubella", "Varicella"],
-            answer: "Rubella"
-        },
-        {
-            question: "Which infection typically presents with a rash that first appears on the face and then spreads downward",
-            options: ["Chickenpox", "Measles", "Roseola", "Rubella"],
-            answer: "Rubella"
-        },
-        {
-            question: "Which infection is characterized by a rash that begins as macules and rapidly progresses to papules and then vesicles?",
-            options: ["Measles", "Rubella", "Chickenpox", "Fifth disease"],
-            answer: "Chickenpox"
-        },
-        {
-            question: "What is the recommended incubator temperature (in °C) for a newborn weighing 1000 grams who is 6 hours old?",
-            options: ["35.5", "35.0", "36.5", "36.0"],
-            answer: "35.5"
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, which of the following findings should the nurse expect?",
-            options: ["Cyanosis and cough", "Bruising, fever, and weakness", "Weight gain and edema", "Joint stiffness and rash"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect for which of the following?",
-            options: ["Elevation of the thrombocytes", "Bruising easily, fever, and weakness", "Elevation of the leukocytes (especially neutrophils)", "Recent weight gain"],
-            answer: "Bruising easily, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "Precipitating factors or triggers of sickle cell crises is:",
-            options: ["Acidosis", "Bleeding", "Hypoxia", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tired?",
-            options: ["Sitting", "Squatting", "Supine", "Standing"],
-            answer: "Squatting",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "Precipitating factors or triggers of sickle cell crises include:",
-            options: ["All of the above", "Acidosis", "Hypoxia", "Bleeding"],
-            answer: "All of the above",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
         },
         {
             question: "A 5-day-old neonate weighing 1100g is placed in an incubator. What should the incubator temperature be set to?",
@@ -1958,6 +1737,731 @@ const questionBank = {
             answer: "Place syringe tip at front of mouth",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
+        },
+        {
+            question: "Precipitating factors or triggers of sickle cell crises include:",
+            options: ["All of the above", "Acidosis", "Hypoxia", "Bleeding"],
+            answer: "All of the above",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Small, irregular red spots with a minute bluish-white center first seen on the buccal mucosa opposite the molars 2 days before rash are called:",
+            options: ["Red bluish spots", "Koplik spots", "Red marks", "Coryza"],
+            answer: "Koplik spots",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Foreign proteins that stimulate the formation of antibodies are called:",
+            options: ["Antibodies", "Antigen", "Antibiotic", "Anti-dot"],
+            answer: "Antigen",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Charts having intrauterine curves, for showing relationships between gestational age and physical growth characteristics of weight, length and head circumference:",
+            options: ["High-risk period", "Intrauterine growth chart", "Percentile", "High-risk neonates"],
+            answer: "Intrauterine growth chart"
+        },
+        {
+            question: "A severe chronic hemolytic disease in which normal adult hemoglobin A (Hgb A) is completely replaced by abnormal sickle hemoglobin (Hgb S):",
+            options: ["Thalassemia", "Favism", "Sickle cell anemia", "Hemophilia"],
+            answer: "Sickle cell anemia"
+        },
+        {
+            question: "Surfactant is first produced at about ...... weeks of gestational age, but the type II cells in the lung are not fully mature until about ...... weeks of gestation:",
+            options: ["24 & 36", "28 & 38", "24 & 38", "28 & 36"],
+            answer: "24 & 36"
+        },
+        {
+            question: "An infant whose birth weight is less than 1000 g is classified as:",
+            options: ["LBW", "ELBW", "AGA", "VLBW"],
+            answer: "ELBW"
+        },
+        {
+            question: "In this level, care for extremely low-birth-weight (ELBW) infants includes high-frequency ventilation, inhaled nitric oxide, advanced diagnostic imaging and pediatric surgery:",
+            options: ["Level IIA", "Level IIB", "Level IIIA", "Level IIIB"],
+            answer: "Level IIIB"
+        },
+        {
+            question: "The following diseases are referred to as pediatric communicable diseases:",
+            options: ["Genetic disorders common in children", "Non-infectious diseases prevalent in childhood", "Infectious diseases that can be transmitted among children", "Chronic diseases affecting children's growth"],
+            answer: "Infectious diseases that can be transmitted among children"
+        },
+        {
+            question: "For preventing crippling effects of bleeding episodes on the joints of children with hemophilia, the nurse should perform:",
+            options: ["Deep breathing exercises", "No exercises recommended", "Active range of motion exercises", "Passive range of motion exercises"],
+            answer: "Active range of motion exercises"
+        },
+        {
+            question: "...... is a supportive therapy used in children with beta-thalassemia major to minimize the development of hemosiderosis and hemochromatosis:",
+            options: ["Corticosteroids", "Chelation therapy", "Blood transfusion", "Gamma globin"],
+            answer: "Chelation therapy"
+        },
+        {
+            question: "An infant whose birth weight falls above the 90th percentile on intrauterine growth charts is:",
+            options: ["SFD", "LGA", "ELBW", "AGA"],
+            answer: "LGA"
+        },
+        {
+            question: "Disease caused by discharges from mucous membranes of the nose and nasopharynx, skin and other lesions of an infected person:",
+            options: ["Typhoid", "Diphtheria", "Measles", "German measles"],
+            answer: "Diphtheria"
+        },
+        {
+            question: "For confirmation of a child's diagnosis with thalassemia, we should perform:",
+            options: ["Rapid fluorescent spot test", "Clotting factors assay", "CBC", "Hemoglobin electrophoresis"],
+            answer: "Hemoglobin electrophoresis"
+        },
+        {
+            question: "One of the following is a key diagnostic indicator of measles:",
+            options: ["Coryza", "Koplik spots", "Red marks", "Red bluish spots"],
+            answer: "Koplik spots"
+        },
+        {
+            question: "The most important diagnostic procedure that should be done for an infant of a diabetic mother (IDM) is:",
+            options: ["Abdominal sonar", "ECHO", "Brain sonar", "CBC"],
+            answer: "ECHO"
+        },
+        {
+            question: "Bleeding in joint cavities, especially the knees, elbows and ankles, leads to pain, limiting fibrous ankylosis of joints and crippling. This is called:",
+            options: ["Hematoma", "Hemarthrosis", "Hemosiderosis", "Hemochromatosis"],
+            answer: "Hemarthrosis"
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
+            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
+            answer: "Continuous positive airway pressure",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Papules develop into thin-walled blisters filled with fluid. This is known as:",
+            options: ["Macule", "Vesicle", "Papule", "Crust"],
+            answer: "Vesicle",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "In which stage of kernicterus do long-term sequelae include spasticity, quadriplegia, deafness and mental retardation?",
+            options: ["Stage I", "Stage II", "Stage IV", "Stage III"],
+            answer: "Stage IV"
+        },
+        {
+            question: "For a vaso-occlusive crisis, initial management includes:",
+            options: ["Restricting fluids", "Analgesics, hydration, blood transfusion", "Long-term antibiotic only", "Immediate splenectomy"],
+            answer: "Analgesics, hydration, blood transfusion"
+        },
+        {
+            question: "One of the following rashes consists of flat, red spots that emerge on the face, often behind the ears and at the hairline:",
+            options: ["Rubella rash", "Varicella rash", "Measles rash", "Skin rash"],
+            answer: "Measles rash"
+        },
+        {
+            question: "The most important point in the prophylactic plan for children with hemophilia is:",
+            options: ["Administration of anti-hemophilic factor", "Corticosteroids", "Deferoxamine", "Fresh frozen plasma"],
+            answer: "Administration of anti-hemophilic factor"
+        },
+        {
+            question: "The insertion depth of an endotracheal tube in a preterm neonate whose gestational age is 31 weeks and weight is 1300 g is:",
+            options: ["6.5 cm", "7 cm", "8 cm", "7.5 cm"],
+            answer: "7 cm"
+        },
+        {
+            question: "The period of communicability in the context of infectious diseases means:",
+            options: ["The incubation period before symptoms appear", "The duration of symptoms experienced by an infected individual", "The time taken for a vaccine to become effective", "The time frame during which an infected person can transmit the disease to others"],
+            answer: "The time frame during which an infected person can transmit the disease to others"
+        },
+        {
+            question: "The clinical manifestations of sickle cell anemia are caused by ...... resulting from severe hemolytic anemia and chronic vaso-occlusive episodes:",
+            options: ["None of the above", "Ischemia", "Bleeding", "Anemia"],
+            answer: "Ischemia",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Antibodies produced after recovery from sickness represent:",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural active immunity",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "In VLBW and ELBW infants, heat loss from radiation, evaporation and transepidermal water loss is ...... the larger neonate:",
+            options: ["7 times greater than", "3 to 5 times greater than", "Less than", "The same as"],
+            answer: "3 to 5 times greater than"
+        },
+        {
+            question: "Regarding nutrition of a preterm neonate whose weight is 1100 g, it should be calculated as ...... mL/kg at the 2nd day of life:",
+            options: ["180", "150", "120", "100"],
+            answer: "120"
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
+            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
+            answer: "Hand-and-foot syndrome",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "The process of hematopoiesis of blood cells in children occurs in:",
+            options: ["Vertebrae & pelvis", "Bone marrow in all skeleton bones", "Ribs & sternum", "Yolk sac, liver and spleen"],
+            answer: "Bone marrow in all skeleton bones"
+        },
+        {
+            question: "A child with β-thalassemia usually suffering from excess iron deposition in the tissues associated with tissue damage which called:",
+            options: ["Hemoglobinopathy", "Hemochromatosis", "Hemosiderosis", "Hematopoiesis"],
+            answer: "Hemochromatosis"
+        },
+        {
+            question: "The severity of hemophilia depends on:",
+            options: ["Gender of patient", "Clotting factor activity", "Age at diagnosis", "Vitamin K intake"],
+            answer: "Clotting factor activity",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "The most important vitamin in treatment of measles is:",
+            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
+            answer: "Vitamin A",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "One of the most life-threatening crises in sickle cell anemia is:",
+            options: ["Splenic sequestration crises", "Aplastic crisis", "Vaso-occlusive Crisis", "Hyper-hemolytic crisis"],
+            answer: "Splenic sequestration crises",
+            repeatCount: 4,
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Blood Disorder"]
+        },
+        {
+            question: "The bleeding tendency in children with severe degree of hemophilia is:",
+            options: ["Bleeding with trauma", "Bleeding with surgery", "No bleeding", "Bleeding spontaneously without trauma"],
+            answer: "Bleeding spontaneously without trauma",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Adequate hydration assists in the treatment of hyperbilirubinemia through",
+            options: ["Decreasing excretion of bilirubin in urine", "Increasing the reabsorption of bilirubin", "Promoting excretion of bilirubin in urine", "Inhibiting the production of bilirubin"],
+            answer: "Promoting excretion of bilirubin in urine",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Commercial formulas contain 20 calories per 30 mL. A 1-day-old infant was fed 45 mL every 3 hours. What is the total amount of calories the infant received today?",
+            options: ["160 calories", "240 calories", "200 calories", "280 calories"],
+            answer: "240 calories",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Grunting is an important sign of respiratory distress and is heard during:",
+            options: ["Inspiration", "Crying", "Apnea", "Expiration"],
+            answer: "Expiration",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "When performing an assessment on a neonate, which assessment finding is most suggestive of hypothermia",
+            options: ["Bradycardia", "Hyperglycemia", "Shivering", "Metabolic alkalosis"],
+            answer: "Bradycardia",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
+            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Antibodies produced after recovery from sickness.",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural active immunity",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most important vitamin in treatment of measles.",
+            options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+            answer: "Vitamin A",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Small, irregular red spots with a minute, bluish-white center first seen on buccal mucosa opposite molars 2 days before rash:",
+            options: ["Koplik spots", "Coryza", "Red bluish spots", "Red marks"],
+            answer: "Koplik spots",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
+            options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
+            answer: "Continuous positive airway pressure (CPAP)",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Foreign proteins, that stimulate the formation of antibodies.",
+            options: ["Antigen", "Antibiotic", "Antibodies", "Anti dot"],
+            answer: "Antigen",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
+            options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
+            answer: "Continuous positive airway pressure",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Precipitating factors or triggers of sickle cell crises is:",
+            options: ["Acidosis", "Bleeding", "Hypoxia", "All of the above"],
+            answer: "All of the above",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Papules develop into thin-walled blisters filled with fluid is known as",
+            options: ["Macule", "Crust", "Papule", "Vesicle"],
+            answer: "Vesicle",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Active immunity is:",
+            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
+            answer: "Antibodies produced by the body itself",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Artificial passive immunity means:",
+            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
+            answer: "Antibodies obtained through injection of serum",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
+            options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
+            answer: "6-24 months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
+            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
+            answer: "Splenic sequestration crisis",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
+            options: ["Place baby in isolette", "Administer oxygen", "Wrap with a blanket", "Apply pulse oximeter"],
+            answer: "Wrap with a blanket",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The following reasons would make a nurse report to the neonatologist that a newborn appears to be preterm:",
+            options: ["Newborn has a square window angle of 90°", "Newborn has leathery and cracked skin", "Newborn has popliteal angle of 90°", "Newborn has pronounced plantar creases"],
+            answer: "Newborn has a square window angle of 90°"
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
+            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
+            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A parent brings a 19-month-old toddler to the clinic for a well-child checkup. Regarding the toddler's fontanels, the nurse should expect to find:",
+            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior fontanel and open posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanel"],
+            answer: "Closed anterior and posterior fontanels"
+        },
+        {
+            question: "Iron deficiency anemia in children occurs due to many causes as:",
+            options: ["Deficient iron intake", "Blood loss", "Impaired absorption of iron", "All of the above"],
+            answer: "All of the above",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The hematology nurse instructs parents of a child with sickle cell anemia about the precipitating factors of sickle cell crisis, which include the following EXCEPT:",
+            options: ["Infection", "Hypoxia", "Fluid overload", "Dehydration"],
+            answer: "Fluid overload",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Blood Disorder", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The following are manifestations of B-thalassemia major EXCEPT:",
+            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
+            answer: "Decrease serum ferritin",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "When performing a physical examination on an infant, the nurse in charge notes abnormally low- set ears. This finding is associated with:",
+            options: ["Tracheoesophageal fistula", "Renal anomalies", "Congenital heart defects", "Hirschsprung"],
+            answer: "Renal anomalies",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
+            options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
+            answer: "6-24months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
+            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
+            answer: "Splenic sequestration crisis",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
+            options: ["Place baby in isolate", "Administer oxygen", "Apply pulse oximeter", "Swaddle baby in blanket"],
+            answer: "Swaddle baby in blanket",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
+            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
+            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
+            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
+            options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
+            answer: "Swaddle baby in blanket for warming",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The hematology nurse instructs parents of a child with sickle cell anemia precipitating factors of sickle cell crisis, which include the following except:",
+            options: ["Infection", "Fluid overload", "Hypoxia", "Stress"],
+            answer: "Fluid overload",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Blood Disorder", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The following are manifestations of B-thalasseinia major EXCEPT:",
+            options: ["Enlarged head and maxilla", "Decrease serum ferritin", "Hemochromatosis", "Hemosiderosis"],
+            answer: "Decrease serum ferritin",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
+            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
+            options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
+            answer: "6-24 months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "For caring for a hospitalized child, the length of the preparation session should be essentially tailored to the child's:",
+            options: ["Level of activity", "Coping abilities", "Family existence", "Attention span"],
+            answer: "Attention span"
+        },
+        {
+            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction. Which stage corresponds to the adolescent stage?",
+            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when the parents will visit, or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it"],
+            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "When a toddler gains a greater sense of personal control, he will develop a sense of:",
+            options: ["Trust", "Initiative", "Autonomy", "Industry"],
+            answer: "Autonomy",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "The weight of a 4-year-old child is:",
+            options: ["6 kg", "10 kg", "14 kg", "16 kg"],
+            answer: "16 kg"
+        },
+        {
+            question: "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping? > (Midterm 2023 Final Summer Pediatric 2025) > (Midterm Exam of Pediatric 2023 Final Summer Pediatric 2025) (Copy-Paste)",
+            options: ["General to specific", "Proximodistal", "Simple to complex", "Cephalocaudal"],
+            answer: "General to specific",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "The nurse's priority action immediately following the birth of a newborn is to:",
+            options: ["Place the infant on the mother's chest for skin-to-skin contact", "Clamp and cut the umbilical cord", "Dry the infant thoroughly and stimulate crying", "Suction the mouth and nose with a bulb syringe"],
+            answer: "Dry the infant thoroughly and stimulate crying",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "A newborn's mother is alarmed to find small amounts of blood on her infant girl's diaper. Which explanation to the newborn's mother is most appropriate?",
+            options: ["Some infants experience menstruation like bleeding", "The baby probably passed a small kidney stone", "It appears your baby has a kidney infection", "Some infants experience lack of vitamin C in the breast milk"],
+            answer: "Some infants experience menstruation like bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2025 (First term)", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "The nurse observes a newborn's head to be elongated, with overriding sagittal sutures. The nurse documents this as:",
+            options: ["Caput succedancum", "Molding", "Craniosynostosis", "Cephalohematoma"],
+            answer: "Molding",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "The purpose of state-mandated newborn screening (the heel stick) is to:",
+            options: ["Diagnose common viral infections", "Check the newborn's blood type", "Assess for anemia", "Detect genetic, metabolic & endocrine disorders"],
+            answer: "Detect genetic, metabolic & endocrine disorders",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "Thirty seconds after birth a baby, who appears preterm, has exhibited no effort to breathe even after being stimulated. The heart rate is assessed at 50 bpm. Which of the following actions should the nurse perform first?",
+            options: ["Inflate the lungs with positive pressure", "Provide external chest compressions", "Perform a gestational age assessment", "Assess the oxygen saturation level"],
+            answer: "Inflate the lungs with positive pressure",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "Which intervention helps a hospitalized toddler feel a sense of control?",
+            options: ["Require parents to stay with the child", "Put cover over child's crib", "Assign the same nurses to care for the child", "Follow the child's routines for feeding and bedtime"],
+            answer: "Follow the child's routines for feeding and bedtime",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "Proximodistal law means that the infant can:",
+            options: ["Uses his arm before his hands", "Stands before he walks", "Sits steadily before he stands", "Raise his head before his chest"],
+            answer: "Uses his arm before his hands",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "When assessing a 2-month-old infant. Which finding below is a normal milestone that should be reached by this infant at this age?",
+            options: ["The infant can sit up with support", "The infant smiles at its parent", "The infant holds a rattle", "The infant is afraid of strangers"],
+            answer: "The infant holds a rattle",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "Commando crawling occurs at the",
+            options: ["11th month", "9th month", "12th month", "10th month"],
+            answer: "9th month",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "Children generally double their birth weight by 6 months of age. This is an example of:",
+            options: ["Heredity", "State of health", "Development", "Physical growth"],
+            answer: "Physical growth",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (Second term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction as they deal with this difficulty. Which stage corresponds to the adolescent stage?",
+            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when parents will visit or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it."],
+            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "When a toddler gains a greater sense of personal control, he will develop sense of:",
+            options: ["Trust", "Autonomy", "Initiative", "Industry"],
+            answer: "Autonomy",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "What explains the process when an infant grasps an object with the hand then uses the thumb and forefingers in grasping?",
+            options: ["General to specific", "Simple to complex", "Proximodistal", "Cephalocaudal"],
+            answer: "Proximodistal",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
+        },
+        {
+            question: "An infant is born with an esophageal atresia and tracheoesophageal fistula. Which preoperative nursing diagnosis is the priority for this infant?",
+            options: ["Risk for Aspiration Related to Regurgitation", "Acute Pain Related to Esophageal Defect", "Ineffective Infant Feeding Pattern Related to Uncoordinated Suck and Swallow", "Ineffective Tissue Perfusion: Gastrointestinal, Related to Decreased Circulation"],
+            answer: "Risk for Aspiration Related to Regurgitation"
+        },
+        {
+            question: "When the nurse is performing a physical assessment for a 3-day-old newborn, which of the following signs suggests Hirschsprung Disease?",
+            options: ["Ominous sign", "Failure to thrive", "Ribbon-like, foul-smelling stools", "Delayed passage of meconium"],
+            answer: "Delayed passage of meconium"
+        },
+        {
+            question: "The major stress from middle infancy throughout the preschool years is separation anxiety which occurs at:",
+            options: ["From 18 to 24 months", "From 6 to 30 months", "Neonatal period", "From 3 to 5 years"],
+            answer: "From 6 to 30 months"
+        },
+        {
+            question: "In most preterm infants, the skin barrier properties resemble those of the term infant regardless of gestational age at birth by:",
+            options: ["2 to 4 weeks' postnatal age", "3 to 5 weeks' postnatal age", "Immediate at birth", "2 weeks after birth"],
+            answer: "2 to 4 weeks' postnatal age",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "As the nurse, you know that in order for hypovolemic shock to occur, the patient would need to lose ... of their blood volume.",
+            options: ["<15%", ">25%", ">15%", ">10%"],
+            answer: ">15%"
+        },
+        {
+            question: "In this stage, the child is inactive, withdraws from others, depressed, sad, lacks interest in the environment, and is uncommunicative.",
+            options: ["Protest", "Detachment", "Despair", "Denial"],
+            answer: "Despair"
+        },
+        {
+            question: "Coordination between sucking and swallowing activities does not occur until approximately:",
+            options: ["36 to 37 weeks of gestation", "As soon as the newborn sucks", "Immediate postnatal", "32 to 34 weeks of gestation"],
+            answer: "32 to 34 weeks of gestation"
+        },
+        {
+            question: "The eleven-pattern tool that includes questions related to activities of daily living is used as:",
+            options: ["Pain management tool", "Maintaining child's routine and independence tool", "Assessment tool on admission", "Nutritional assessment tool"],
+            answer: "Assessment tool on admission"
+        },
+        {
+            question: "Assessment of a child reveals a tension pneumothorax. The nurse would prepare the child for which of the following?",
+            options: ["Needle thoracotomy", "Suctioning", "Intubation", "Defibrillation"],
+            answer: "Needle thoracotomy"
+        },
+        {
+            question: "When used by a pacifier, it may help bring the infant to a quiet alert state in preparation for feeding.",
+            options: ["NNS (Non-nutritive Sucking)", "NEC (Necrotizing Enterocolitis)", "TPN (Total Parenteral Nutrition)", "None of the above"],
+            answer: "NNS (Non-nutritive Sucking)"
+        },
+        {
+            question: "Breastfeeding should be started following birth within:",
+            options: ["1 hour", "3 hours", "After doctor order", "After 6 hours"],
+            answer: "1 hour"
+        },
+        {
+            question: "Hemorrhagic disease in neonates is caused by deficiency in:",
+            options: ["Vitamin A", "Vitamin K", "Vitamin D", "Vitamin C"],
+            answer: "Vitamin K"
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
+            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of postmaturity. The nurse expects to find which of the following during the initial newborn assessment?",
+            options: ["Abundant lanugo", "Prominent clitoris", "Flat breast tissue", "Wrinkled skin"],
+            answer: "Wrinkled skin",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2022 (First term)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "When does the sucking reflex in an infant disappear and become voluntary?",
+            options: ["2 months", "6 months", "4 months", "12 months"],
+            answer: "4 months"
+        },
+        {
+            question: "When teaching umbilical cord care to a new mother, the nurse would include which information?",
+            options: ["Wash the cord with soap and water each day during a tub bath", "Apply peroxide to the cord with each diaper change", "Keep the cord dry and open to air", "All of the above"],
+            answer: "Keep the cord dry and open to air",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "Thirty seconds after birth a baby, who appears preterm, has exhibited no effort to breathe even after being stimulated. The heart rate is assessed at 50 bpm. Which of the following actions should the nurse perform first?",
+            options: ["Inflate the lungs with positive pressure", "Provide external chest compressions", "Perform a gestational age assessment", "Assess the oxygen saturation level"],
+            answer: "Inflate the lungs with positive pressure",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
+            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
+            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "The secondary survey of the child should include",
+            options: ["Breath and heart sounds", "Glasgow Coma Scale Score", "Palpation of the abdomen", "All of the above"],
+            answer: "All of the above",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (First term)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
+            options: ["Immediate after birth", "2 to 4 weeks' postnatal age", "Prenatal", "3 to 5 weeks' postnatal age"],
+            answer: "2 to 4 weeks' postnatal age",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by ..............weeks' postnatal age, regardless of gestational age at birth",
+            options: ["1 to 2", "2 to 4", "3 to 5", "4 to 6"],
+            answer: "2 to 4",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of post maturity. The nurse expects to find which of the following during the initial newborn assessment?",
+            options: ["Abundant lanugo", "Flat breast tissue", "Prominent clitoris", "Wrinkled skin"],
+            answer: "Wrinkled skin",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2022 (First term)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
+            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
+            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Five-year-old child is brought to the ER with a temperature of 37.5°C, a barky cough, stridor, and hoarseness. Which nursing intervention should the nurse prepare for?",
@@ -4319,250 +4823,59 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Precipitating factors or triggers of sickle cell crises include:",
-            options: ["All of the above", "Acidosis", "Hypoxia", "Bleeding"],
-            answer: "All of the above",
+            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
+            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
+            answer: "Tracheoesophageal fistula",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash fade on pressure and disappears in same order as it began and is usually gone by third day more common in:",
+            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
+            answer: "Rubella"
+        },
+        {
+            question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
+            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
+            answer: "Vernix Caseosa",
             repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Small, irregular red spots with a minute bluish-white center first seen on the buccal mucosa opposite the molars 2 days before rash are called:",
-            options: ["Red bluish spots", "Koplik spots", "Red marks", "Coryza"],
-            answer: "Koplik spots",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+            question: "The nurse is assessing the reflexes of a newbom. The nurse assesses which of the following reflexes by placing a finger in the newbom's mouth?",
+            options: ["Moro reflex", "Sucking reflex", "Babinski reflex", "Rooting reflex"],
+            answer: "Sucking reflex"
         },
         {
-            question: "Foreign proteins that stimulate the formation of antibodies are called:",
-            options: ["Antibodies", "Antigen", "Antibiotic", "Anti-dot"],
-            answer: "Antigen",
+            question: "A neonatal assessinent, caput succedaneum is:",
+            options: ["A swelling in soft tissues of scalp that crosses suture lines", "A swelling soft tissue of scalp that does not cross suture lines", "Associated with intracranial bleeding", "A normal finding in the abdomen"],
+            answer: "A swelling in soft tissues of scalp that crosses suture lines"
+        },
+        {
+            question: "The following are manifestations of B-thalasseinia major EXCEPT:",
+            options: ["Enlarged head and maxilla", "Decrease serum ferritin", "Hemochromatosis", "Hemosiderosis"],
+            answer: "Decrease serum ferritin",
             repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Charts having intrauterine curves, for showing relationships between gestational age and physical growth characteristics of weight, length and head circumference:",
-            options: ["High-risk period", "Intrauterine growth chart", "Percentile", "High-risk neonates"],
-            answer: "Intrauterine growth chart"
-        },
-        {
-            question: "A severe chronic hemolytic disease in which normal adult hemoglobin A (Hgb A) is completely replaced by abnormal sickle hemoglobin (Hgb S):",
-            options: ["Thalassemia", "Favism", "Sickle cell anemia", "Hemophilia"],
-            answer: "Sickle cell anemia"
-        },
-        {
-            question: "Surfactant is first produced at about ...... weeks of gestational age, but the type II cells in the lung are not fully mature until about ...... weeks of gestation:",
-            options: ["24 & 36", "28 & 38", "24 & 38", "28 & 36"],
-            answer: "24 & 36"
-        },
-        {
-            question: "An infant whose birth weight is less than 1000 g is classified as:",
-            options: ["LBW", "ELBW", "AGA", "VLBW"],
-            answer: "ELBW"
-        },
-        {
-            question: "In this level, care for extremely low-birth-weight (ELBW) infants includes high-frequency ventilation, inhaled nitric oxide, advanced diagnostic imaging and pediatric surgery:",
-            options: ["Level IIA", "Level IIB", "Level IIIA", "Level IIIB"],
-            answer: "Level IIIB"
-        },
-        {
-            question: "The following diseases are referred to as pediatric communicable diseases:",
-            options: ["Genetic disorders common in children", "Non-infectious diseases prevalent in childhood", "Infectious diseases that can be transmitted among children", "Chronic diseases affecting children's growth"],
-            answer: "Infectious diseases that can be transmitted among children"
-        },
-        {
-            question: "For preventing crippling effects of bleeding episodes on the joints of children with hemophilia, the nurse should perform:",
-            options: ["Deep breathing exercises", "No exercises recommended", "Active range of motion exercises", "Passive range of motion exercises"],
-            answer: "Active range of motion exercises"
-        },
-        {
-            question: "...... is a supportive therapy used in children with beta-thalassemia major to minimize the development of hemosiderosis and hemochromatosis:",
-            options: ["Corticosteroids", "Chelation therapy", "Blood transfusion", "Gamma globin"],
-            answer: "Chelation therapy"
-        },
-        {
-            question: "An infant whose birth weight falls above the 90th percentile on intrauterine growth charts is:",
-            options: ["SFD", "LGA", "ELBW", "AGA"],
-            answer: "LGA"
-        },
-        {
-            question: "Disease caused by discharges from mucous membranes of the nose and nasopharynx, skin and other lesions of an infected person:",
-            options: ["Typhoid", "Diphtheria", "Measles", "German measles"],
-            answer: "Diphtheria"
-        },
-        {
-            question: "For confirmation of a child's diagnosis with thalassemia, we should perform:",
-            options: ["Rapid fluorescent spot test", "Clotting factors assay", "CBC", "Hemoglobin electrophoresis"],
-            answer: "Hemoglobin electrophoresis"
-        },
-        {
-            question: "One of the following is a key diagnostic indicator of measles:",
-            options: ["Coryza", "Koplik spots", "Red marks", "Red bluish spots"],
-            answer: "Koplik spots"
-        },
-        {
-            question: "The most important diagnostic procedure that should be done for an infant of a diabetic mother (IDM) is:",
-            options: ["Abdominal sonar", "ECHO", "Brain sonar", "CBC"],
-            answer: "ECHO"
-        },
-        {
-            question: "Bleeding in joint cavities, especially the knees, elbows and ankles, leads to pain, limiting fibrous ankylosis of joints and crippling. This is called:",
-            options: ["Hematoma", "Hemarthrosis", "Hemosiderosis", "Hemochromatosis"],
-            answer: "Hemarthrosis"
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
-            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
-            answer: "Continuous positive airway pressure",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Papules develop into thin-walled blisters filled with fluid. This is known as:",
-            options: ["Macule", "Vesicle", "Papule", "Crust"],
-            answer: "Vesicle",
+            question: "Why is it important to monitor that preten?",
+            options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
+            answer: "To detect problems",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "In which stage of kernicterus do long-term sequelae include spasticity, quadriplegia, deafness and mental retardation?",
-            options: ["Stage I", "Stage II", "Stage IV", "Stage III"],
-            answer: "Stage IV"
+            question: "The murse measures the circumference of the neonate's head and chest, then explains to the mother that when the two measurements are compared, the head is normally about:",
+            options: ["The same size as the chest", "2 cm larger than the chest", "3 cm smaller than the chest", "4 cm larger than the chest"],
+            answer: "2 cm larger than the chest"
         },
         {
-            question: "For a vaso-occlusive crisis, initial management includes:",
-            options: ["Restricting fluids", "Analgesics, hydration, blood transfusion", "Long-term antibiotic only", "Immediate splenectomy"],
-            answer: "Analgesics, hydration, blood transfusion"
-        },
-        {
-            question: "One of the following rashes consists of flat, red spots that emerge on the face, often behind the ears and at the hairline:",
-            options: ["Rubella rash", "Varicella rash", "Measles rash", "Skin rash"],
-            answer: "Measles rash"
-        },
-        {
-            question: "The most important point in the prophylactic plan for children with hemophilia is:",
-            options: ["Administration of anti-hemophilic factor", "Corticosteroids", "Deferoxamine", "Fresh frozen plasma"],
-            answer: "Administration of anti-hemophilic factor"
-        },
-        {
-            question: "The insertion depth of an endotracheal tube in a preterm neonate whose gestational age is 31 weeks and weight is 1300 g is:",
-            options: ["6.5 cm", "7 cm", "8 cm", "7.5 cm"],
-            answer: "7 cm"
-        },
-        {
-            question: "The period of communicability in the context of infectious diseases means:",
-            options: ["The incubation period before symptoms appear", "The duration of symptoms experienced by an infected individual", "The time taken for a vaccine to become effective", "The time frame during which an infected person can transmit the disease to others"],
-            answer: "The time frame during which an infected person can transmit the disease to others"
-        },
-        {
-            question: "The clinical manifestations of sickle cell anemia are caused by ...... resulting from severe hemolytic anemia and chronic vaso-occlusive episodes:",
-            options: ["None of the above", "Ischemia", "Bleeding", "Anemia"],
-            answer: "Ischemia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Antibodies produced after recovery from sickness represent:",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural active immunity",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "In VLBW and ELBW infants, heat loss from radiation, evaporation and transepidermal water loss is ...... the larger neonate:",
-            options: ["7 times greater than", "3 to 5 times greater than", "Less than", "The same as"],
-            answer: "3 to 5 times greater than"
-        },
-        {
-            question: "Regarding nutrition of a preterm neonate whose weight is 1100 g, it should be calculated as ...... mL/kg at the 2nd day of life:",
-            options: ["180", "150", "120", "100"],
-            answer: "120"
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
-            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
-            answer: "Hand-and-foot syndrome",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "The process of hematopoiesis of blood cells in children occurs in:",
-            options: ["Vertebrae & pelvis", "Bone marrow in all skeleton bones", "Ribs & sternum", "Yolk sac, liver and spleen"],
-            answer: "Bone marrow in all skeleton bones"
-        },
-        {
-            question: "A child with β-thalassemia usually suffering from excess iron deposition in the tissues associated with tissue damage which called:",
-            options: ["Hemoglobinopathy", "Hemochromatosis", "Hemosiderosis", "Hematopoiesis"],
-            answer: "Hemochromatosis"
-        },
-        {
-            question: "The severity of hemophilia depends on:",
-            options: ["Gender of patient", "Clotting factor activity", "Age at diagnosis", "Vitamin K intake"],
-            answer: "Clotting factor activity",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "The most important vitamin in treatment of measles is:",
-            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
-            answer: "Vitamin A",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "One of the most life-threatening crises in sickle cell anemia is:",
-            options: ["Splenic sequestration crises", "Aplastic crisis", "Vaso-occlusive Crisis", "Hyper-hemolytic crisis"],
-            answer: "Splenic sequestration crises",
-            repeatCount: 4,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Blood Disorder"]
-        },
-        {
-            question: "The bleeding tendency in children with severe degree of hemophilia is:",
-            options: ["Bleeding with trauma", "Bleeding with surgery", "No bleeding", "Bleeding spontaneously without trauma"],
-            answer: "Bleeding spontaneously without trauma",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Adequate hydration assists in the treatment of hyperbilirubinemia through",
-            options: ["Decreasing excretion of bilirubin in urine", "Increasing the reabsorption of bilirubin", "Promoting excretion of bilirubin in urine", "Inhibiting the production of bilirubin"],
-            answer: "Promoting excretion of bilirubin in urine",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Commercial formulas contain 20 calories per 30 mL. A 1-day-old infant was fed 45 mL every 3 hours. What is the total amount of calories the infant received today?",
-            options: ["160 calories", "240 calories", "200 calories", "280 calories"],
-            answer: "240 calories",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Grunting is an important sign of respiratory distress and is heard during:",
-            options: ["Inspiration", "Crying", "Apnea", "Expiration"],
-            answer: "Expiration",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "When performing an assessment on a neonate, which assessment finding is most suggestive of hypothermia",
-            options: ["Bradycardia", "Hyperglycemia", "Shivering", "Metabolic alkalosis"],
-            answer: "Bradycardia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
-            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+            question: "A mother of a term neonate asks what the thick, white, cheesy costing is on his skin, Which correctly describes this finding?",
+            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
+            answer: "Vernix Caseosa",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Antibodies produced after recovery from sickness.",
@@ -4579,11 +4892,102 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
         },
         {
+            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
+            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
+            answer: "Incubation period",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most common communicable disease caused by bacteria:",
+            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
+            answer: "Diphtheria",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then vesicle in:",
+            options: ["Rubella", "Measles", "Chicken pox", "Mumps"],
+            answer: "Chicken pox",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
             question: "Small, irregular red spots with a minute, bluish-white center first seen on buccal mucosa opposite molars 2 days before rash:",
             options: ["Koplik spots", "Coryza", "Red bluish spots", "Red marks"],
             answer: "Koplik spots",
             repeatCount: 5,
             repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
+            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
+            answer: "Splenic sequestration crisis",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The following are manifestations of B-thalassemia major EXCEPT:",
+            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
+            answer: "Decrease serum ferritin",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Disease caused by discharges from mucous membranes of nose and nasopharynx, skin, and other lesions of infected person.",
+            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
+            answer: "Diphtheria",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse provides home care instruction to the mother of child with chicken pox about preventing the transmission of the virus, which instruction should nurse include",
+            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses the for elimination", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for prescription for antibiotic all household members"],
+            answer: "Isolate the child until the skin vesicles have dried and crusted",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
+            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
+            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
+            repeatCount: 4,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
+            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
+            answer: "Sucking ability",
+            repeatCount: 4,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
+            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
+            answer: "Offering a pacifier",
+            repeatCount: 4,
+            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
+            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
+            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is performing Apgar scoring for a newborn immediately after birth. nurse notes that the heart rate is less than 100, respiratory effort is irregular and muscle tone shows extremity flexion, nurse should document which of the following Apgar scores",
+            options: ["7", "5", "10", "3"],
+            answer: "3",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
@@ -4593,11 +4997,319 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
+            question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
+            options: ["To provide nutrition", "To administer medications", "To give gavage feeding", "To suction or evacuate esophageal pouch"],
+            answer: "To suction or evacuate esophageal pouch",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Normal newborn temperature range (axillary) is:",
+            options: ["35.0-36.0 °C", "37.5-38.5 °C", "36.5-37.5 °C", "34.0-35.0 °C"],
+            answer: "36.5-37.5 °C",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The anterior fontanel normally closes by:",
+            options: ["2-4 months", "12-18 months", "6-8 months", "24 months"],
+            answer: "12-18 months",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
+            options: ["Increased appetite and weight gain", "Return of bowel sounds", "Decreased heart rate and blood pressure", "Intermittent abdominal pain and \"current jelly stools\""],
+            answer: "Intermittent abdominal pain and \"current jelly stools\"",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention & failure to thrive. What is PRIMARY underlying cause of these symptoms",
+            options: ["Increased peristalsis", "Overgrowth of gut bacteria", "Excessive fluid intake", "Lack of ganglion cells in the distal colon"],
+            answer: "Lack of ganglion cells in the distal colon",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
+            options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
+            answer: "Swaddle baby in blanket for warming",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
+            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the preterm babies by doing the following",
+            options: ["Warming the crib pad", "Drying the baby with a warm blanket", "Closing the doors of the room", "Turning on the overhead radiant warmer"],
+            answer: "Drying the baby with a warm blanket",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The Apgar score is assessed at which times after birth ?",
+            options: ["At 1 and 2 minutes", "At 5 and 10 minutes", "At 1 and 5 minutes", "Immediately and at 10 minutes"],
+            answer: "At 1 and 5 minutes",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which physical finding suggests a preterm infant?",
+            options: ["Abundant lanugo", "Firm sole creases", "Well-developed ear cartilage", "Descended testes in males"],
+            answer: "Abundant lanugo",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following is considered an abnormal finding in neonates?",
+            options: ["Mongolian spots on the buttocks", "Milia on the nose", "Persistent central cyanosis after 10 minutes of birth", "Presence of vernix caseosa"],
+            answer: "Persistent central cyanosis after 10 minutes of birth",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A healthy newborn's skin is usually:",
+            options: ["Pale with central cyanosis", "Smooth, pink, with possible acrocyanosis", "Yellowish within 12 hours of birth", "Always dry and cracked"],
+            answer: "Smooth, pink, with possible acrocyanosis",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "When the nurse performing a physical assessment for a 3-days old newborn, which of the following signs suggesting Hirschsprung Disease",
+            options: ["Ominous sign", "Ribbon like, foul-smelling stools", "Failure to thrive", "Delayed passage of meconium"],
+            answer: "Delayed passage of meconium",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is assessing the reflexes of a newborn. The nurse assesses which of the following reflexes by placing a finger in the newborn's mouth?",
+            options: ["Moro reflex", "Sucking reflex", "Babinski reflex", "Rooting reflex"],
+            answer: "Sucking reflex",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A neonatal assessment, caput succedaneum is :",
+            options: ["A swelling in soft tissues of scalp that crosses suture lines", "A swelling soft tissue of scalp that does not cross suture lines", "Associated with intracranial bleeding", "A normal finding in the abdomen"],
+            answer: "A swelling in soft tissues of scalp that crosses suture lines",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following does the nurse recognize as an important nursing objective when caring for the child with B-thalassemia?",
+            options: ["Promote physical therapy to prevent bone changes", "Foster the family's adjustment to the acute illness", "Promote compliance with transfusion and chelation therapy", "Teach family to prevent tissue deoxygenation"],
+            answer: "Promote compliance with transfusion and chelation therapy",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Prodromal stage absent in children, present in adults and adolescents in",
+            options: ["Chicken pox", "Measles", "Rubella", "Rubeola"],
+            answer: "Rubeola",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash first appears on face and rapidly spreads downward to neck, arms, trunk & legs in",
+            options: ["Chicken pox", "Rubella", "Measles", "Mumps Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."],
+            answer: "Rubella",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Incubation period for Diphtheria is",
+            options: ["From 2-4 day", "From 2-5 days", "From 2-7 days", "From 2-8 days"],
+            answer: "From 2-5 days",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following type of vaccine given during the first 24 hours",
+            options: ["Hepatitis", "DPT", "BCG", "Typhoid"],
+            answer: "Hepatitis",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
             question: "Foreign proteins, that stimulate the formation of antibodies.",
             options: ["Antigen", "Antibiotic", "Antibodies", "Anti dot"],
             answer: "Antigen",
             repeatCount: 4,
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Antibodies contained from mother to baby from breast milk or placenta.",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural passive immunity",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Why is it important to monitor that preterm?",
+            options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
+            answer: "To detect problems",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following is called a vital sign?",
+            options: ["Birth weight", "Heart rate", "Jaundice", "Oedema"],
+            answer: "Heart rate",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "It is considered a cause for excessive hemolysis leading to pathological jaundice:",
+            options: ["ABO grouping", "Decreased feeding", "Caput succedaneum", "Mild cephalo-hematoma"],
+            answer: "ABO grouping",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following signs indicates that the infant is sick?",
+            options: ["Preterm delivery", "Delivery by Caesarean section", "Birth weight of 1500 g", "Apnea"],
+            answer: "Apnea",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Photo therapy is method for treatment of",
+            options: ["Neonatal jaundice", "Hypoxic is chemical encephalopathy", "Neonatal sepsis", "Infant of diabetic mother"],
+            answer: "Neonatal jaundice",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following is the most critical physiological need required for the newborn after birth?",
+            options: ["Closure of fetal shunts in the heart", "Stabilization of body temperature", "Stabilization of fluid and electrolytes", "Stabilization of breathing"],
+            answer: "Stabilization of breathing",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Oxygen therapy through continuous positive airway pressure is a method that is used for treatment of",
+            options: ["HIE", "NJ", "RDS", "IDM"],
+            answer: "RDS",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "When neonate is born with birth weight less than 1000g this is called",
+            options: ["VLBW", "ELBW", "LBW", "AGA"],
+            answer: "ELBW",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Exchange transfusion procedure is used in neonates with very high level of",
+            options: ["Glucose", "Bilirubin", "Creatinine", "CO2"],
+            answer: "Bilirubin",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Hypoglycemia is a crucial sign that usually seen in neonates with:",
+            options: ["Infant of diabetic mother (IDM)", "Neonatal jaundice", "RDS", "Hypoxia"],
+            answer: "Infant of diabetic mother (IDM)",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse measures the circumference of the neonate's head and chest, then explains to the mother that when the two measurements are compared, the head is normally about:",
+            options: ["The same size as the chest", "3 cm smaller than the chest", "2 cm larger than the chest", "4 cm larger than the chest"],
+            answer: "2 cm larger than the chest",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The most important vitamin in treatment of measles is:",
+            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
+            answer: "Vitamin A",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
+            options: ["Communicability period", "Incubation period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
+            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
+            answer: "Chicken pox",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
+            options: ["Place baby in isolate", "Administer oxygen", "Apply pulse oximeter", "Swaddle baby in blanket"],
+            answer: "Swaddle baby in blanket",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Disease caused by discharges from mucous membranes of nose and Naso-pharynx, skin and other lesions of infected person",
+            options: ["Measles", "Diphtheria", "German Measles", "Typhoid"],
+            answer: "Diphtheria",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse provides home care instruction to the mother of child with chicken pox about preventing the transmission of the virus, which instruction should the nurse include",
+            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses for elimination", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for prescription for antibiotic all household members"],
+            answer: "Isolate the child until the skin vesicles have dried and crusted",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
+            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
+            answer: "Tracheoesophageal fistula",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
+            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
+            answer: "Tracheoesophageal fistula",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
+            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin. Which correctly describes this finding?",
+            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
+            answer: "Vernix Caseosa",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "It is considered a cause for excessive hemolysis leading to pathological jaundice in newborn",
+            options: ["ABO grouping", "Decreased feeding", "Caput succedaneum", "Mild cephalo-hematoma"],
+            answer: "ABO grouping",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
@@ -4607,25 +5319,60 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Precipitating factors or triggers of sickle cell crises is:",
-            options: ["Acidosis", "Bleeding", "Hypoxia", "All of the above"],
-            answer: "All of the above",
+            question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
+            options: ["Increased appetite and weight gain", "Return of bowel sounds and passing gas", "Intermittent abdominal pain and \"currant jelly\" stools", "Decreased heart rate and blood pressure"],
+            answer: "Intermittent abdominal pain and \"currant jelly\" stools",
             repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Papules develop into thin-walled blisters filled with fluid is known as",
-            options: ["Macule", "Crust", "Papule", "Vesicle"],
-            answer: "Vesicle",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Mid-Term 2026 (First term)"]
+            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention, and failure to thrive. What is the PRIMARY underlying cause of these symptoms?",
+            options: ["Increased peristalsis", "Lack of ganglion cells in the distal colon", "Overgrowth of gut bacteria", "Excessive fluid intake"],
+            answer: "Lack of ganglion cells in the distal colon",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
+            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
+            options: ["Warming the crib pad", "Closing the doors of the room", "Drying the baby with a warm blanket", "Turning on the overhead radiant warmer"],
+            answer: "Drying the baby with a warm blanket",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Small, irregular red spots with a minute bluish-white center first seen on the buccal mucosa opposite the molars 2 days before rash are called:",
+            options: ["Red bluish spots", "Koplik spots", "Red marks", "Coryza"],
+            answer: "Koplik spots",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Foreign proteins that stimulate the formation of antibodies are called:",
+            options: ["Antibodies", "Antigen", "Antibiotic", "Anti-dot"],
+            answer: "Antigen",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
+            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
+            answer: "Continuous positive airway pressure",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Antibodies produced after recovery from sickness represent:",
+            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
+            answer: "Natural active immunity",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Active immunity is:",
@@ -4640,6 +5387,276 @@ const questionBank = {
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
+            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
+            answer: "Splenic sequestration crisis",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
+            options: ["Place baby in isolette", "Administer oxygen", "Wrap with a blanket", "Apply pulse oximeter"],
+            answer: "Wrap with a blanket",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
+            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
+            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
+            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
+            answer: "Promote adequate speech",
+            repeatCount: 4,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
+            options: ["Incubation period", "Communicability period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
+            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A child with congenital heart disease is at risk for infective endocarditis. What is the nurse's priority teaching for the parents?",
+            options: ["Administering anticoagulant therapy at home", "Encouraging a diet high in iron", "Need for prophylactic antibiotics before dental procedures", "Importance of regular exercise"],
+            answer: "Need for prophylactic antibiotics before dental procedures",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)"]
+        },
+        {
+            question: "While feeding a 3-month-old infant, who has Tetralogy of Fallot, you notice the infant's skin begins to bluish and the breathing rate has increased. Your immediate nursing action is to",
+            options: ["Continue feeding and place the infant on oxygen", "Stop feeding and provide suction", "Stop feeding, administer oxygen and place the infant in the knee-chest position", "Continue feeding, and assess the infant's heart rate and rhythm"],
+            answer: "Stop feeding, administer oxygen and place the infant in the knee-chest position",
+            repeatCount: 2,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)"]
+        },
+        {
+            question: "A child with congenital heart disease is receiving digoxin. The nurse notes that the child's heart rate is 58 beats per minute. What is the priority nursing action?",
+            options: ["Administer the next scheduled dose of digoxin", "Hold the digoxin and notify the healthcare provider", "Assess for signs of digoxin toxicity", "Document the findings and continue monitoring"],
+            answer: "Hold the digoxin and notify the healthcare provider",
+            repeatCount: 2,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)"]
+        },
+        {
+            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tiered?",
+            options: ["Standing", "Squatting", "Sitting", "Supine"],
+            answer: "Squatting",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
+        },
+        {
+            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
+            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
+            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
+            repeatCount: 4,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
+            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
+            answer: "Sucking ability",
+            repeatCount: 4,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Constipation is usually one of the first signs due to some disease except:",
+            options: ["Anal fissure", "Imperforate anus", "Pyloric stenosis", "Hirschsprung's disease"],
+            answer: "Pyloric stenosis"
+        },
+        {
+            question: "The clinical manifestation of Chlamydia Trachomatis includes all of the following except:",
+            options: ["Edema and congestion of conjunctiva", "Minimal discharge developing 1-2 week after birth & lasting several weeks of recurrences", "Fever"],
+            answer: "Fever"
+        },
+        {
+            question: "The predominant manifestation of gonorrhea is developed from:",
+            options: ["2-5 days after birth", "1:3 weeks after birth", "2-3 months after birth"],
+            answer: "2-5 days after birth"
+        },
+        {
+            question: "Impetigo Neonatorum is one of hospital acquisition infection characterized by bullas vesicular lesions the initial management of these lesions is:",
+            options: ["Warm saline compresses, systematic antibiotics and corticosteroids", "Systematic antibiotics and corticosteroids only", "Let it exposed and give antibiotics"],
+            answer: "Warm saline compresses, systematic antibiotics and corticosteroids"
+        },
+        {
+            question: "The specific and early clinical manifestation of necrotizing enterocolitis is:",
+            options: ["Distended abdomen (often shiny)", "Blood in stool or gastric content", "Bilious Vomiting"],
+            answer: "Distended abdomen (often shiny)"
+        },
+        {
+            question: "The causative organism of oral moniliasis is:",
+            options: ["Candida Albicans", "Staphylococcus aurous", "Streptococcus aurous"],
+            answer: "Candida Albicans"
+        },
+        {
+            question: "The most common neonatal sepsis and meningitis infections seen within 24 hours after birth are caused by which organism",
+            options: ["Escherichia coli", "Group B beta-hemolytic streptococci", "Chlamydia trachomatis", "Candida albicans"],
+            answer: "Group B beta-hemolytic streptococci",
+            repeatCount: 2,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)"]
+        },
+        {
+            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect which of the following?",
+            options: ["Pallor and dehydration", "Skin rash and joint pain", "Cough and dyspnea", "Bruising, fever, and weakness"],
+            answer: "Bruising, fever, and weakness",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
+        },
+        {
+            question: "What is the bleeding tendency of a child with a severe degree of hemophilia?",
+            options: ["Petechial rash", "Nosebleeds after minor trauma", "Spontaneous bleeding without trauma", "Menorrhagia"],
+            answer: "Spontaneous bleeding without trauma"
+        },
+        {
+            question: "Which of the following are precipitating factors or triggers of sickle cell anemia?",
+            options: ["Hypoxia", "Severe bleeding", "Trauma", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "What is the gold standard investigation to confirm thalassemia?",
+            options: ["CBC", "Peripheral smear", "Hemoglobin electrophoresis", "Serum ferritin"],
+            answer: "Hemoglobin electrophoresis"
+        },
+        {
+            question: "What is a main manifestation of sickle cell anemia?",
+            options: ["Jaundice", "Ischemia", "Bleeding", "Hepatomegaly"],
+            answer: "Ischemia"
+        },
+        {
+            question: "Vaso-occlusive crisis in sickle cell anemia commonly affects skeletal system causing:",
+            options: ["Hand-foot syndrome (dactylitis)", "Osteomyelitis", "Rickets", "Club foot"],
+            answer: "Hand-foot syndrome (dactylitis)"
+        },
+        {
+            question: "What is the gold standard for diagnosing G6PD deficiency?",
+            options: ["CBC", "Hemoglobin electrophoresis", "Rapid fluorescent spot test", "Reticulocyte count"],
+            answer: "Rapid fluorescent spot test"
+        },
+        {
+            question: "During which age range is a child at most risk for iron deficiency anemia?",
+            options: ["0-6 months", "6-24 months", "2-4 years", "After 5 years"],
+            answer: "6-24 months"
+        },
+        {
+            question: "If iron is given intramuscularly, which technique should be used?",
+            options: ["Subcutaneous method", "Z-track method", "Straight injection", "Deltoid push method"],
+            answer: "Z-track method"
+        },
+        {
+            question: "What is the term for bleeding in the joints, often seen in hemophilia?",
+            options: ["Hemarthrosis", "Epistaxis", "Ecchymosis", "Hematemesis"],
+            answer: "Hemarthrosis"
+        },
+        {
+            question: "What complication occurs in children with beta-thalassemia due to repeated blood transfusions?",
+            options: ["Anemia", "Hepatomegaly", "Excess iron deposition", "Splenomegaly"],
+            answer: "Excess iron deposition"
+        },
+        {
+            question: "Deposition of excess iron with tissue damage is called:",
+            options: ["Hemochromatosis", "Hemosiderosis", "Thalassemia", "Pancytopenia"],
+            answer: "Hemochromatosis"
+        },
+        {
+            question: "Deposition of excess iron without tissue damage is called:",
+            options: ["Hemochromatosis", "Iron overload", "Hemoglobinopathy", "Hemosiderosis"],
+            answer: "Hemosiderosis"
+        },
+        {
+            question: "Treatment that is given to decrease hemosiderosis or hemochromatosis:",
+            options: ["Vitamin C", "Blood transfusion", "Chelation therapy (Deferoxamine)", "Iron supplements"],
+            answer: "Chelation therapy (Deferoxamine)"
+        },
+        {
+            question: "Most common leukemia in children is:",
+            options: ["Chronic myeloid leukemia", "Acute lymphoid leukemia", "Hodgkin lymphoma", "Acute myeloid leukemia"],
+            answer: "Acute lymphoid leukemia"
+        },
+        {
+            question: "The most common type of anemia in children with leukemia is:",
+            options: ["Iron deficiency anemia", "Aplastic anemia", "Pancytopenia anemia", "Hemolytic anemia"],
+            answer: "Pancytopenia anemia"
+        },
+        {
+            question: "A child with blue extremities, the nursing intervention is:",
+            options: ["Start antibiotics", "Call the doctor immediately", "Work with him in servo and cover him with blanket", "Give oxygen"],
+            answer: "Work with him in servo and cover him with blanket"
+        },
+        {
+            question: "Which viral infection is absent in children but present in adults and adolescents?",
+            options: ["Measles", "Mumps", "Rubella", "Varicella"],
+            answer: "Rubella"
+        },
+        {
+            question: "Which infection typically presents with a rash that first appears on the face and then spreads downward",
+            options: ["Chickenpox", "Measles", "Roseola", "Rubella"],
+            answer: "Rubella"
+        },
+        {
+            question: "Which infection is characterized by a rash that begins as macules and rapidly progresses to papules and then vesicles?",
+            options: ["Measles", "Rubella", "Chickenpox", "Fifth disease"],
+            answer: "Chickenpox"
+        },
+        {
+            question: "What is the recommended incubator temperature (in °C) for a newborn weighing 1000 grams who is 6 hours old?",
+            options: ["35.5", "35.0", "36.5", "36.0"],
+            answer: "35.5"
+        },
+        {
+            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, which of the following findings should the nurse expect?",
+            options: ["Cyanosis and cough", "Bruising, fever, and weakness", "Weight gain and edema", "Joint stiffness and rash"],
+            answer: "Bruising, fever, and weakness",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
+        },
+        {
+            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect for which of the following?",
+            options: ["Elevation of the thrombocytes", "Bruising easily, fever, and weakness", "Elevation of the leukocytes (especially neutrophils)", "Recent weight gain"],
+            answer: "Bruising easily, fever, and weakness",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
+        },
+        {
+            question: "Precipitating factors or triggers of sickle cell crises is:",
+            options: ["Acidosis", "Bleeding", "Hypoxia", "All of the above"],
+            answer: "All of the above",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tired?",
+            options: ["Sitting", "Squatting", "Supine", "Standing"],
+            answer: "Squatting",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
+        },
+        {
+            question: "Precipitating factors or triggers of sickle cell crises include:",
+            options: ["All of the above", "Acidosis", "Hypoxia", "Bleeding"],
+            answer: "All of the above",
+            repeatCount: 3,
+            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)", "Mid-Term 2026 (First term)"]
         },
         {
             question: "Growth can be viewed as: Growth is referred to... Growth is best defined as:",
@@ -7362,408 +8379,6 @@ const questionBank = {
             answer: "Aspirin"
         },
         {
-            question: "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
-            options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
-            answer: "6-24 months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
-            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
-            answer: "Splenic sequestration crisis",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
-            options: ["Place baby in isolette", "Administer oxygen", "Wrap with a blanket", "Apply pulse oximeter"],
-            answer: "Wrap with a blanket",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The following reasons would make a nurse report to the neonatologist that a newborn appears to be preterm:",
-            options: ["Newborn has a square window angle of 90°", "Newborn has leathery and cracked skin", "Newborn has popliteal angle of 90°", "Newborn has pronounced plantar creases"],
-            answer: "Newborn has a square window angle of 90°"
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
-            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
-            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A parent brings a 19-month-old toddler to the clinic for a well-child checkup. Regarding the toddler's fontanels, the nurse should expect to find:",
-            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior fontanel and open posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanel"],
-            answer: "Closed anterior and posterior fontanels"
-        },
-        {
-            question: "Iron deficiency anemia in children occurs due to many causes as:",
-            options: ["Deficient iron intake", "Blood loss", "Impaired absorption of iron", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "The hematology nurse instructs parents of a child with sickle cell anemia about the precipitating factors of sickle cell crisis, which include the following EXCEPT:",
-            options: ["Infection", "Hypoxia", "Fluid overload", "Dehydration"],
-            answer: "Fluid overload",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Blood Disorder", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "The following are manifestations of B-thalassemia major EXCEPT:",
-            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
-            answer: "Decrease serum ferritin",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When performing a physical examination on an infant, the nurse in charge notes abnormally low- set ears. This finding is associated with:",
-            options: ["Tracheoesophageal fistula", "Renal anomalies", "Congenital heart defects", "Hirschsprung"],
-            answer: "Renal anomalies",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
-            options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
-            answer: "6-24months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
-            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
-            answer: "Splenic sequestration crisis",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
-            options: ["Place baby in isolate", "Administer oxygen", "Apply pulse oximeter", "Swaddle baby in blanket"],
-            answer: "Swaddle baby in blanket",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
-            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
-            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
-            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
-            options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
-            answer: "Swaddle baby in blanket for warming",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The hematology nurse instructs parents of a child with sickle cell anemia precipitating factors of sickle cell crisis, which include the following except:",
-            options: ["Infection", "Fluid overload", "Hypoxia", "Stress"],
-            answer: "Fluid overload",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Blood Disorder", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "The following are manifestations of B-thalasseinia major EXCEPT:",
-            options: ["Enlarged head and maxilla", "Decrease serum ferritin", "Hemochromatosis", "Hemosiderosis"],
-            answer: "Decrease serum ferritin",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
-            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
-            options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
-            answer: "6-24 months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
-        },
-        {
-            question: "For caring for a hospitalized child, the length of the preparation session should be essentially tailored to the child's:",
-            options: ["Level of activity", "Coping abilities", "Family existence", "Attention span"],
-            answer: "Attention span"
-        },
-        {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when the parents will visit, or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it"],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "When a toddler gains a greater sense of personal control, he will develop a sense of:",
-            options: ["Trust", "Initiative", "Autonomy", "Industry"],
-            answer: "Autonomy",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "The weight of a 4-year-old child is:",
-            options: ["6 kg", "10 kg", "14 kg", "16 kg"],
-            answer: "16 kg"
-        },
-        {
-            question: "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping? > (Midterm 2023 Final Summer Pediatric 2025) > (Midterm Exam of Pediatric 2023 Final Summer Pediatric 2025) (Copy-Paste)",
-            options: ["General to specific", "Proximodistal", "Simple to complex", "Cephalocaudal"],
-            answer: "General to specific",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "The nurse's priority action immediately following the birth of a newborn is to:",
-            options: ["Place the infant on the mother's chest for skin-to-skin contact", "Clamp and cut the umbilical cord", "Dry the infant thoroughly and stimulate crying", "Suction the mouth and nose with a bulb syringe"],
-            answer: "Dry the infant thoroughly and stimulate crying",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "A newborn's mother is alarmed to find small amounts of blood on her infant girl's diaper. Which explanation to the newborn's mother is most appropriate?",
-            options: ["Some infants experience menstruation like bleeding", "The baby probably passed a small kidney stone", "It appears your baby has a kidney infection", "Some infants experience lack of vitamin C in the breast milk"],
-            answer: "Some infants experience menstruation like bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2025 (First term)", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "The nurse observes a newborn's head to be elongated, with overriding sagittal sutures. The nurse documents this as:",
-            options: ["Caput succedancum", "Molding", "Craniosynostosis", "Cephalohematoma"],
-            answer: "Molding",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "The purpose of state-mandated newborn screening (the heel stick) is to:",
-            options: ["Diagnose common viral infections", "Check the newborn's blood type", "Assess for anemia", "Detect genetic, metabolic & endocrine disorders"],
-            answer: "Detect genetic, metabolic & endocrine disorders",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Thirty seconds after birth a baby, who appears preterm, has exhibited no effort to breathe even after being stimulated. The heart rate is assessed at 50 bpm. Which of the following actions should the nurse perform first?",
-            options: ["Inflate the lungs with positive pressure", "Provide external chest compressions", "Perform a gestational age assessment", "Assess the oxygen saturation level"],
-            answer: "Inflate the lungs with positive pressure",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "Which intervention helps a hospitalized toddler feel a sense of control?",
-            options: ["Require parents to stay with the child", "Put cover over child's crib", "Assign the same nurses to care for the child", "Follow the child's routines for feeding and bedtime"],
-            answer: "Follow the child's routines for feeding and bedtime",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Proximodistal law means that the infant can:",
-            options: ["Uses his arm before his hands", "Stands before he walks", "Sits steadily before he stands", "Raise his head before his chest"],
-            answer: "Uses his arm before his hands",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "When assessing a 2-month-old infant. Which finding below is a normal milestone that should be reached by this infant at this age?",
-            options: ["The infant can sit up with support", "The infant smiles at its parent", "The infant holds a rattle", "The infant is afraid of strangers"],
-            answer: "The infant holds a rattle",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Commando crawling occurs at the",
-            options: ["11th month", "9th month", "12th month", "10th month"],
-            answer: "9th month",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Children generally double their birth weight by 6 months of age. This is an example of:",
-            options: ["Heredity", "State of health", "Development", "Physical growth"],
-            answer: "Physical growth",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (Second term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction as they deal with this difficulty. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when parents will visit or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it."],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "When a toddler gains a greater sense of personal control, he will develop sense of:",
-            options: ["Trust", "Autonomy", "Initiative", "Industry"],
-            answer: "Autonomy",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "What explains the process when an infant grasps an object with the hand then uses the thumb and forefingers in grasping?",
-            options: ["General to specific", "Simple to complex", "Proximodistal", "Cephalocaudal"],
-            answer: "Proximodistal",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "An infant is born with an esophageal atresia and tracheoesophageal fistula. Which preoperative nursing diagnosis is the priority for this infant?",
-            options: ["Risk for Aspiration Related to Regurgitation", "Acute Pain Related to Esophageal Defect", "Ineffective Infant Feeding Pattern Related to Uncoordinated Suck and Swallow", "Ineffective Tissue Perfusion: Gastrointestinal, Related to Decreased Circulation"],
-            answer: "Risk for Aspiration Related to Regurgitation"
-        },
-        {
-            question: "When the nurse is performing a physical assessment for a 3-day-old newborn, which of the following signs suggests Hirschsprung Disease?",
-            options: ["Ominous sign", "Failure to thrive", "Ribbon-like, foul-smelling stools", "Delayed passage of meconium"],
-            answer: "Delayed passage of meconium"
-        },
-        {
-            question: "The major stress from middle infancy throughout the preschool years is separation anxiety which occurs at:",
-            options: ["From 18 to 24 months", "From 6 to 30 months", "Neonatal period", "From 3 to 5 years"],
-            answer: "From 6 to 30 months"
-        },
-        {
-            question: "In most preterm infants, the skin barrier properties resemble those of the term infant regardless of gestational age at birth by:",
-            options: ["2 to 4 weeks' postnatal age", "3 to 5 weeks' postnatal age", "Immediate at birth", "2 weeks after birth"],
-            answer: "2 to 4 weeks' postnatal age",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "As the nurse, you know that in order for hypovolemic shock to occur, the patient would need to lose ... of their blood volume.",
-            options: ["<15%", ">25%", ">15%", ">10%"],
-            answer: ">15%"
-        },
-        {
-            question: "In this stage, the child is inactive, withdraws from others, depressed, sad, lacks interest in the environment, and is uncommunicative.",
-            options: ["Protest", "Detachment", "Despair", "Denial"],
-            answer: "Despair"
-        },
-        {
-            question: "Coordination between sucking and swallowing activities does not occur until approximately:",
-            options: ["36 to 37 weeks of gestation", "As soon as the newborn sucks", "Immediate postnatal", "32 to 34 weeks of gestation"],
-            answer: "32 to 34 weeks of gestation"
-        },
-        {
-            question: "The eleven-pattern tool that includes questions related to activities of daily living is used as:",
-            options: ["Pain management tool", "Maintaining child's routine and independence tool", "Assessment tool on admission", "Nutritional assessment tool"],
-            answer: "Assessment tool on admission"
-        },
-        {
-            question: "Assessment of a child reveals a tension pneumothorax. The nurse would prepare the child for which of the following?",
-            options: ["Needle thoracotomy", "Suctioning", "Intubation", "Defibrillation"],
-            answer: "Needle thoracotomy"
-        },
-        {
-            question: "When used by a pacifier, it may help bring the infant to a quiet alert state in preparation for feeding.",
-            options: ["NNS (Non-nutritive Sucking)", "NEC (Necrotizing Enterocolitis)", "TPN (Total Parenteral Nutrition)", "None of the above"],
-            answer: "NNS (Non-nutritive Sucking)"
-        },
-        {
-            question: "Breastfeeding should be started following birth within:",
-            options: ["1 hour", "3 hours", "After doctor order", "After 6 hours"],
-            answer: "1 hour"
-        },
-        {
-            question: "Hemorrhagic disease in neonates is caused by deficiency in:",
-            options: ["Vitamin A", "Vitamin K", "Vitamin D", "Vitamin C"],
-            answer: "Vitamin K"
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of postmaturity. The nurse expects to find which of the following during the initial newborn assessment?",
-            options: ["Abundant lanugo", "Prominent clitoris", "Flat breast tissue", "Wrinkled skin"],
-            answer: "Wrinkled skin",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "When does the sucking reflex in an infant disappear and become voluntary?",
-            options: ["2 months", "6 months", "4 months", "12 months"],
-            answer: "4 months"
-        },
-        {
-            question: "When teaching umbilical cord care to a new mother, the nurse would include which information?",
-            options: ["Wash the cord with soap and water each day during a tub bath", "Apply peroxide to the cord with each diaper change", "Keep the cord dry and open to air", "All of the above"],
-            answer: "Keep the cord dry and open to air",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "Thirty seconds after birth a baby, who appears preterm, has exhibited no effort to breathe even after being stimulated. The heart rate is assessed at 50 bpm. Which of the following actions should the nurse perform first?",
-            options: ["Inflate the lungs with positive pressure", "Provide external chest compressions", "Perform a gestational age assessment", "Assess the oxygen saturation level"],
-            answer: "Inflate the lungs with positive pressure",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
-            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
-            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "The secondary survey of the child should include",
-            options: ["Breath and heart sounds", "Glasgow Coma Scale Score", "Palpation of the abdomen", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
-            options: ["Immediate after birth", "2 to 4 weeks' postnatal age", "Prenatal", "3 to 5 weeks' postnatal age"],
-            answer: "2 to 4 weeks' postnatal age",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by ..............weeks' postnatal age, regardless of gestational age at birth",
-            options: ["1 to 2", "2 to 4", "3 to 5", "4 to 6"],
-            answer: "2 to 4",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of post maturity. The nurse expects to find which of the following during the initial newborn assessment?",
-            options: ["Abundant lanugo", "Flat breast tissue", "Prominent clitoris", "Wrinkled skin"],
-            answer: "Wrinkled skin",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A 6-year-old boy has tetralogy of Fallot. Which problem is NOT associated with tetralogy of Fallot?",
             options: ["Severe atrial septal defect", "Right ventricular hypertrophy", "Pulmonary stenosis", "Overriding aorta"],
             answer: "Severe atrial septal defect"
@@ -7833,624 +8448,16 @@ const questionBank = {
             answer: "Place the tip of the syringe at the front of the baby's mouth so that the baby can suck",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash fade on pressure and disappears in same order as it began and is usually gone by third day more common in:",
-            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
-            answer: "Rubella"
-        },
-        {
-            question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
-            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
-            answer: "Vernix Caseosa",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is assessing the reflexes of a newbom. The nurse assesses which of the following reflexes by placing a finger in the newbom's mouth?",
-            options: ["Moro reflex", "Sucking reflex", "Babinski reflex", "Rooting reflex"],
-            answer: "Sucking reflex"
-        },
-        {
-            question: "A neonatal assessinent, caput succedaneum is:",
-            options: ["A swelling in soft tissues of scalp that crosses suture lines", "A swelling soft tissue of scalp that does not cross suture lines", "Associated with intracranial bleeding", "A normal finding in the abdomen"],
-            answer: "A swelling in soft tissues of scalp that crosses suture lines"
-        },
-        {
-            question: "The following are manifestations of B-thalasseinia major EXCEPT:",
-            options: ["Enlarged head and maxilla", "Decrease serum ferritin", "Hemochromatosis", "Hemosiderosis"],
-            answer: "Decrease serum ferritin",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Why is it important to monitor that preten?",
-            options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
-            answer: "To detect problems",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The murse measures the circumference of the neonate's head and chest, then explains to the mother that when the two measurements are compared, the head is normally about:",
-            options: ["The same size as the chest", "2 cm larger than the chest", "3 cm smaller than the chest", "4 cm larger than the chest"],
-            answer: "2 cm larger than the chest"
-        },
-        {
-            question: "A mother of a term neonate asks what the thick, white, cheesy costing is on his skin, Which correctly describes this finding?",
-            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
-            answer: "Vernix Caseosa",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Antibodies produced after recovery from sickness.",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural active immunity",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most important vitamin in treatment of measles.",
-            options: ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
-            answer: "Vitamin A",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
-            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
-            answer: "Incubation period",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most common communicable disease caused by bacteria:",
-            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
-            answer: "Diphtheria",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then vesicle in:",
-            options: ["Rubella", "Measles", "Chicken pox", "Mumps"],
-            answer: "Chicken pox",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Small, irregular red spots with a minute, bluish-white center first seen on buccal mucosa opposite molars 2 days before rash:",
-            options: ["Koplik spots", "Coryza", "Red bluish spots", "Red marks"],
-            answer: "Koplik spots",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
-            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
-            answer: "Splenic sequestration crisis",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The following are manifestations of B-thalassemia major EXCEPT:",
-            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
-            answer: "Decrease serum ferritin",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Disease caused by discharges from mucous membranes of nose and nasopharynx, skin, and other lesions of infected person.",
-            options: ["Measles", "German Measles", "Diphtheria", "Typhoid"],
-            answer: "Diphtheria",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse provides home care instruction to the mother of child with chicken pox about preventing the transmission of the virus, which instruction should nurse include",
-            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses the for elimination", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for prescription for antibiotic all household members"],
-            answer: "Isolate the child until the skin vesicles have dried and crusted",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
-            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
-            answer: "Offering a pacifier",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
-            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
-            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is performing Apgar scoring for a newborn immediately after birth. nurse notes that the heart rate is less than 100, respiratory effort is irregular and muscle tone shows extremity flexion, nurse should document which of the following Apgar scores",
-            options: ["7", "5", "10", "3"],
-            answer: "3",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
-            options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
-            answer: "Continuous positive airway pressure (CPAP)",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
-            options: ["To provide nutrition", "To administer medications", "To give gavage feeding", "To suction or evacuate esophageal pouch"],
-            answer: "To suction or evacuate esophageal pouch",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Normal newborn temperature range (axillary) is:",
-            options: ["35.0-36.0 °C", "37.5-38.5 °C", "36.5-37.5 °C", "34.0-35.0 °C"],
-            answer: "36.5-37.5 °C",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The anterior fontanel normally closes by:",
-            options: ["2-4 months", "12-18 months", "6-8 months", "24 months"],
-            answer: "12-18 months",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds", "Decreased heart rate and blood pressure", "Intermittent abdominal pain and \"current jelly stools\""],
-            answer: "Intermittent abdominal pain and \"current jelly stools\"",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention & failure to thrive. What is PRIMARY underlying cause of these symptoms",
-            options: ["Increased peristalsis", "Overgrowth of gut bacteria", "Excessive fluid intake", "Lack of ganglion cells in the distal colon"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
-            options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
-            answer: "Swaddle baby in blanket for warming",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the preterm babies by doing the following",
-            options: ["Warming the crib pad", "Drying the baby with a warm blanket", "Closing the doors of the room", "Turning on the overhead radiant warmer"],
-            answer: "Drying the baby with a warm blanket",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The Apgar score is assessed at which times after birth ?",
-            options: ["At 1 and 2 minutes", "At 5 and 10 minutes", "At 1 and 5 minutes", "Immediately and at 10 minutes"],
-            answer: "At 1 and 5 minutes",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which physical finding suggests a preterm infant?",
-            options: ["Abundant lanugo", "Firm sole creases", "Well-developed ear cartilage", "Descended testes in males"],
-            answer: "Abundant lanugo",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following is considered an abnormal finding in neonates?",
-            options: ["Mongolian spots on the buttocks", "Milia on the nose", "Persistent central cyanosis after 10 minutes of birth", "Presence of vernix caseosa"],
-            answer: "Persistent central cyanosis after 10 minutes of birth",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A healthy newborn's skin is usually:",
-            options: ["Pale with central cyanosis", "Smooth, pink, with possible acrocyanosis", "Yellowish within 12 hours of birth", "Always dry and cracked"],
-            answer: "Smooth, pink, with possible acrocyanosis",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When the nurse performing a physical assessment for a 3-days old newborn, which of the following signs suggesting Hirschsprung Disease",
-            options: ["Ominous sign", "Ribbon like, foul-smelling stools", "Failure to thrive", "Delayed passage of meconium"],
-            answer: "Delayed passage of meconium",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is assessing the reflexes of a newborn. The nurse assesses which of the following reflexes by placing a finger in the newborn's mouth?",
-            options: ["Moro reflex", "Sucking reflex", "Babinski reflex", "Rooting reflex"],
-            answer: "Sucking reflex",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A neonatal assessment, caput succedaneum is :",
-            options: ["A swelling in soft tissues of scalp that crosses suture lines", "A swelling soft tissue of scalp that does not cross suture lines", "Associated with intracranial bleeding", "A normal finding in the abdomen"],
-            answer: "A swelling in soft tissues of scalp that crosses suture lines",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following does the nurse recognize as an important nursing objective when caring for the child with B-thalassemia?",
-            options: ["Promote physical therapy to prevent bone changes", "Foster the family's adjustment to the acute illness", "Promote compliance with transfusion and chelation therapy", "Teach family to prevent tissue deoxygenation"],
-            answer: "Promote compliance with transfusion and chelation therapy",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Prodromal stage absent in children, present in adults and adolescents in",
-            options: ["Chicken pox", "Measles", "Rubella", "Rubeola"],
-            answer: "Rubeola",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash first appears on face and rapidly spreads downward to neck, arms, trunk & legs in",
-            options: ["Chicken pox", "Rubella", "Measles", "Mumps Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."],
-            answer: "Rubella",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Incubation period for Diphtheria is",
-            options: ["From 2-4 day", "From 2-5 days", "From 2-7 days", "From 2-8 days"],
-            answer: "From 2-5 days",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following type of vaccine given during the first 24 hours",
-            options: ["Hepatitis", "DPT", "BCG", "Typhoid"],
-            answer: "Hepatitis",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Foreign proteins, that stimulate the formation of antibodies.",
-            options: ["Antigen", "Antibiotic", "Antibodies", "Anti dot"],
-            answer: "Antigen",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Antibodies contained from mother to baby from breast milk or placenta.",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural passive immunity",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Why is it important to monitor that preterm?",
-            options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
-            answer: "To detect problems",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following is called a vital sign?",
-            options: ["Birth weight", "Heart rate", "Jaundice", "Oedema"],
-            answer: "Heart rate",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "It is considered a cause for excessive hemolysis leading to pathological jaundice:",
-            options: ["ABO grouping", "Decreased feeding", "Caput succedaneum", "Mild cephalo-hematoma"],
-            answer: "ABO grouping",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following signs indicates that the infant is sick?",
-            options: ["Preterm delivery", "Delivery by Caesarean section", "Birth weight of 1500 g", "Apnea"],
-            answer: "Apnea",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Photo therapy is method for treatment of",
-            options: ["Neonatal jaundice", "Hypoxic is chemical encephalopathy", "Neonatal sepsis", "Infant of diabetic mother"],
-            answer: "Neonatal jaundice",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following is the most critical physiological need required for the newborn after birth?",
-            options: ["Closure of fetal shunts in the heart", "Stabilization of body temperature", "Stabilization of fluid and electrolytes", "Stabilization of breathing"],
-            answer: "Stabilization of breathing",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Oxygen therapy through continuous positive airway pressure is a method that is used for treatment of",
-            options: ["HIE", "NJ", "RDS", "IDM"],
-            answer: "RDS",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When neonate is born with birth weight less than 1000g this is called",
-            options: ["VLBW", "ELBW", "LBW", "AGA"],
-            answer: "ELBW",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Exchange transfusion procedure is used in neonates with very high level of",
-            options: ["Glucose", "Bilirubin", "Creatinine", "CO2"],
-            answer: "Bilirubin",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Hypoglycemia is a crucial sign that usually seen in neonates with:",
-            options: ["Infant of diabetic mother (IDM)", "Neonatal jaundice", "RDS", "Hypoxia"],
-            answer: "Infant of diabetic mother (IDM)",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse measures the circumference of the neonate's head and chest, then explains to the mother that when the two measurements are compared, the head is normally about:",
-            options: ["The same size as the chest", "3 cm smaller than the chest", "2 cm larger than the chest", "4 cm larger than the chest"],
-            answer: "2 cm larger than the chest",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The most important vitamin in treatment of measles is:",
-            options: ["Vitamin D", "Vitamin B", "Vitamin C", "Vitamin A"],
-            answer: "Vitamin A",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
-            options: ["Communicability period", "Incubation period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
-            options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
-            answer: "Chicken pox",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
-            options: ["Place baby in isolate", "Administer oxygen", "Apply pulse oximeter", "Swaddle baby in blanket"],
-            answer: "Swaddle baby in blanket",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Disease caused by discharges from mucous membranes of nose and Naso-pharynx, skin and other lesions of infected person",
-            options: ["Measles", "Diphtheria", "German Measles", "Typhoid"],
-            answer: "Diphtheria",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse provides home care instruction to the mother of child with chicken pox about preventing the transmission of the virus, which instruction should the nurse include",
-            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses for elimination", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for prescription for antibiotic all household members"],
-            answer: "Isolate the child until the skin vesicles have dried and crusted",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
-            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
-            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin. Which correctly describes this finding?",
-            options: ["Lanugo", "Milia", "Vernix Caseosa", "None of them"],
-            answer: "Vernix Caseosa",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "It is considered a cause for excessive hemolysis leading to pathological jaundice in newborn",
-            options: ["ABO grouping", "Decreased feeding", "Caput succedaneum", "Mild cephalo-hematoma"],
-            answer: "ABO grouping",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
-            options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
-            answer: "Continuous positive airway pressure",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds and passing gas", "Intermittent abdominal pain and \"currant jelly\" stools", "Decreased heart rate and blood pressure"],
-            answer: "Intermittent abdominal pain and \"currant jelly\" stools",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention, and failure to thrive. What is the PRIMARY underlying cause of these symptoms?",
-            options: ["Increased peristalsis", "Lack of ganglion cells in the distal colon", "Overgrowth of gut bacteria", "Excessive fluid intake"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
-            options: ["Warming the crib pad", "Closing the doors of the room", "Drying the baby with a warm blanket", "Turning on the overhead radiant warmer"],
-            answer: "Drying the baby with a warm blanket",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Small, irregular red spots with a minute bluish-white center first seen on the buccal mucosa opposite the molars 2 days before rash are called:",
-            options: ["Red bluish spots", "Koplik spots", "Red marks", "Coryza"],
-            answer: "Koplik spots",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Foreign proteins that stimulate the formation of antibodies are called:",
-            options: ["Antibodies", "Antigen", "Antibiotic", "Anti-dot"],
-            answer: "Antigen",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
-            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
-            answer: "Continuous positive airway pressure",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Antibodies produced after recovery from sickness represent:",
-            options: ["Natural active immunity", "Natural passive immunity", "Artificial active immunity", "Artificial passive immunity"],
-            answer: "Natural active immunity",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Active immunity is:",
-            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
-            answer: "Antibodies produced by the body itself",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Artificial passive immunity means:",
-            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
-            answer: "Antibodies obtained through injection of serum",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
-            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
-            answer: "Splenic sequestration crisis",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following actions by the nurse is appropriate?",
-            options: ["Place baby in isolette", "Administer oxygen", "Wrap with a blanket", "Apply pulse oximeter"],
-            answer: "Wrap with a blanket",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
-            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
-            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
-            options: ["Incubation period", "Communicability period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
-            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         }
         ],
         tf: [
+        {
+            question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
         {
             question: "Children with varicella should be treated with aspirin",
             options: ["True", "False"],
@@ -8471,13 +8478,6 @@ const questionBank = {
             answer: "True",
             repeatCount: 5,
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
-        },
-        {
-            question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "A child with cleft lip must not be feed milk immediately postoperatively",
@@ -8520,6 +8520,20 @@ const questionBank = {
             answer: "True",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "The clinical manifestations of sickle cell anemia are caused by ischemia resulting from hemolytic anemia and chronic vaso-occlusive episodes.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Intussusception is an acquired type of intestinal obstruction",
@@ -8869,18 +8883,72 @@ const questionBank = {
             repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
-            question: "The clinical manifestations of sickle cell anemia are caused by ischemia resulting from hemolytic anemia and chronic vaso-occlusive episodes.",
+            question: "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia. > Case > : (Final Summer Pediatric 2025)",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Mid-Term 2026 (First term)"]
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
+            question: "One of the most important mursing interventions to be included in a treatment plan for a child in vaso-occlusive crisis is managing pain.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "A child with cleft lip must not be feed milk immediately postoperatively",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 4,
+            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Intussusception is an acquired type of intestinal obstruction",
             options: ["True", "False"],
             answer: "True",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Congenital anomalies are also known as birth defects",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Surgical intervention is always the first-line treatment for intussusception",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The classical symptom of pyloric stenosis is projectile non-bilious vomiting",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 3,
+            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "One of the most important nursing interventions to be included in a treatment plan for a child in vaso-occlusive crisis is managing pain.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Hemochromatosis is excess iron accumulation in the tissue without damage of it",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Birth weight normally doubles at 6 months, triples at 1 year, and quadruples at 2 years.",
@@ -9956,74 +10024,6 @@ const questionBank = {
             answer: "False",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
-        },
-        {
-            question: "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia. > Case > : (Final Summer Pediatric 2025)",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "One of the most important mursing interventions to be included in a treatment plan for a child in vaso-occlusive crisis is managing pain.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "A child with cleft lip must not be feed milk immediately postoperatively",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Intussusception is an acquired type of intestinal obstruction",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Congenital anomalies are also known as birth defects",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Surgical intervention is always the first-line treatment for intussusception",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The classical symptom of pyloric stenosis is projectile non-bilious vomiting",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "One of the most important nursing interventions to be included in a treatment plan for a child in vaso-occlusive crisis is managing pain.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Hemochromatosis is excess iron accumulation in the tissue without damage of it",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         }
         ]
     },
@@ -12456,6 +12456,151 @@ const questionBank = {
     pediatricSurgery: {
         mcq: [
         {
+            question: "About infantile hypertrophic pyloric stenosis (CHIPS)?",
+            options: ["metabolic acidosis", "usually at birth", "hyperkalemia", "produces non bilious vomiting"],
+            answer: "produces non bilious vomiting"
+        },
+        {
+            question: "Best time for umbilical hernia repair in infants is?",
+            options: ["complicated", "all of the above", "years 4", "large defect"],
+            answer: "years 4"
+        },
+        {
+            question: "Best treatment for retractile testis?",
+            options: ["reassurance", "laparoscopic exploration", "orchiopexy", "orchioctomy"],
+            answer: "reassurance"
+        },
+        {
+            question: "Treatment of choice for inguinal hernia in pediatrics?",
+            options: ["hernioplasty", "herniotomy", "herniorrhaphy", "shouldice repair"],
+            answer: "herniotomy",
+            repeatCount: 2,
+            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
+        },
+        {
+            question: "Most common anorectal malformation in females is:",
+            options: ["Rectovaginal fistula", "Rectourethral fistula", "Rectovestibular fistula", "Cloaca"],
+            answer: "Rectovestibular fistula"
+        },
+        {
+            question: "A male neonate with imperforate anus and stool passing with urination. He is most probably having:",
+            options: ["Rectoperineal fistula", "Rectovesical fistula", "Rectal stenosis", "Rectal atresia"],
+            answer: "Rectovesical fistula"
+        },
+        {
+            question: "Female child aged 7 months suffering from greenish vomiting and red currant jelly stool for 1 day duration. The baby looks tired with faint crying. Complete blood count showing leukocytosis 18000. Best management for this case:",
+            options: ["Exploration", "Pneumatic reduction", "Hydrostatic reduction", "Barium enema"],
+            answer: "Exploration"
+        },
+        {
+            question: "A 3-day-old male patient with a rectovesical fistula. Best management for this case is:",
+            options: ["PSARP", "Colostomy", "Rule tube", "Rectal pull-through"],
+            answer: "Colostomy"
+        },
+        {
+            question: "A 2.8-kg neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter failed. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. Diagnosis?",
+            options: ["Congenital esophageal stricture", "Esophageal atresia with proximal and distal fistula", "H-type tracheoesophageal fistula", "Esophageal atresia with distal tracheoesophageal fistula", "Esophageal atresia with proximal tracheoesophageal fistula"],
+            answer: "Esophageal atresia with proximal tracheoesophageal fistula",
+            repeatCount: 2,
+            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
+        },
+        {
+            question: "Most probable diagnosis of the shown X-ray case?",
+            options: ["Esophageal atresia without fistula", "Esophageal atresia with distal fistula", "Esophageal atresia with proximal fistula", "Intussusception"],
+            answer: "Esophageal atresia with distal fistula"
+        },
+        {
+            question: "Most common location of ectopic testes is:",
+            options: ["Inguinal canal", "Thigh", "Superficial inguinal pouch", "Perineal"],
+            answer: "Superficial inguinal pouch"
+        },
+        {
+            question: "On barium enema, the aganglionic segment in Hirschsprung disease appears:",
+            options: ["Dilated and spastic", "Narrow and contracted", "Normal in caliber", "Thickened and ulcerated"],
+            answer: "Narrow and contracted"
+        },
+        {
+            question: "At what age does IHPS most commonly present?",
+            options: ["First 24 hours of life", "1–2 weeks", "3–6 weeks", "3–6 months"],
+            answer: "3–6 weeks"
+        },
+        {
+            question: "What is the first step in management of a newborn with a high anorectal malformation and no anal opening?",
+            options: ["Immediate surgical repair", "Creation of a diverting colostomy", "Oral laxatives", "Observation only"],
+            answer: "Creation of a diverting colostomy"
+        },
+        {
+            question: "Which electrolyte disturbance is most commonly associated with IHPS?",
+            options: ["Hyperkalemia and metabolic acidosis", "Hypokalemia and metabolic alkalosis", "Hyponatremia and metabolic acidosis", "Hypernatremia and metabolic alkalosis"],
+            answer: "Hypokalemia and metabolic alkalosis"
+        },
+        {
+            question: "Which of the following best distinguishes a congenital hydrocele from an acquired infantile hydrocele?",
+            options: ["Presence of fluid in the epididymis", "History of trauma", "Patency of the processus vaginalis", "Thickening of the scrotal wall", "Absence of transillumination"],
+            answer: "Patency of the processus vaginalis"
+        },
+        {
+            question: "A 2-month-old male presents with intermittent swelling in the right groin that increases with crying and disappears during sleep. What is the most likely diagnosis?",
+            options: ["Congenital hydrocele", "Undescended testis", "Direct inguinal hernia", "Indirect inguinal hernia"],
+            answer: "Indirect inguinal hernia"
+        },
+        {
+            question: "What finding helps differentiate a communicating hydrocele from a congenital inguinal hernia?",
+            options: ["Positive transillumination", "Compressibility", "Inguinal canal thickening", "Ability to auscultate bowel sounds in the scrotum", "Painless scrotal swelling"],
+            answer: "Ability to auscultate bowel sounds in the scrotum"
+        },
+        {
+            question: "Which of the following is the primary cause of mortality in congenital diaphragmatic hernia?",
+            options: ["Compression of the heart", "Sepsis", "Pulmonary hypoplasia", "Hypovolemic shock"],
+            answer: "Pulmonary hypoplasia"
+        },
+        {
+            question: "The most common age group for intussusception is:",
+            options: ["Newborn", "2 to 6 months", "6 to 18 months", "More than 5 years"],
+            answer: "6 to 18 months"
+        },
+        {
+            question: "Best initial diagnostic and therapeutic method for intussusception:",
+            options: ["Abdominal CT", "Diagnostic laparoscopy", "Contrast enema", "Upper GI study"],
+            answer: "Contrast enema"
+        },
+        {
+            question: "Duodenal atresia is most commonly associated with which genetic disorder?",
+            options: ["Turner syndrome", "Marfan syndrome", "Down syndrome", "Klinefelter syndrome"],
+            answer: "Down syndrome"
+        },
+        {
+            question: "The \"soap bubble\" appearance on an abdominal X-ray of a neonate is classically associated with:",
+            options: ["Duodenal atresia", "Hirschsprung disease", "Meconium ileus", "Pyloric stenosis"],
+            answer: "Meconium ileus"
+        },
+        {
+            question: "Meconium ileus is most commonly associated with:",
+            options: ["Duodenal atresia", "Hirschsprung disease", "Intussusception", "Cystic fibrosis"],
+            answer: "Cystic fibrosis"
+        },
+        {
+            question: "Best time for orchiopexy?",
+            options: ["once diagnosed", "year 1", "months 6", "years 10"],
+            answer: "months 6",
+            repeatCount: 2,
+            repeatedIn: ["Book: Volume-I MCQ (Testis & Scrotum)", "Midterm 26 & Final Review Questions"]
+        },
+        {
+            question: "A 2.8-kg. neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter fail because the catheter coils in the back of the throat. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. The most likely diagnosis is:",
+            options: ["Proximal esophageal atresia without a fistula.", "Proximal esophageal atresia with a distal tracheoesophageal (TE) fistula.", "\"H-type\" TE fistula.", "Esophageal atresia with both proximal and distal TE fistula.", "Congenital esophageal stricture."],
+            answer: "Proximal esophageal atresia without a fistula.",
+            repeatCount: 2,
+            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
+        },
+        {
+            question: "Best time for orchiopexy is:",
+            options: ["At 1st day of life.", "6-15 months.", "At 5 years.", "At puberty."],
+            answer: "6-15 months.",
+            repeatCount: 2,
+            repeatedIn: ["Book: Volume-I MCQ (Testis & Scrotum)", "Midterm 26 & Final Review Questions"]
+        },
+        {
             question: "What is an infant called up to one month or 28 days of age?",
             options: ["Neonate (or newborn)", "Infant", "Toddler", "Preschool child"],
             answer: "Neonate (or newborn)"
@@ -13564,154 +13709,64 @@ const questionBank = {
             question: "Concerning infantile intussusception the following statements are true except that it:",
             options: ["Usually occurs during the first year of life.", "Causes recurrent attacks of severe colicky abdominal pain.", "Is characterized by the passage of \"red-currant jelly\" stool.", "Can be diagnosed without radiological examination.", "Always requires urgent operation."],
             answer: "Always requires urgent operation."
-        },
-        {
-            question: "About infantile hypertrophic pyloric stenosis (CHIPS)?",
-            options: ["metabolic acidosis", "usually at birth", "hyperkalemia", "produces non bilious vomiting"],
-            answer: "produces non bilious vomiting"
-        },
-        {
-            question: "Best time for umbilical hernia repair in infants is?",
-            options: ["complicated", "all of the above", "years 4", "large defect"],
-            answer: "years 4"
-        },
-        {
-            question: "Best treatment for retractile testis?",
-            options: ["reassurance", "laparoscopic exploration", "orchiopexy", "orchioctomy"],
-            answer: "reassurance"
-        },
-        {
-            question: "Treatment of choice for inguinal hernia in pediatrics?",
-            options: ["hernioplasty", "herniotomy", "herniorrhaphy", "shouldice repair"],
-            answer: "herniotomy",
-            repeatCount: 2,
-            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
-        },
-        {
-            question: "Most common anorectal malformation in females is:",
-            options: ["Rectovaginal fistula", "Rectourethral fistula", "Rectovestibular fistula", "Cloaca"],
-            answer: "Rectovestibular fistula"
-        },
-        {
-            question: "A male neonate with imperforate anus and stool passing with urination. He is most probably having:",
-            options: ["Rectoperineal fistula", "Rectovesical fistula", "Rectal stenosis", "Rectal atresia"],
-            answer: "Rectovesical fistula"
-        },
-        {
-            question: "Female child aged 7 months suffering from greenish vomiting and red currant jelly stool for 1 day duration. The baby looks tired with faint crying. Complete blood count showing leukocytosis 18000. Best management for this case:",
-            options: ["Exploration", "Pneumatic reduction", "Hydrostatic reduction", "Barium enema"],
-            answer: "Exploration"
-        },
-        {
-            question: "A 3-day-old male patient with a rectovesical fistula. Best management for this case is:",
-            options: ["PSARP", "Colostomy", "Rule tube", "Rectal pull-through"],
-            answer: "Colostomy"
-        },
-        {
-            question: "A 2.8-kg neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter failed. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. Diagnosis?",
-            options: ["Congenital esophageal stricture", "Esophageal atresia with proximal and distal fistula", "H-type tracheoesophageal fistula", "Esophageal atresia with distal tracheoesophageal fistula", "Esophageal atresia with proximal tracheoesophageal fistula"],
-            answer: "Esophageal atresia with proximal tracheoesophageal fistula",
-            repeatCount: 2,
-            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
-        },
-        {
-            question: "Most probable diagnosis of the shown X-ray case?",
-            options: ["Esophageal atresia without fistula", "Esophageal atresia with distal fistula", "Esophageal atresia with proximal fistula", "Intussusception"],
-            answer: "Esophageal atresia with distal fistula"
-        },
-        {
-            question: "Most common location of ectopic testes is:",
-            options: ["Inguinal canal", "Thigh", "Superficial inguinal pouch", "Perineal"],
-            answer: "Superficial inguinal pouch"
-        },
-        {
-            question: "On barium enema, the aganglionic segment in Hirschsprung disease appears:",
-            options: ["Dilated and spastic", "Narrow and contracted", "Normal in caliber", "Thickened and ulcerated"],
-            answer: "Narrow and contracted"
-        },
-        {
-            question: "At what age does IHPS most commonly present?",
-            options: ["First 24 hours of life", "1–2 weeks", "3–6 weeks", "3–6 months"],
-            answer: "3–6 weeks"
-        },
-        {
-            question: "What is the first step in management of a newborn with a high anorectal malformation and no anal opening?",
-            options: ["Immediate surgical repair", "Creation of a diverting colostomy", "Oral laxatives", "Observation only"],
-            answer: "Creation of a diverting colostomy"
-        },
-        {
-            question: "Which electrolyte disturbance is most commonly associated with IHPS?",
-            options: ["Hyperkalemia and metabolic acidosis", "Hypokalemia and metabolic alkalosis", "Hyponatremia and metabolic acidosis", "Hypernatremia and metabolic alkalosis"],
-            answer: "Hypokalemia and metabolic alkalosis"
-        },
-        {
-            question: "Which of the following best distinguishes a congenital hydrocele from an acquired infantile hydrocele?",
-            options: ["Presence of fluid in the epididymis", "History of trauma", "Patency of the processus vaginalis", "Thickening of the scrotal wall", "Absence of transillumination"],
-            answer: "Patency of the processus vaginalis"
-        },
-        {
-            question: "A 2-month-old male presents with intermittent swelling in the right groin that increases with crying and disappears during sleep. What is the most likely diagnosis?",
-            options: ["Congenital hydrocele", "Undescended testis", "Direct inguinal hernia", "Indirect inguinal hernia"],
-            answer: "Indirect inguinal hernia"
-        },
-        {
-            question: "What finding helps differentiate a communicating hydrocele from a congenital inguinal hernia?",
-            options: ["Positive transillumination", "Compressibility", "Inguinal canal thickening", "Ability to auscultate bowel sounds in the scrotum", "Painless scrotal swelling"],
-            answer: "Ability to auscultate bowel sounds in the scrotum"
-        },
-        {
-            question: "Which of the following is the primary cause of mortality in congenital diaphragmatic hernia?",
-            options: ["Compression of the heart", "Sepsis", "Pulmonary hypoplasia", "Hypovolemic shock"],
-            answer: "Pulmonary hypoplasia"
-        },
-        {
-            question: "The most common age group for intussusception is:",
-            options: ["Newborn", "2 to 6 months", "6 to 18 months", "More than 5 years"],
-            answer: "6 to 18 months"
-        },
-        {
-            question: "Best initial diagnostic and therapeutic method for intussusception:",
-            options: ["Abdominal CT", "Diagnostic laparoscopy", "Contrast enema", "Upper GI study"],
-            answer: "Contrast enema"
-        },
-        {
-            question: "Duodenal atresia is most commonly associated with which genetic disorder?",
-            options: ["Turner syndrome", "Marfan syndrome", "Down syndrome", "Klinefelter syndrome"],
-            answer: "Down syndrome"
-        },
-        {
-            question: "The \"soap bubble\" appearance on an abdominal X-ray of a neonate is classically associated with:",
-            options: ["Duodenal atresia", "Hirschsprung disease", "Meconium ileus", "Pyloric stenosis"],
-            answer: "Meconium ileus"
-        },
-        {
-            question: "Meconium ileus is most commonly associated with:",
-            options: ["Duodenal atresia", "Hirschsprung disease", "Intussusception", "Cystic fibrosis"],
-            answer: "Cystic fibrosis"
-        },
-        {
-            question: "Best time for orchiopexy?",
-            options: ["once diagnosed", "year 1", "months 6", "years 10"],
-            answer: "months 6",
-            repeatCount: 2,
-            repeatedIn: ["Book: Volume-I MCQ (Testis & Scrotum)", "Midterm 26 & Final Review Questions"]
-        },
-        {
-            question: "A 2.8-kg. neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter fail because the catheter coils in the back of the throat. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. The most likely diagnosis is:",
-            options: ["Proximal esophageal atresia without a fistula.", "Proximal esophageal atresia with a distal tracheoesophageal (TE) fistula.", "\"H-type\" TE fistula.", "Esophageal atresia with both proximal and distal TE fistula.", "Congenital esophageal stricture."],
-            answer: "Proximal esophageal atresia without a fistula.",
-            repeatCount: 2,
-            repeatedIn: ["Book: General Pediatric Surgery (Self Assessment)", "Midterm 26 & Final Review Questions"]
-        },
-        {
-            question: "Best time for orchiopexy is:",
-            options: ["At 1st day of life.", "6-15 months.", "At 5 years.", "At puberty."],
-            answer: "6-15 months.",
-            repeatCount: 2,
-            repeatedIn: ["Book: Volume-I MCQ (Testis & Scrotum)", "Midterm 26 & Final Review Questions"]
         }
         ],
         tf: [
+        {
+            question: "Most common malignant tumour following neglected undescended testis is choriocarcinoma",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Hydrostatic reduction for intussusception may cause septic peritonitis",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "The most accurate diagnostic tool for UDT is laparoscopy",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Most common type of anorectal malformation is rectourethral fistula",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Hydrocele should be operated once diagnosed",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Plain X-ray of a baby with duodenal atresia shows double bubble sign.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "In intussusception, the \"target sign\" is best seen on contrast enema.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "In congenital diaphragmatic hernia, the herniated abdominal contents compress the ipsilateral lung causing pulmonary hypoplasia.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Bilious vomiting is a common feature in infantile hypertrophic pyloric stenosis.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "The presence of a palpable \"olive\" mass in the right side of epigastrium is considered diagnostic of IHPS.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "The first step in managing a newborn with congenital diaphragmatic hernia is immediate surgical repair.",
+            options: ["True", "False"],
+            answer: "False"
+        },
         {
             question: "On plain abdominal X-ray in intestinal obstruction, multiple air-fluid levels are seen.",
             options: ["True", "False"],
@@ -14186,66 +14241,252 @@ const questionBank = {
             question: "Wound care is important for guarding against wound infection",
             options: ["True", "False"],
             answer: "True"
-        },
-        {
-            question: "Most common malignant tumour following neglected undescended testis is choriocarcinoma",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "Hydrostatic reduction for intussusception may cause septic peritonitis",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "The most accurate diagnostic tool for UDT is laparoscopy",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Most common type of anorectal malformation is rectourethral fistula",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Hydrocele should be operated once diagnosed",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "Plain X-ray of a baby with duodenal atresia shows double bubble sign.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "In intussusception, the \"target sign\" is best seen on contrast enema.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "In congenital diaphragmatic hernia, the herniated abdominal contents compress the ipsilateral lung causing pulmonary hypoplasia.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Bilious vomiting is a common feature in infantile hypertrophic pyloric stenosis.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "The presence of a palpable \"olive\" mass in the right side of epigastrium is considered diagnostic of IHPS.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "The first step in managing a newborn with congenital diaphragmatic hernia is immediate surgical repair.",
-            options: ["True", "False"],
-            answer: "False"
         }
         ]
     },
     evidenceBasedPractice: {
         mcq: [
+        {
+            question: "Unable to give informed consent in case of......",
+            options: ["Acute head trauma", "Anemia", "Diabetes mellitus.", "Headache"],
+            answer: "Acute head trauma"
+        },
+        {
+            question: "The \"P\" in the PICOT format stands for:",
+            options: ["Patient or Population", "Procedure", "Practice", "Process"],
+            answer: "Patient or Population"
+        },
+        {
+            question: "According to the American Nurses Association (ANA), one of the ethical rights of research participants is:",
+            options: ["Right to payment.", "Right to self-determination", "Right to manipulate data.", "Right to skip informed consent"],
+            answer: "Right to self-determination"
+        },
+        {
+            question: "In the PICOT format, the letter \"P\" stands for:",
+            options: ["Procedure", "Patient population", "Problem solving", "Practice"],
+            answer: "Patient population"
+        },
+        {
+            question: "Which level of evidence is considered the strongest?",
+            options: ["Expert opinion.", "Case-control study", "Systematic review or meta-analysis of randomized control trials", "Qualitative study"],
+            answer: "Systematic review or meta-analysis of randomized control trials"
+        },
+        {
+            question: "Which question is asked when critically appraising evidence?",
+            options: ["How much time will it take", "Are the results valid and applicable to my patients", "How many participants were there", "Who funded the research"],
+            answer: "Are the results valid and applicable to my patients"
+        },
+        {
+            question: "The purpose of critical appraisal in EBN is:",
+            options: ["Summarize the literature only", "Assess the validity, reliability, and applicability of evidence", "Eliminate old research", "Rank journals by impact factor"],
+            answer: "Assess the validity, reliability, and applicability of evidence"
+        },
+        {
+            question: "One of the ethical rights in nursing research is:",
+            options: ["Right to be forced to participate", "Right to privacy and confidentiality", "Right to receive payment.", "Right to ignore instructions"],
+            answer: "Right to privacy and confidentiality"
+        },
+        {
+            question: "Evidence-Based Nursing (EBN) means:",
+            options: ["Making decisions based only on hospital policy", "Using clinical expertise combined with current research evidence", "Depending only on doctors' opinions", "Ignoring patient preferences"],
+            answer: "Using clinical expertise combined with current research evidence",
+            repeatCount: 5,
+            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes"]
+        },
+        {
+            question: "An EBNP nurse is confident that they are providing care that is supported by:",
+            options: ["Facts rather than habits.", "Habits rather than facts", "Applicability"],
+            answer: "Facts rather than habits."
+        },
+        {
+            question: "Does evidence directly answer the question means:",
+            options: ["Validity", "Relevance"],
+            answer: "Relevance"
+        },
+        {
+            question: "Means trustfulness of evidence:",
+            options: ["Validity.", "Relevance", "Applicability"],
+            answer: "Validity."
+        },
+        {
+            question: "The nurse is interpreting and synthesizing evidence and drawing conclusions about the usefulness of the information for the current situation. It means the evidence:",
+            options: ["Assessing", "Acquiring", "Applying", "Appraising"],
+            answer: "Appraising"
+        },
+        {
+            question: "The step which follows the step of developing the PICO question:",
+            options: ["Asking", "Acquiring", "Applying.", "Appraising."],
+            answer: "Acquiring"
+        },
+        {
+            question: "In the context of evidence-based practice (EBP), what is the recommended starting point for identifying knowledge needs and accomplishing patient-centered care:",
+            options: ["The clinical needs of the patients", "The preferences of the healthcare providers", "The availability of research studies.", "The financial constraints of the healthcare institution."],
+            answer: "The clinical needs of the patients"
+        },
+        {
+            question: "The nurse is interpreting and synthesizing evidence through:",
+            options: ["Asking", "Acquiring", "Applying", "Appraising"],
+            answer: "Appraising"
+        },
+        {
+            question: "In which step the researcher can search for the literature for best evidence:",
+            options: ["Asking", "Acquiring", "Applying", "Appraising"],
+            answer: "Acquiring"
+        },
+        {
+            question: "A good research question should have ... parts to be a well-built clinical situation:",
+            options: ["Three", "Four", "Five"],
+            answer: "Five"
+        },
+        {
+            question: "To increase sensitivity of your search result you should do which of the following:",
+            options: ["Use more specific headings", "Use Boolean AND", "Use Boolean OR.", "Limit the search by year of publication"],
+            answer: "Use Boolean OR.",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "For critically ill children, are constant low-pressure beds more effective than high specification foam mattresses? What is the missed element in this question?",
+            options: ["Intervention", "Comparison.", "Population", "Outcome"],
+            answer: "Outcome",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Quizzes"]
+        },
+        {
+            question: "While searching electronic data bases, if you typed 'cancer AND death' your search result will contain:",
+            options: ["Articles with the word cancer but not the word death", "Articles with the word death but not the word cancer", "Articles with both the word death and the word cancer", "Articles with either the word death or the word cancer"],
+            answer: "Articles with both the word death and the word cancer"
+        },
+        {
+            question: "When searching for systematic review about specific intervention, what is the best source to begin your search?",
+            options: ["Cochrane library", "Doctoral dissertations", "An electronic database", "Pubmed database"],
+            answer: "Cochrane library"
+        },
+        {
+            question: "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
+            options: ["Intervention", "Diagnosis", "Frequency.", "Prognosis"],
+            answer: "Diagnosis",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics. To do this you have to utilize which of the following:",
+            options: ["Single blinding", "Intention to treat analysis.", "Random assignment", "Double blinding"],
+            answer: "Random assignment",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "To ensure that the study sample is homogenous, you should perform which of the following:",
+            options: ["Select subjects randomly", "Ensure that the study groups are large enough", "Apply intention to treat principle", "Apply relevant inclusion/exclusion criteria"],
+            answer: "Apply relevant inclusion/exclusion criteria",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
+            options: ["A guide for nurses in making clinical decisions.", "Based on the latest textbook information.", "Easily attained at the bedside.", "Always right for all situations"],
+            answer: "A guide for nurses in making clinical decisions.",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "RCTs are characterized by all the following EXCEPT:",
+            options: ["Comparative studies.", "Examine cause-effect relation between variables", "A type of quantitative research.", "It is feasible for all research problems"],
+            answer: "It is feasible for all research problems",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Quizzes"]
+        },
+        {
+            question: "The best statement which describes the meaning of research is:",
+            options: ["Studies concerning nursing practice only", "Acquiring body of knowledge on a topic", "Finding out evidence from database", "Systematic inquiry designed to develop and extend nursing knowledge"],
+            answer: "Systematic inquiry designed to develop and extend nursing knowledge"
+        },
+        {
+            question: "The research design which concerns discovering the meaning of people's experience regarding a phenomenon and how those experiences are interpreted:",
+            options: ["Phenomenology", "Case study", "Ethnographic studies.", "Grounded theory"],
+            answer: "Phenomenology"
+        },
+        {
+            question: "A registered nurse with graduate preparation in a specialized area of nursing practice and an expert clinician with additional responsibility for education and research is:",
+            options: ["Clinical nurse researcher", "Producer nurse research", "Research utilizer.", "Clinical nurse specialist"],
+            answer: "Clinical nurse specialist"
+        },
+        {
+            question: "The research design which is used to identify any gaps in current research to suggest areas for further investigation:",
+            options: ["Cohort study", "Randomized control trial", "Case control study.", "Systematic Reviews"],
+            answer: "Systematic Reviews"
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Nurses must verify that the information supporting their clinical care is.....",
+            options: ["Detailed", "Simple", "Applicable", "Attractive"],
+            answer: "Applicable",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Clinical question:",
+            options: ["Textbooks", "The available researches", "Data bases", "Appraising"],
+            answer: "The available researches",
+            repeatCount: 7,
+            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer? What is the missed element in this question?",
+            options: ["Population", "Intervention", "Outcome", "Comparison"],
+            answer: "Population",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "For pregnant women, is oral glucose tolerance test as accurate as glycoslated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
+            options: ["Intervention", "Diagnosis.", "Frequency", "Prognosis"],
+            answer: "Diagnosis.",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Intention to treat analysis means that:",
+            options: ["Your attention should be given to treatment group", "Analyze only subjects who complete the treatment", "Subjects should be analyzed in the groups to which they were randomized", "Exclude subjects who has an adverse effect from treatment from analysis"],
+            answer: "Subjects should be analyzed in the groups to which they were randomized",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "For critically ill children, are constant low-pressure beds more effective than high specification foam mattresses? What is the missing element in this question?",
+            options: ["Population.", "Intervention", "Outcome", "Comparison"],
+            answer: "Outcome",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Quizzes"]
+        },
+        {
+            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics, you have to utilize which of the following:",
+            options: ["Single blinding", "Intention to treat analysis", "Random assignment", "Double blinding"],
+            answer: "Random assignment",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer in immobilized patient? What is the most appropriate research design to answer this clinical question?",
+            options: ["Cross-sectional", "Cohort", "Case-control", "RCT"],
+            answer: "RCT",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
         {
             question: "What is the main purpose of research?",
             options: ["To entertain readers", "To explore and explain phenomena", "To create fictional stories", "To ignore evidence"],
@@ -15361,626 +15602,6 @@ const questionBank = {
             repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Evidence-Based Practice Final Exam"]
         },
         {
-            question: "Unable to give informed consent in case of......",
-            options: ["Acute head trauma", "Anemia", "Diabetes mellitus.", "Headache"],
-            answer: "Acute head trauma"
-        },
-        {
-            question: "The \"P\" in the PICOT format stands for:",
-            options: ["Patient or Population", "Procedure", "Practice", "Process"],
-            answer: "Patient or Population"
-        },
-        {
-            question: "According to the American Nurses Association (ANA), one of the ethical rights of research participants is:",
-            options: ["Right to payment.", "Right to self-determination", "Right to manipulate data.", "Right to skip informed consent"],
-            answer: "Right to self-determination"
-        },
-        {
-            question: "In the PICOT format, the letter \"P\" stands for:",
-            options: ["Procedure", "Patient population", "Problem solving", "Practice"],
-            answer: "Patient population"
-        },
-        {
-            question: "Which level of evidence is considered the strongest?",
-            options: ["Expert opinion.", "Case-control study", "Systematic review or meta-analysis of randomized control trials", "Qualitative study"],
-            answer: "Systematic review or meta-analysis of randomized control trials"
-        },
-        {
-            question: "Which question is asked when critically appraising evidence?",
-            options: ["How much time will it take", "Are the results valid and applicable to my patients", "How many participants were there", "Who funded the research"],
-            answer: "Are the results valid and applicable to my patients"
-        },
-        {
-            question: "The purpose of critical appraisal in EBN is:",
-            options: ["Summarize the literature only", "Assess the validity, reliability, and applicability of evidence", "Eliminate old research", "Rank journals by impact factor"],
-            answer: "Assess the validity, reliability, and applicability of evidence"
-        },
-        {
-            question: "One of the ethical rights in nursing research is:",
-            options: ["Right to be forced to participate", "Right to privacy and confidentiality", "Right to receive payment.", "Right to ignore instructions"],
-            answer: "Right to privacy and confidentiality"
-        },
-        {
-            question: "Evidence-Based Nursing (EBN) means:",
-            options: ["Making decisions based only on hospital policy", "Using clinical expertise combined with current research evidence", "Depending only on doctors' opinions", "Ignoring patient preferences"],
-            answer: "Using clinical expertise combined with current research evidence",
-            repeatCount: 5,
-            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes"]
-        },
-        {
-            question: "An EBNP nurse is confident that they are providing care that is supported by:",
-            options: ["Facts rather than habits.", "Habits rather than facts", "Applicability"],
-            answer: "Facts rather than habits."
-        },
-        {
-            question: "Does evidence directly answer the question means:",
-            options: ["Validity", "Relevance"],
-            answer: "Relevance"
-        },
-        {
-            question: "Means trustfulness of evidence:",
-            options: ["Validity.", "Relevance", "Applicability"],
-            answer: "Validity."
-        },
-        {
-            question: "The nurse is interpreting and synthesizing evidence and drawing conclusions about the usefulness of the information for the current situation. It means the evidence:",
-            options: ["Assessing", "Acquiring", "Applying", "Appraising"],
-            answer: "Appraising"
-        },
-        {
-            question: "The step which follows the step of developing the PICO question:",
-            options: ["Asking", "Acquiring", "Applying.", "Appraising."],
-            answer: "Acquiring"
-        },
-        {
-            question: "In the context of evidence-based practice (EBP), what is the recommended starting point for identifying knowledge needs and accomplishing patient-centered care:",
-            options: ["The clinical needs of the patients", "The preferences of the healthcare providers", "The availability of research studies.", "The financial constraints of the healthcare institution."],
-            answer: "The clinical needs of the patients"
-        },
-        {
-            question: "The nurse is interpreting and synthesizing evidence through:",
-            options: ["Asking", "Acquiring", "Applying", "Appraising"],
-            answer: "Appraising"
-        },
-        {
-            question: "In which step the researcher can search for the literature for best evidence:",
-            options: ["Asking", "Acquiring", "Applying", "Appraising"],
-            answer: "Acquiring"
-        },
-        {
-            question: "A good research question should have ... parts to be a well-built clinical situation:",
-            options: ["Three", "Four", "Five"],
-            answer: "Five"
-        },
-        {
-            question: "To increase sensitivity of your search result you should do which of the following:",
-            options: ["Use more specific headings", "Use Boolean AND", "Use Boolean OR.", "Limit the search by year of publication"],
-            answer: "Use Boolean OR.",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "For critically ill children, are constant low-pressure beds more effective than high specification foam mattresses? What is the missed element in this question?",
-            options: ["Intervention", "Comparison.", "Population", "Outcome"],
-            answer: "Outcome",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Quizzes"]
-        },
-        {
-            question: "While searching electronic data bases, if you typed 'cancer AND death' your search result will contain:",
-            options: ["Articles with the word cancer but not the word death", "Articles with the word death but not the word cancer", "Articles with both the word death and the word cancer", "Articles with either the word death or the word cancer"],
-            answer: "Articles with both the word death and the word cancer"
-        },
-        {
-            question: "When searching for systematic review about specific intervention, what is the best source to begin your search?",
-            options: ["Cochrane library", "Doctoral dissertations", "An electronic database", "Pubmed database"],
-            answer: "Cochrane library"
-        },
-        {
-            question: "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
-            options: ["Intervention", "Diagnosis", "Frequency.", "Prognosis"],
-            answer: "Diagnosis",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics. To do this you have to utilize which of the following:",
-            options: ["Single blinding", "Intention to treat analysis.", "Random assignment", "Double blinding"],
-            answer: "Random assignment",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "To ensure that the study sample is homogenous, you should perform which of the following:",
-            options: ["Select subjects randomly", "Ensure that the study groups are large enough", "Apply intention to treat principle", "Apply relevant inclusion/exclusion criteria"],
-            answer: "Apply relevant inclusion/exclusion criteria",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
-            options: ["A guide for nurses in making clinical decisions.", "Based on the latest textbook information.", "Easily attained at the bedside.", "Always right for all situations"],
-            answer: "A guide for nurses in making clinical decisions.",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "RCTs are characterized by all the following EXCEPT:",
-            options: ["Comparative studies.", "Examine cause-effect relation between variables", "A type of quantitative research.", "It is feasible for all research problems"],
-            answer: "It is feasible for all research problems",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Quizzes"]
-        },
-        {
-            question: "The best statement which describes the meaning of research is:",
-            options: ["Studies concerning nursing practice only", "Acquiring body of knowledge on a topic", "Finding out evidence from database", "Systematic inquiry designed to develop and extend nursing knowledge"],
-            answer: "Systematic inquiry designed to develop and extend nursing knowledge"
-        },
-        {
-            question: "The research design which concerns discovering the meaning of people's experience regarding a phenomenon and how those experiences are interpreted:",
-            options: ["Phenomenology", "Case study", "Ethnographic studies.", "Grounded theory"],
-            answer: "Phenomenology"
-        },
-        {
-            question: "A registered nurse with graduate preparation in a specialized area of nursing practice and an expert clinician with additional responsibility for education and research is:",
-            options: ["Clinical nurse researcher", "Producer nurse research", "Research utilizer.", "Clinical nurse specialist"],
-            answer: "Clinical nurse specialist"
-        },
-        {
-            question: "The research design which is used to identify any gaps in current research to suggest areas for further investigation:",
-            options: ["Cohort study", "Randomized control trial", "Case control study.", "Systematic Reviews"],
-            answer: "Systematic Reviews"
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Nurses must verify that the information supporting their clinical care is.....",
-            options: ["Detailed", "Simple", "Applicable", "Attractive"],
-            answer: "Applicable",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Clinical question:",
-            options: ["Textbooks", "The available researches", "Data bases", "Appraising"],
-            answer: "The available researches",
-            repeatCount: 7,
-            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer? What is the missed element in this question?",
-            options: ["Population", "Intervention", "Outcome", "Comparison"],
-            answer: "Population",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "For pregnant women, is oral glucose tolerance test as accurate as glycoslated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
-            options: ["Intervention", "Diagnosis.", "Frequency", "Prognosis"],
-            answer: "Diagnosis.",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Intention to treat analysis means that:",
-            options: ["Your attention should be given to treatment group", "Analyze only subjects who complete the treatment", "Subjects should be analyzed in the groups to which they were randomized", "Exclude subjects who has an adverse effect from treatment from analysis"],
-            answer: "Subjects should be analyzed in the groups to which they were randomized",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "For critically ill children, are constant low-pressure beds more effective than high specification foam mattresses? What is the missing element in this question?",
-            options: ["Population.", "Intervention", "Outcome", "Comparison"],
-            answer: "Outcome",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Quizzes"]
-        },
-        {
-            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics, you have to utilize which of the following:",
-            options: ["Single blinding", "Intention to treat analysis", "Random assignment", "Double blinding"],
-            answer: "Random assignment",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer in immobilized patient? What is the most appropriate research design to answer this clinical question?",
-            options: ["Cross-sectional", "Cohort", "Case-control", "RCT"],
-            answer: "RCT",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Evidence from systematic reviews or meta-analysis of randomized control trials:",
-            options: ["Level 1 of Evidence", "Level 2 of Evidence", "Level 3 of Evidence", "Level 4 of Evidence"],
-            answer: "Level 1 of Evidence"
-        },
-        {
-            question: "The American Nurses Association (ANA) has set up ... basic rights for patient protection:",
-            options: ["Four", "Five", "Six", "Seven"],
-            answer: "Five"
-        },
-        {
-            question: "Informed consent can only be obtained.....",
-            options: ["Before the procedure and after potential risks have been explained to the participant", "Before the procedure have been explained to the participant", "After potential risks have been explained to the participant", "All of the above are true"],
-            answer: "Before the procedure and after potential risks have been explained to the participant"
-        },
-        {
-            question: "The institutional review board is responsible for.....",
-            options: ["Protecting subjects from risk and loss of personal rights and dignity", "Protecting subjects from only risk", "Protecting subjects from only loss of dignity", "No one from previous is right"],
-            answer: "Protecting subjects from risk and loss of personal rights and dignity"
-        },
-        {
-            question: "It is important to be up to date on all the appropriate state laws and regulations regarding.....",
-            options: ["Vulnerable populations", "Safe", "Strong", "No one from previous is right"],
-            answer: "Vulnerable populations"
-        },
-        {
-            question: "Legal and ethical issues of research include the following except:",
-            options: ["Right to self-determination", "Right to privacy and dignity", "Right to anonymity and confidentiality", "Right to recognizability and confidentiality"],
-            answer: "Right to recognizability and confidentiality"
-        },
-        {
-            question: "The weakest quality level of evidence is:",
-            options: ["Level I", "Level II.", "Level III", "Level VII"],
-            answer: "Level VII"
-        },
-        {
-            question: "Strategies related to organization to improve transforming evidence based practice into nursing practice:",
-            options: ["Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Rewarding staff for their effort in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
-            answer: "Rewarding staff for their effort in evidence integration to improve staff satisfaction"
-        },
-        {
-            question: "Strategies related to personnel to improve transforming evidence based practice into nursing practice:",
-            options: ["Reinforcement and support from their organizations to conduct and use findings of evidence researches.", "Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Poor communication between patients and staff"],
-            answer: "Motivate the staff to conducting research"
-        },
-        {
-            question: "After appraising the evidence, it is necessary to integrate it with....",
-            options: ["The provider's expertise", "The patient's preferences", "The provider's expertise and patient's preferences", "No one from previous"],
-            answer: "The provider's expertise and patient's preferences"
-        },
-        {
-            question: "Research design strategy encompasses all of the components below except:",
-            options: ["Data collection design.", "Sampling design", "Instrument development", "Data analysis", "All of the above"],
-            answer: "All of the above"
-        },
-        {
-            question: "Barriers of EBP related to personnel:",
-            options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
-            answer: "Negative staff attitudes toward EBP"
-        },
-        {
-            question: "Barriers of EBP related to organization:",
-            options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
-            answer: "Lack of continuing educational programs"
-        },
-        {
-            question: "How do nurses in hospitals keep up with the times and evidence-based practice?",
-            options: ["They read updated literature", "They are creatures of habit-they don't change.", "They learn from their professional development specialist or education coordinator.", "They learn from other healthcare providers."],
-            answer: "They read updated literature",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
-            options: ["An electronic database", "Doctoral dissertations", "The Cochrane Statistical Methods", "An electronic database and Doctoral dissertation"],
-            answer: "The Cochrane Statistical Methods",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Nursing research is significant to the profession of nursing because it promotes what?",
-            options: ["More specifically defined nursing practice responsibilities", "Decreased responsibility, within the practice of nursing", "Generation of a specialized body of nursing knowledge for use in nursing practice", "Decreased accountability, within the practice of nursing"],
-            answer: "Generation of a specialized body of nursing knowledge for use in nursing practice",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Nurses must verify that the information supporting their clinical care is.....",
-            options: ["Detailed", "Simple", "Applicable", "Attractive"],
-            answer: "Applicable",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Anything from a word to several sentences taken word-for-word from the original source and enclosed in quotation marks is..",
-            options: ["Paraphrase.", "Summary", "Quotation", "Summarizing"],
-            answer: "Quotation",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Critical appraisal helps nurses understand the literature so they can......",
-            options: ["Design it.", "Collect it", "Analyze it", "Implement it"],
-            answer: "Implement it",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a more strong fashion than the smaller samples, the following term is applied:",
-            options: ["Prospective study.", "Case-control study.", "Cohort study", "Meta-analysis"],
-            answer: "Meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Clinical question:",
-            options: ["Textbooks", "The available researches", "Data bases", "Appraising"],
-            answer: "The available researches",
-            repeatCount: 7,
-            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which of the following statements is true?",
-            options: ["All systematic reviews are meta-analyses", "All meta-analyses are systematic reviews", "Systematic reviews and meta-analyses are the same", "None of the above"],
-            answer: "All meta-analyses are systematic reviews",
-            repeatCount: 6,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Dr. Hala's Questions", "Research Design Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Discrimination is when people are denied their rights because they belong to some unfavored group, and it is addressed with legal action or a change in social practices is....",
-            options: ["Weak summary", "Strong summary.", "Paraphrase.", "Summary"],
-            answer: "Strong summary.",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a stronger fashion than the smaller samples, the following term is applied:",
-            options: ["Prospective study", "Case-control study", "Cohort study", "Meta-analysis"],
-            answer: "Meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which method involves using the exact words of the original author?",
-            options: ["Paraphrasing.", "Summarizing", "Quotation", "Explanation"],
-            answer: "Quotation",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which method is best used when the exact wording is not important but the idea is?",
-            options: ["Quotation", "Paraphrasing", "Summarizing."],
-            answer: "Paraphrasing",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which method gives a brief overview of the main idea of a text?",
-            options: ["Quotation", "Paraphrasing", "Summarizing", "Referencing"],
-            answer: "Summarizing",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "A long quotation is usually formatted as:",
-            options: ["Italic text.", "Indented block", "Bold text.", "A footnote"],
-            answer: "Indented block",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "A strong paraphrase should:",
-            options: ["Use the same structure with synonyms", "Change a few words only", "Use different sentence structure and wording", "Avoid mentioning the original author"],
-            answer: "Use different sentence structure and wording",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which method is suitable when relying on the credibility of the original author?",
-            options: ["Paraphrasing", "Quotation", "Summarizing.", "Rewriting"],
-            answer: "Quotation",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "When summarizing, it is important to:",
-            options: ["Copy the original wording", "Use as many details as possible", "Represent the main idea fairly", "Avoid citing the source"],
-            answer: "Represent the main idea fairly",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Outcome evaluation mainly focuses on:",
-            options: ["Assessing the effect of training on learners and the organization", "Evaluating trainers' teaching styles", "Measuring financial budgeting only", "Identifying employee satisfaction unrelated to training"],
-            answer: "Assessing the effect of training on learners and the organization",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which level in the Kirkpatrick/Phillips model measures learners' reactions to training?",
-            options: ["Level 3: Behavior.", "Level 1: Reaction", "Level 4: Results", "Level 5: ROI"],
-            answer: "Level 1: Reaction",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Learning level evaluation (Level 2) measures:",
-            options: ["How learners applied new skills at work", "Whether training costs were recovered", "How much knowledge and skills learners gained", "The organizational impact of training"],
-            answer: "How much knowledge and skills learners gained",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Which level determines whether learners applied new skills on the job?",
-            options: ["Level 3: Behavior/Application", "Level 1: Reaction", "Level 2: Learning.", "Level 5: ROI"],
-            answer: "Level 3: Behavior/Application",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Level 4: Results focuses on:",
-            options: ["Learners' satisfaction only", "Improvement in organizational outcomes", "The cost of conducting training.", "The trainer's performance"],
-            answer: "Improvement in organizational outcomes",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Return on Investment (ROI) in training refers to:",
-            options: ["Whether learners enjoyed the training", "The comparison between training benefits and costs", "The level of knowledge acquired", "Changes in employee attitudes only"],
-            answer: "The comparison between training benefits and costs",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "One of the important considerations in evaluation is:",
-            options: ["Avoiding the use of indicators", "Ignoring available data and resources", "Selecting clear measures that match program objectives", "Evaluating all five levels every time"],
-            answer: "Selecting clear measures that match program objectives",
-            repeatCount: 2,
-            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "The primary purpose of evidence-based practice is to:",
-            options: ["Develop new scientific knowledge.", "Validate existing theories.", "Translate existing evidence for use in clinical decision-making.", "Replace clinical expertise."],
-            answer: "Translate existing evidence for use in clinical decision-making."
-        },
-        {
-            question: "Using the Boolean operator \"OR\" in a search strategy primarily:",
-            options: ["Increases the specificity of the results.", "Narrows the search to only articles containing all terms.", "Increases the sensitivity (recall) of the search.", "Excludes unwanted terms."],
-            answer: "Increases the sensitivity (recall) of the search."
-        },
-        {
-            question: "Which of the following publication types is considered the HIGHEST level of evidence according to the hierarchy in the document?",
-            options: ["Randomized Controlled Trial.", "Cohort Study", "Meta-Analysis", "Case Report"],
-            answer: "Meta-Analysis"
-        },
-        {
-            question: "If limiting results to \"Evidence-Based Practice\" yields too few articles, what should you consider?",
-            options: ["Broaden your search by removing all limiters.", "Select specific publication types like Systematic Reviews or RCTs.", "Change your PICO question entirely.", "Use only the \"NOT\" operator."],
-            answer: "Broaden your search by removing all limiters."
-        },
-        {
-            question: "A study that compares a group with a disease to a group without it to identify risk factors is a:",
-            options: ["Case Report.", "Randomized Controlled Trial", "Cohort Study.", "Case Control Study"],
-            answer: "Case Control Study"
-        },
-        {
-            question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy group is an example of which type(s) of study?",
-            options: ["Experimental.", "Case-control", "Clinical trial.", "Grounded Theory"],
-            answer: "Case-control"
-        },
-        {
-            question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy groups is an example of which type of study?",
-            options: ["Experimental.", "Case-control", "Cohort study.", "Grounded Theory"],
-            answer: "Cohort study."
-        },
-        {
-            question: "A cohort study differs from a case-control study in that:",
-            options: ["Subjects are enrolled or categorized on the basis of their exposure status at a cohort study", "Subjects are asked about their exposure status in a case-control study", "Cohort studies may require many years to conduct, unlike case-control studies", "Cohort studies are conducted to investigate chronic diseases, outcomes, and factors"],
-            answer: "Subjects are enrolled or categorized on the basis of their exposure status at a cohort study"
-        },
-        {
-            question: "Organizing techniques that enhance integrating evidence-based practice include:",
-            options: ["Methods to summarize evidence", "Methods to appraise and synthesize evidence", "Revealing difficulties only", "Sending evidence without evaluation"],
-            answer: "Methods to appraise and synthesize evidence",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
-        },
-        {
-            question: "What level of evidence is derived from randomized trials that have reviews or meta-analyses?",
-            options: ["Level 1 of evidence.", "Level 2 of evidence", "Level 3 of evidence.", "Level 4 of evidence"],
-            answer: "Level 1 of evidence."
-        },
-        {
-            question: "It is vital in integrating the evidence within:",
-            options: ["The provider's personal preference only", "The provider's expertise and patient preferences", "Patient preferences only", "Researcher's opinion only"],
-            answer: "The provider's expertise and patient preferences"
-        },
-        {
-            question: "Outcome evaluation is important because:",
-            options: ["It is not necessary to evaluate outcomes", "It helps determine if the intervention achieved the desired effect", "It focuses only on previous studies", "It replaces the need for evidence-based practice"],
-            answer: "It helps determine if the intervention achieved the desired effect"
-        },
-        {
-            question: "Evaluate Outcomes:",
-            options: ["It is important to evaluate the outcomes in a real-world clinical setting", "It is important to evaluate the outcomes in a virtual-world clinical setting", "It is important to evaluate the outcomes in a real-world setting", "No one from previous is right"],
-            answer: "It is important to evaluate the outcomes in a real-world clinical setting"
-        },
-        {
-            question: "Which of the following is an advantage of case-control study?",
-            options: ["Multiple disease outcomes following a selected exposure can be mainly studied", "It is possible to determine the true incidence of the disease", "Not dependent on recall by subjects in the study", "It may be used to study etiology of a rare disease"],
-            answer: "It may be used to study etiology of a rare disease",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Dr. Lawahez's Questions"]
-        },
-        {
-            question: "Which of the following is a case-control study?",
-            options: ["Analysis of previous research in different places and under different conditions", "Study collecting information from individuals to get prevalence at one point in time", "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure", "Defining a group of disease-free people by their exposure status and then following up to see who develops a disease or condition"],
-            answer: "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
-        },
-        {
-            question: "Organizing techniques that enhance integrating evidence-based practice into nursing practice:",
-            options: ["Motivate the staff to conduct research", "Evidence researches must be published at proper enough time", "Rewarding staff for their efforts in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
-            answer: "Rewarding staff for their efforts in evidence integration to improve staff satisfaction",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
-        },
-        {
-            question: "What is considered the gold standard for clinical trials?",
-            options: ["Cohort Study.", "Case Control Study", "Systematic Review.", "Randomized Controlled Trial (RCT)"],
-            answer: "Randomized Controlled Trial (RCT)"
-        },
-        {
-            question: "Which type of study is quantitative, comparative, and a controlled experiment?",
-            options: ["Case Series.", "Randomized Controlled Trial (RCT)", "Cohort Study.", "Case Control Study"],
-            answer: "Randomized Controlled Trial (RCT)"
-        },
-        {
-            question: "Why are some questions unsuitable for RCTs?",
-            options: ["Lack of funding.", "Lack of participants", "Ethical reasons", "Data is hard to collect"],
-            answer: "Ethical reasons"
-        },
-        {
-            question: "Systematic review is a form of:",
-            options: ["Primary research.", "Secondary research", "Experimental research", "Observational research"],
-            answer: "Secondary research"
-        },
-        {
-            question: "Meta-analysis can answer:",
-            options: ["What intervention was used?", "How many participants were in each study?", "Does this intervention have a beneficial effect and what is the size of that effect?", "Which study design is better?"],
-            answer: "Does this intervention have a beneficial effect and what is the size of that effect?"
-        },
-        {
-            question: "Which type of study is prospective and requires a long time until outcomes occur?",
-            options: ["Case Control Study", "Case Series", "Cohort Study", "Systematic Review"],
-            answer: "Cohort Study"
-        },
-        {
-            question: "Which of the following statements is true?",
-            options: ["All systematic reviews are meta-analyses", "All meta-analyses are systematic reviews", "Systematic reviews and meta-analyses are the same", "None of the above"],
-            answer: "All meta-analyses are systematic reviews",
-            repeatCount: 6,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Dr. Hala's Questions", "Research Design Questions", "Evidence-Based Practice Final Exam"]
-        },
-        {
             question: "An essential ethical principle in research is:",
             options: ["Forcing participation", "Ignoring consent", "Confidentiality", "Sharing personal data"],
             answer: "Confidentiality"
@@ -16489,9 +16110,448 @@ const questionBank = {
             answer: "Meta-analysis",
             repeatCount: 3,
             repeatedIn: ["Final Practice 2023", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Evidence from systematic reviews or meta-analysis of randomized control trials:",
+            options: ["Level 1 of Evidence", "Level 2 of Evidence", "Level 3 of Evidence", "Level 4 of Evidence"],
+            answer: "Level 1 of Evidence"
+        },
+        {
+            question: "The American Nurses Association (ANA) has set up ... basic rights for patient protection:",
+            options: ["Four", "Five", "Six", "Seven"],
+            answer: "Five"
+        },
+        {
+            question: "Informed consent can only be obtained.....",
+            options: ["Before the procedure and after potential risks have been explained to the participant", "Before the procedure have been explained to the participant", "After potential risks have been explained to the participant", "All of the above are true"],
+            answer: "Before the procedure and after potential risks have been explained to the participant"
+        },
+        {
+            question: "The institutional review board is responsible for.....",
+            options: ["Protecting subjects from risk and loss of personal rights and dignity", "Protecting subjects from only risk", "Protecting subjects from only loss of dignity", "No one from previous is right"],
+            answer: "Protecting subjects from risk and loss of personal rights and dignity"
+        },
+        {
+            question: "It is important to be up to date on all the appropriate state laws and regulations regarding.....",
+            options: ["Vulnerable populations", "Safe", "Strong", "No one from previous is right"],
+            answer: "Vulnerable populations"
+        },
+        {
+            question: "Legal and ethical issues of research include the following except:",
+            options: ["Right to self-determination", "Right to privacy and dignity", "Right to anonymity and confidentiality", "Right to recognizability and confidentiality"],
+            answer: "Right to recognizability and confidentiality"
+        },
+        {
+            question: "The weakest quality level of evidence is:",
+            options: ["Level I", "Level II.", "Level III", "Level VII"],
+            answer: "Level VII"
+        },
+        {
+            question: "Strategies related to organization to improve transforming evidence based practice into nursing practice:",
+            options: ["Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Rewarding staff for their effort in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
+            answer: "Rewarding staff for their effort in evidence integration to improve staff satisfaction"
+        },
+        {
+            question: "Strategies related to personnel to improve transforming evidence based practice into nursing practice:",
+            options: ["Reinforcement and support from their organizations to conduct and use findings of evidence researches.", "Motivate the staff to conducting research", "Evidence researches must be published at proper enough time", "Poor communication between patients and staff"],
+            answer: "Motivate the staff to conducting research"
+        },
+        {
+            question: "After appraising the evidence, it is necessary to integrate it with....",
+            options: ["The provider's expertise", "The patient's preferences", "The provider's expertise and patient's preferences", "No one from previous"],
+            answer: "The provider's expertise and patient's preferences"
+        },
+        {
+            question: "Research design strategy encompasses all of the components below except:",
+            options: ["Data collection design.", "Sampling design", "Instrument development", "Data analysis", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "Barriers of EBP related to personnel:",
+            options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
+            answer: "Negative staff attitudes toward EBP"
+        },
+        {
+            question: "Barriers of EBP related to organization:",
+            options: ["Negative staff attitudes toward EBP", "Patients and families resistance according to their values and beliefs to change routine care and integrate EBP into their care", "Limited review about evidence research", "Lack of continuing educational programs"],
+            answer: "Lack of continuing educational programs"
+        },
+        {
+            question: "How do nurses in hospitals keep up with the times and evidence-based practice?",
+            options: ["They read updated literature", "They are creatures of habit-they don't change.", "They learn from their professional development specialist or education coordinator.", "They learn from other healthcare providers."],
+            answer: "They read updated literature",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
+            options: ["An electronic database", "Doctoral dissertations", "The Cochrane Statistical Methods", "An electronic database and Doctoral dissertation"],
+            answer: "The Cochrane Statistical Methods",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Nursing research is significant to the profession of nursing because it promotes what?",
+            options: ["More specifically defined nursing practice responsibilities", "Decreased responsibility, within the practice of nursing", "Generation of a specialized body of nursing knowledge for use in nursing practice", "Decreased accountability, within the practice of nursing"],
+            answer: "Generation of a specialized body of nursing knowledge for use in nursing practice",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Nurses must verify that the information supporting their clinical care is.....",
+            options: ["Detailed", "Simple", "Applicable", "Attractive"],
+            answer: "Applicable",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Anything from a word to several sentences taken word-for-word from the original source and enclosed in quotation marks is..",
+            options: ["Paraphrase.", "Summary", "Quotation", "Summarizing"],
+            answer: "Quotation",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Critical appraisal helps nurses understand the literature so they can......",
+            options: ["Design it.", "Collect it", "Analyze it", "Implement it"],
+            answer: "Implement it",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a more strong fashion than the smaller samples, the following term is applied:",
+            options: ["Prospective study.", "Case-control study.", "Cohort study", "Meta-analysis"],
+            answer: "Meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Clinical question:",
+            options: ["Textbooks", "The available researches", "Data bases", "Appraising"],
+            answer: "The available researches",
+            repeatCount: 7,
+            repeatedIn: ["Midterm Practice", "Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Quizzes", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which of the following statements is true?",
+            options: ["All systematic reviews are meta-analyses", "All meta-analyses are systematic reviews", "Systematic reviews and meta-analyses are the same", "None of the above"],
+            answer: "All meta-analyses are systematic reviews",
+            repeatCount: 6,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Dr. Hala's Questions", "Research Design Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Discrimination is when people are denied their rights because they belong to some unfavored group, and it is addressed with legal action or a change in social practices is....",
+            options: ["Weak summary", "Strong summary.", "Paraphrase.", "Summary"],
+            answer: "Strong summary.",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2025", "Dr. Hala's Questions"]
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a stronger fashion than the smaller samples, the following term is applied:",
+            options: ["Prospective study", "Case-control study", "Cohort study", "Meta-analysis"],
+            answer: "Meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Dr. Hala's Questions", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which method involves using the exact words of the original author?",
+            options: ["Paraphrasing.", "Summarizing", "Quotation", "Explanation"],
+            answer: "Quotation",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which method is best used when the exact wording is not important but the idea is?",
+            options: ["Quotation", "Paraphrasing", "Summarizing."],
+            answer: "Paraphrasing",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which method gives a brief overview of the main idea of a text?",
+            options: ["Quotation", "Paraphrasing", "Summarizing", "Referencing"],
+            answer: "Summarizing",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "A long quotation is usually formatted as:",
+            options: ["Italic text.", "Indented block", "Bold text.", "A footnote"],
+            answer: "Indented block",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "A strong paraphrase should:",
+            options: ["Use the same structure with synonyms", "Change a few words only", "Use different sentence structure and wording", "Avoid mentioning the original author"],
+            answer: "Use different sentence structure and wording",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which method is suitable when relying on the credibility of the original author?",
+            options: ["Paraphrasing", "Quotation", "Summarizing.", "Rewriting"],
+            answer: "Quotation",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "When summarizing, it is important to:",
+            options: ["Copy the original wording", "Use as many details as possible", "Represent the main idea fairly", "Avoid citing the source"],
+            answer: "Represent the main idea fairly",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Outcome evaluation mainly focuses on:",
+            options: ["Assessing the effect of training on learners and the organization", "Evaluating trainers' teaching styles", "Measuring financial budgeting only", "Identifying employee satisfaction unrelated to training"],
+            answer: "Assessing the effect of training on learners and the organization",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which level in the Kirkpatrick/Phillips model measures learners' reactions to training?",
+            options: ["Level 3: Behavior.", "Level 1: Reaction", "Level 4: Results", "Level 5: ROI"],
+            answer: "Level 1: Reaction",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Learning level evaluation (Level 2) measures:",
+            options: ["How learners applied new skills at work", "Whether training costs were recovered", "How much knowledge and skills learners gained", "The organizational impact of training"],
+            answer: "How much knowledge and skills learners gained",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Which level determines whether learners applied new skills on the job?",
+            options: ["Level 3: Behavior/Application", "Level 1: Reaction", "Level 2: Learning.", "Level 5: ROI"],
+            answer: "Level 3: Behavior/Application",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Level 4: Results focuses on:",
+            options: ["Learners' satisfaction only", "Improvement in organizational outcomes", "The cost of conducting training.", "The trainer's performance"],
+            answer: "Improvement in organizational outcomes",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Return on Investment (ROI) in training refers to:",
+            options: ["Whether learners enjoyed the training", "The comparison between training benefits and costs", "The level of knowledge acquired", "Changes in employee attitudes only"],
+            answer: "The comparison between training benefits and costs",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "One of the important considerations in evaluation is:",
+            options: ["Avoiding the use of indicators", "Ignoring available data and resources", "Selecting clear measures that match program objectives", "Evaluating all five levels every time"],
+            answer: "Selecting clear measures that match program objectives",
+            repeatCount: 2,
+            repeatedIn: ["Instructor's Questions 2026", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "The primary purpose of evidence-based practice is to:",
+            options: ["Develop new scientific knowledge.", "Validate existing theories.", "Translate existing evidence for use in clinical decision-making.", "Replace clinical expertise."],
+            answer: "Translate existing evidence for use in clinical decision-making."
+        },
+        {
+            question: "Using the Boolean operator \"OR\" in a search strategy primarily:",
+            options: ["Increases the specificity of the results.", "Narrows the search to only articles containing all terms.", "Increases the sensitivity (recall) of the search.", "Excludes unwanted terms."],
+            answer: "Increases the sensitivity (recall) of the search."
+        },
+        {
+            question: "Which of the following publication types is considered the HIGHEST level of evidence according to the hierarchy in the document?",
+            options: ["Randomized Controlled Trial.", "Cohort Study", "Meta-Analysis", "Case Report"],
+            answer: "Meta-Analysis"
+        },
+        {
+            question: "If limiting results to \"Evidence-Based Practice\" yields too few articles, what should you consider?",
+            options: ["Broaden your search by removing all limiters.", "Select specific publication types like Systematic Reviews or RCTs.", "Change your PICO question entirely.", "Use only the \"NOT\" operator."],
+            answer: "Broaden your search by removing all limiters."
+        },
+        {
+            question: "A study that compares a group with a disease to a group without it to identify risk factors is a:",
+            options: ["Case Report.", "Randomized Controlled Trial", "Cohort Study.", "Case Control Study"],
+            answer: "Case Control Study"
+        },
+        {
+            question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy group is an example of which type(s) of study?",
+            options: ["Experimental.", "Case-control", "Clinical trial.", "Grounded Theory"],
+            answer: "Case-control"
+        },
+        {
+            question: "The lowa Women's Health Study, in which researchers enrolled 41,837 women and collected exposure and lifestyle information to assess the relationship between these factors and occurrence of cancer, in healthy & unhealthy groups is an example of which type of study?",
+            options: ["Experimental.", "Case-control", "Cohort study.", "Grounded Theory"],
+            answer: "Cohort study."
+        },
+        {
+            question: "A cohort study differs from a case-control study in that:",
+            options: ["Subjects are enrolled or categorized on the basis of their exposure status at a cohort study", "Subjects are asked about their exposure status in a case-control study", "Cohort studies may require many years to conduct, unlike case-control studies", "Cohort studies are conducted to investigate chronic diseases, outcomes, and factors"],
+            answer: "Subjects are enrolled or categorized on the basis of their exposure status at a cohort study"
+        },
+        {
+            question: "Organizing techniques that enhance integrating evidence-based practice include:",
+            options: ["Methods to summarize evidence", "Methods to appraise and synthesize evidence", "Revealing difficulties only", "Sending evidence without evaluation"],
+            answer: "Methods to appraise and synthesize evidence",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
+        },
+        {
+            question: "What level of evidence is derived from randomized trials that have reviews or meta-analyses?",
+            options: ["Level 1 of evidence.", "Level 2 of evidence", "Level 3 of evidence.", "Level 4 of evidence"],
+            answer: "Level 1 of evidence."
+        },
+        {
+            question: "It is vital in integrating the evidence within:",
+            options: ["The provider's personal preference only", "The provider's expertise and patient preferences", "Patient preferences only", "Researcher's opinion only"],
+            answer: "The provider's expertise and patient preferences"
+        },
+        {
+            question: "Outcome evaluation is important because:",
+            options: ["It is not necessary to evaluate outcomes", "It helps determine if the intervention achieved the desired effect", "It focuses only on previous studies", "It replaces the need for evidence-based practice"],
+            answer: "It helps determine if the intervention achieved the desired effect"
+        },
+        {
+            question: "Evaluate Outcomes:",
+            options: ["It is important to evaluate the outcomes in a real-world clinical setting", "It is important to evaluate the outcomes in a virtual-world clinical setting", "It is important to evaluate the outcomes in a real-world setting", "No one from previous is right"],
+            answer: "It is important to evaluate the outcomes in a real-world clinical setting"
+        },
+        {
+            question: "Which of the following is an advantage of case-control study?",
+            options: ["Multiple disease outcomes following a selected exposure can be mainly studied", "It is possible to determine the true incidence of the disease", "Not dependent on recall by subjects in the study", "It may be used to study etiology of a rare disease"],
+            answer: "It may be used to study etiology of a rare disease",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Dr. Lawahez's Questions"]
+        },
+        {
+            question: "Which of the following is a case-control study?",
+            options: ["Analysis of previous research in different places and under different conditions", "Study collecting information from individuals to get prevalence at one point in time", "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure", "Defining a group of disease-free people by their exposure status and then following up to see who develops a disease or condition"],
+            answer: "Obtaining histories and other information from people with a particular disease or condition and from a group without the disease to determine relation between disease & past exposure",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
+        },
+        {
+            question: "Organizing techniques that enhance integrating evidence-based practice into nursing practice:",
+            options: ["Motivate the staff to conduct research", "Evidence researches must be published at proper enough time", "Rewarding staff for their efforts in evidence integration to improve staff satisfaction", "Poor communication between patients and staff"],
+            answer: "Rewarding staff for their efforts in evidence integration to improve staff satisfaction",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Dr. Lawahez's Questions"]
+        },
+        {
+            question: "What is considered the gold standard for clinical trials?",
+            options: ["Cohort Study.", "Case Control Study", "Systematic Review.", "Randomized Controlled Trial (RCT)"],
+            answer: "Randomized Controlled Trial (RCT)"
+        },
+        {
+            question: "Which type of study is quantitative, comparative, and a controlled experiment?",
+            options: ["Case Series.", "Randomized Controlled Trial (RCT)", "Cohort Study.", "Case Control Study"],
+            answer: "Randomized Controlled Trial (RCT)"
+        },
+        {
+            question: "Why are some questions unsuitable for RCTs?",
+            options: ["Lack of funding.", "Lack of participants", "Ethical reasons", "Data is hard to collect"],
+            answer: "Ethical reasons"
+        },
+        {
+            question: "Systematic review is a form of:",
+            options: ["Primary research.", "Secondary research", "Experimental research", "Observational research"],
+            answer: "Secondary research"
+        },
+        {
+            question: "Meta-analysis can answer:",
+            options: ["What intervention was used?", "How many participants were in each study?", "Does this intervention have a beneficial effect and what is the size of that effect?", "Which study design is better?"],
+            answer: "Does this intervention have a beneficial effect and what is the size of that effect?"
+        },
+        {
+            question: "Which type of study is prospective and requires a long time until outcomes occur?",
+            options: ["Case Control Study", "Case Series", "Cohort Study", "Systematic Review"],
+            answer: "Cohort Study"
+        },
+        {
+            question: "Which of the following statements is true?",
+            options: ["All systematic reviews are meta-analyses", "All meta-analyses are systematic reviews", "Systematic reviews and meta-analyses are the same", "None of the above"],
+            answer: "All meta-analyses are systematic reviews",
+            repeatCount: 6,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2024", "Final Practice 2023", "Dr. Hala's Questions", "Research Design Questions", "Evidence-Based Practice Final Exam"]
         }
         ],
         tf: [
+        {
+            question: "Learning EBP process can support nurses' ability to describe EBP just as other acronyms, mnemonics, and prompts are used to describe other practice:",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "The assumption for intervention is that current practice will be compared with the evidence gathered and appraised, so intervention doesn't need to be stated in the PICO question:",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Alternatives should be available when applying the results of the study:",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "When the potential benefit of the treatment outweighs the potential harm for the patient, it means that the research study is not applicable:",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Intervention in PICO format aims to determine the current management strategies which we are practicing with the patient:",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Foreground questions ask for general knowledge to inform clinical decisions or actions.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Evidence-based practice (EBP) is a problem-solving approach to the delivery of health care that integrates the best evidence from studies and patient care data with clinician expertise and patient preferences and values.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Clinical questions typically fall into one of four main categories: Etiology, diagnosis, therapy and prognosis.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "PICOT formatted questions address the patient population, issue of interest or intervention, comparison group, outcome, and time frame.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Background questions ask for specific knowledge and do not normally arise from the need to make a clinical decision....",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+        },
         {
             question: "Evidence-based nursing relies on combining clinical expertise with the best available research.",
             options: ["True", "False"],
@@ -16676,64 +16736,62 @@ const questionBank = {
             answer: "True"
         },
         {
-            question: "Learning EBP process can support nurses' ability to describe EBP just as other acronyms, mnemonics, and prompts are used to describe other practice:",
+            question: "Critical appraisal of evidence includes assessing validity, reliability, and applicability",
             options: ["True", "False"],
             answer: "True"
         },
         {
-            question: "The assumption for intervention is that current practice will be compared with the evidence gathered and appraised, so intervention doesn't need to be stated in the PICO question:",
+            question: "Evaluating outcome is an optional step in the evidence-based practice process",
             options: ["True", "False"],
             answer: "False"
         },
         {
-            question: "Alternatives should be available when applying the results of the study:",
+            question: "Informed consent must be obtained before a procedure and after explaining potential risks.",
             options: ["True", "False"],
             answer: "True"
         },
         {
-            question: "When the potential benefit of the treatment outweighs the potential harm for the patient, it means that the research study is not applicable:",
+            question: "The wildcard is used to search for different word stems and word endings",
             options: ["True", "False"],
             answer: "False"
         },
         {
-            question: "Intervention in PICO format aims to determine the current management strategies which we are practicing with the patient:",
+            question: "Truncation is used to identify alternative spellings of the same word",
             options: ["True", "False"],
             answer: "False"
         },
         {
-            question: "Foreground questions ask for general knowledge to inform clinical decisions or actions.",
+            question: "It is more accurate to use thesaurus index terms than free text vocabulary when searching for evidence",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Evidence-based nursing relies on combining clinical expertise with the best available research.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "The PICOT format helps nurses ask clinical questions that save time and improve search relevance.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "Level VII evidence represents the strongest level of evidence in EBP.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
         },
         {
-            question: "Evidence-based practice (EBP) is a problem-solving approach to the delivery of health care that integrates the best evidence from studies and patient care data with clinician expertise and patient preferences and values.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Clinical questions typically fall into one of four main categories: Etiology, diagnosis, therapy and prognosis.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "PICOT formatted questions address the patient population, issue of interest or intervention, comparison group, outcome, and time frame.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "Background questions ask for specific knowledge and do not normally arise from the need to make a clinical decision....",
+            question: "Systematic reviews and meta-analyses are considered the weakest types of evidence.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Dr. Hala's Questions"]
+            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
         },
         {
             question: "Identify \"triggers\", which can be either problem focused or knowledge focused. These can be the important questions that arise from current practices. With knowledge focus, nurses can question a current practice due to shared scientific knowledge.",
@@ -16814,69 +16872,197 @@ const questionBank = {
             question: "A Systematic Review identifies and assesses current evidence on a topic using systematic, pre-defined methods.",
             options: ["True", "False"],
             answer: "True"
-        },
-        {
-            question: "Critical appraisal of evidence includes assessing validity, reliability, and applicability",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Evaluating outcome is an optional step in the evidence-based practice process",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "Informed consent must be obtained before a procedure and after explaining potential risks.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "The wildcard is used to search for different word stems and word endings",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "Truncation is used to identify alternative spellings of the same word",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "It is more accurate to use thesaurus index terms than free text vocabulary when searching for evidence",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Evidence-based nursing relies on combining clinical expertise with the best available research.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "The PICOT format helps nurses ask clinical questions that save time and improve search relevance.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Level VII evidence represents the strongest level of evidence in EBP.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Systematic reviews and meta-analyses are considered the weakest types of evidence.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Practice", "Evidence-Based Practice Final Exam"]
         }
         ]
     },
     pediatricSpecialNeeds: {
         mcq: [
+        {
+            question: "..... Communication is usually severely impqired in children",
+            options: ["Cerebral palsy", "Attention deficit hyperactivity disorder", "Autism", "cataract"],
+            answer: "Autism"
+        },
+        {
+            question: "When children are not properly immunized, they become usceptible to infectious diseases like .......... which can cause hearing impairment",
+            options: ["Mumps", "Polio", "Rubella", "Measles"],
+            answer: "Mumps"
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Thyroxine hormone", "Aldesterone hormone", "Testosterone hormone", "Prolactin hormone"],
+            answer: "Thyroxine hormone",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26", "Quizzes"]
+        },
+        {
+            question: "Deficiency of vitamin 'A' can cause........... In children",
+            options: ["Hearing loss", "Altered Communication", "Visual loss", "Effect language"],
+            answer: "Visual loss",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Quizzes"]
+        },
+        {
+            question: "Symptoms of autism can shows up during a child's first .......... years of life",
+            options: ["3", "5", "4", "2"],
+            answer: "3",
+            repeatCount: 2,
+            repeatedIn: ["Midterm 26", "Quizzes"]
+        },
+        {
+            question: "Which behavior is commonly observed in children with autism?",
+            options: ["Repetitive hand flapping", "Excessive social interaction", "Advanced social communication", "Frequent smiling at strangers"],
+            answer: "Repetitive hand flapping"
+        },
+        {
+            question: "One of the following causes of disability after birth except",
+            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
+            answer: "Effects of forceps delivery",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "Autism Spectrum Disorder (ASD) is primarily characterized by:",
+            options: ["Intellectual disability only", "Impaired social communication and restricted, repetitive behaviors", "Hearing impairment", "Motor weakness"],
+            answer: "Impaired social communication and restricted, repetitive behaviors"
+        },
+        {
+            question: "At what age do signs of autism usually become apparent?",
+            options: ["Before 3 years", "5–7 years", "8–10 years", "Adolescence"],
+            answer: "Before 3 years"
+        },
+        {
+            question: "Which of the following is an early sign of autism?",
+            options: ["Poor eye contact", "Excessive talking", "Frequent crying only", "Increased appetite"],
+            answer: "Poor eye contact"
+        },
+        {
+            question: "Deficiency of calcium can cause........... in children",
+            options: ["Hearing loss", "Altered Communication", "Visual loss", "Bone malformation"],
+            answer: "Bone malformation"
+        },
+        {
+            question: "Which of the following is NOT a typical feature of autism?",
+            options: ["Repetitive movements", "Difficulty with social interaction", "Restricted interests", "Progressive loss of muscle strength"],
+            answer: "Progressive loss of muscle strength"
+        },
+        {
+            question: "Which of the following is a characteristic of autism?",
+            options: ["Difficulty understanding social cues", "Complete loss of hearing", "Muscle paralysis", "Visual impairment"],
+            answer: "Difficulty understanding social cues"
+        },
+        {
+            question: "........... is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
+            options: ["Disability", "Trauma", "Injury", "Difficulty"],
+            answer: "Disability",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "It is important to acknowledge and treat children with special needs ........... each in a manner appropriate to their",
+            options: ["Age", "Size", "Weight", "Width"],
+            answer: "Age",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "One of the following causes of disability during birth",
+            options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
+            answer: "Effects of forceps delivery",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "Symptoms of autism can shows up during a child's first .......... years of life",
+            options: ["3", "5", "4", "2"],
+            answer: "3",
+            repeatCount: 2,
+            repeatedIn: ["Midterm 26", "Quizzes"]
+        },
+        {
+            question: "One of the following Behavioral or Emotional disorder",
+            options: ["Visual Impairment", "Hearing Impairment", "Attention deficit hyperactivity disorder", "Communication Impairment"],
+            answer: "Attention deficit hyperactivity disorder"
+        },
+        {
+            question: "One of the following treatment for ASD .",
+            options: ["All of the above", "Special education", "Behavior modification", "Social skills therapies"],
+            answer: "All of the above"
+        },
+        {
+            question: "One of the following causes of Autism in a child",
+            options: ["Structural or functional damage of central nervous system", "Genetic conditions", "Abnormal development of brain", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "One of the following causes of disability during birth",
+            options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
+            answer: "Effects of forceps delivery",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "Deficiency of iodine leads to deficiency of",
+            options: ["Thyroxine hormone", "Aldesterone hormone", "Testosterone hormone", "Prolactin hormone"],
+            answer: "Thyroxine hormone",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26", "Quizzes"]
+        },
+        {
+            question: "When children are not properly immunized, they become susceptible to infectious diseases like ......... which can cause hearing impairment",
+            options: ["Mumps", "Polio", "Rubella", "Measles"],
+            answer: "Mumps",
+            repeatCount: 2,
+            repeatedIn: ["Textbook Questions", "Midterm 26"]
+        },
+        {
+            question: "Children with Sensory Alteration include the following except",
+            options: ["Communication Impairment", "Attention deficit hyperactivity disorder", "Hearing impairment", "Visual impairment"],
+            answer: "Attention deficit hyperactivity disorder",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
+        },
+        {
+            question: "................... is a neurodevelopmental disorder characterized by impaired social interaction, verbal and non-verbal communication, and repetitive behavior which adversely affects a child's educational performance.",
+            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
+            answer: "Autism",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
+        },
+        {
+            question: "The treatment model that is effective in autism is .............that is suitable to a student's developmental level of performance areas as:",
+            options: ["Medical treatment", "Educational school program", "Surgical treatment", "None of the above"],
+            answer: "Educational school program",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
+        },
+        {
+            question: "Communication is usually severely impaired in children .....",
+            options: ["Autism", "cataract", "Cerebral palsy", "Attention deficit hyperactivity disorder"],
+            answer: "Autism",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
+        },
+        {
+            question: "One of the following causes of disability after birth except",
+            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
+            answer: "Effects of forceps delivery",
+            repeatCount: 4,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "........... is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
+            options: ["Disability", "Trauma", "Injury", "Difficulty"],
+            answer: "Disability",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "It is important to acknowledge and treat children with special needs ........... each in a manner appropriate to their",
+            options: ["Age", "Size", "Weight", "Width"],
+            answer: "Age",
+            repeatCount: 2,
+            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
+        },
         {
             question: "One of the following causes of disability during birth",
             options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
@@ -17294,195 +17480,16 @@ const questionBank = {
             answer: "Effects of forceps delivery",
             repeatCount: 4,
             repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "Which behavior is commonly observed in children with autism?",
-            options: ["Repetitive hand flapping", "Excessive social interaction", "Advanced social communication", "Frequent smiling at strangers"],
-            answer: "Repetitive hand flapping"
-        },
-        {
-            question: "One of the following causes of disability after birth except",
-            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
-            answer: "Effects of forceps delivery",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "Autism Spectrum Disorder (ASD) is primarily characterized by:",
-            options: ["Intellectual disability only", "Impaired social communication and restricted, repetitive behaviors", "Hearing impairment", "Motor weakness"],
-            answer: "Impaired social communication and restricted, repetitive behaviors"
-        },
-        {
-            question: "At what age do signs of autism usually become apparent?",
-            options: ["Before 3 years", "5–7 years", "8–10 years", "Adolescence"],
-            answer: "Before 3 years"
-        },
-        {
-            question: "Which of the following is an early sign of autism?",
-            options: ["Poor eye contact", "Excessive talking", "Frequent crying only", "Increased appetite"],
-            answer: "Poor eye contact"
-        },
-        {
-            question: "Deficiency of calcium can cause........... in children",
-            options: ["Hearing loss", "Altered Communication", "Visual loss", "Bone malformation"],
-            answer: "Bone malformation"
-        },
-        {
-            question: "Which of the following is NOT a typical feature of autism?",
-            options: ["Repetitive movements", "Difficulty with social interaction", "Restricted interests", "Progressive loss of muscle strength"],
-            answer: "Progressive loss of muscle strength"
-        },
-        {
-            question: "Which of the following is a characteristic of autism?",
-            options: ["Difficulty understanding social cues", "Complete loss of hearing", "Muscle paralysis", "Visual impairment"],
-            answer: "Difficulty understanding social cues"
-        },
-        {
-            question: "........... is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
-            options: ["Disability", "Trauma", "Injury", "Difficulty"],
-            answer: "Disability",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "It is important to acknowledge and treat children with special needs ........... each in a manner appropriate to their",
-            options: ["Age", "Size", "Weight", "Width"],
-            answer: "Age",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "One of the following causes of disability during birth",
-            options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
-            answer: "Effects of forceps delivery",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "Symptoms of autism can shows up during a child's first .......... years of life",
-            options: ["3", "5", "4", "2"],
-            answer: "3",
-            repeatCount: 2,
-            repeatedIn: ["Midterm 26", "Quizzes"]
-        },
-        {
-            question: "One of the following Behavioral or Emotional disorder",
-            options: ["Visual Impairment", "Hearing Impairment", "Attention deficit hyperactivity disorder", "Communication Impairment"],
-            answer: "Attention deficit hyperactivity disorder"
-        },
-        {
-            question: "One of the following treatment for ASD .",
-            options: ["All of the above", "Special education", "Behavior modification", "Social skills therapies"],
-            answer: "All of the above"
-        },
-        {
-            question: "One of the following causes of Autism in a child",
-            options: ["Structural or functional damage of central nervous system", "Genetic conditions", "Abnormal development of brain", "All of the above"],
-            answer: "All of the above"
-        },
-        {
-            question: "One of the following causes of disability during birth",
-            options: ["Effects of forceps delivery", "Effects of Malnutrition", "Effect of endocrine glands", "Effects of Accident"],
-            answer: "Effects of forceps delivery",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "Deficiency of iodine leads to deficiency of",
-            options: ["Thyroxine hormone", "Aldesterone hormone", "Testosterone hormone", "Prolactin hormone"],
-            answer: "Thyroxine hormone",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26", "Quizzes"]
-        },
-        {
-            question: "When children are not properly immunized, they become susceptible to infectious diseases like ......... which can cause hearing impairment",
-            options: ["Mumps", "Polio", "Rubella", "Measles"],
-            answer: "Mumps",
-            repeatCount: 2,
-            repeatedIn: ["Textbook Questions", "Midterm 26"]
-        },
-        {
-            question: "Children with Sensory Alteration include the following except",
-            options: ["Communication Impairment", "Attention deficit hyperactivity disorder", "Hearing impairment", "Visual impairment"],
-            answer: "Attention deficit hyperactivity disorder",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
-        },
-        {
-            question: "................... is a neurodevelopmental disorder characterized by impaired social interaction, verbal and non-verbal communication, and repetitive behavior which adversely affects a child's educational performance.",
-            options: ["Mental retardation", "Cerebral palsy", "Autism", "Down syndrome"],
-            answer: "Autism",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
-        },
-        {
-            question: "The treatment model that is effective in autism is .............that is suitable to a student's developmental level of performance areas as:",
-            options: ["Medical treatment", "Educational school program", "Surgical treatment", "None of the above"],
-            answer: "Educational school program",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
-        },
-        {
-            question: "Communication is usually severely impaired in children .....",
-            options: ["Autism", "cataract", "Cerebral palsy", "Attention deficit hyperactivity disorder"],
-            answer: "Autism",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
-        },
-        {
-            question: "One of the following causes of disability after birth except",
-            options: ["Effects of forceps delivery", "Effect of endocrine glands", "Effects of Malnutrition", "Effects of Accident"],
-            answer: "Effects of forceps delivery",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "........... is the consequence of an impairment that may be physical, cognitive, mental, sensory, emotional, developmental, or some combination of these.",
-            options: ["Disability", "Trauma", "Injury", "Difficulty"],
-            answer: "Disability",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "It is important to acknowledge and treat children with special needs ........... each in a manner appropriate to their",
-            options: ["Age", "Size", "Weight", "Width"],
-            answer: "Age",
-            repeatCount: 2,
-            repeatedIn: ["Midterm Retake 26", "Midterm 26"]
-        },
-        {
-            question: "..... Communication is usually severely impqired in children",
-            options: ["Cerebral palsy", "Attention deficit hyperactivity disorder", "Autism", "cataract"],
-            answer: "Autism"
-        },
-        {
-            question: "When children are not properly immunized, they become usceptible to infectious diseases like .......... which can cause hearing impairment",
-            options: ["Mumps", "Polio", "Rubella", "Measles"],
-            answer: "Mumps"
-        },
-        {
-            question: "Deficiency of iodine leads to deficiency of",
-            options: ["Thyroxine hormone", "Aldesterone hormone", "Testosterone hormone", "Prolactin hormone"],
-            answer: "Thyroxine hormone",
-            repeatCount: 4,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26", "Quizzes"]
-        },
-        {
-            question: "Deficiency of vitamin 'A' can cause........... In children",
-            options: ["Hearing loss", "Altered Communication", "Visual loss", "Effect language"],
-            answer: "Visual loss",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Quizzes"]
-        },
-        {
-            question: "Symptoms of autism can shows up during a child's first .......... years of life",
-            options: ["3", "5", "4", "2"],
-            answer: "3",
-            repeatCount: 2,
-            repeatedIn: ["Midterm 26", "Quizzes"]
         }
         ],
         tf: [
+        {
+            question: "Communication is usually severely impaired in children with autism.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 3,
+            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
+        },
         {
             question: "Ideally children should be with other children who have similar needs and not in adult wards unless necessary.",
             options: ["True", "False"],
@@ -17712,273 +17719,11 @@ const questionBank = {
             answer: "False",
             repeatCount: 2,
             repeatedIn: ["Textbook Questions", "Previous Years Compilation"]
-        },
-        {
-            question: "Communication is usually severely impaired in children with autism.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm 26"]
         }
         ]
     },
     stressAndCoping: {
         mcq: [
-        {
-            question: "Which of the following is a cognitive approach to managing stress?",
-            options: ["Changing negative thought patterns to positive ones", "Maintaining a healthy diet", "Engaging in regular exercise", "Deep breathing exercises"],
-            answer: "Changing negative thought patterns to positive ones"
-        },
-        {
-            question: "Deep breathing exercises help reduce stress by:",
-            options: ["Activating the body's relaxation response", "Increasing heart rate", "Decreasing oxygen levels in the body", "Suppressing emotions"],
-            answer: "Activating the body's relaxation response"
-        },
-        {
-            question: "Which of the following statements about coping is true?",
-            options: ["Coping strategies can vary depending on the situation and individual preferences", "Coping is only necessary for severe stress", "Avoiding stress is the best way to cope", "Everyone uses the same coping strategies effectively"],
-            answer: "Coping strategies can vary depending on the situation and individual preferences"
-        },
-        {
-            question: "a common physical symptom of stress",
-            options: ["Improved sleep quality", "Increased energy levels", "Decreased heart rate", "Muscle tension"],
-            answer: "Muscle tension"
-        },
-        {
-            question: "What is the role of social support in managing stress?",
-            options: ["Sharing concerns and receiving emotional help", "Avoiding discussions about stress", "Ignoring advice from others", "Isolating oneself from others"],
-            answer: "Sharing concerns and receiving emotional help"
-        },
-        {
-            question: "Which of the following relaxation techniques involves tensing and releasing muscles systematically?",
-            options: ["Deep breathing", "Guided imagery", "Progressive muscle relaxation", "Meditation"],
-            answer: "Progressive muscle relaxation"
-        },
-        {
-            question: "Avoiding caffeine and alcohol can help manage stress by:",
-            options: ["Suppressing appetite", "Increasing blood pressure", "Enhancing relaxation and promoting better sleep", "Reducing the body's natural stress response"],
-            answer: "Enhancing relaxation and promoting better sleep"
-        },
-        {
-            question: "Which of the following is an example of adaptive coping?",
-            options: ["Turning to unhealthy habits like smoking or drinking", "Overworking to avoid thinking about the problem", "Dairy writing to express emotions and gain clarity", "Ignoring the issue and hoping it goes away"],
-            answer: "Dairy writing to express emotions and gain clarity",
-            repeatCount: 4,
-            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26", "Midterm 26 Make-up Exam"]
-        },
-        {
-            question: "Which of the following is an example of time management to reduce stress?",
-            options: ["Prioritizing tasks and creating a schedule", "Ignoring deadlines and commitments", "Taking on more tasks than you can handle", "Delaying tasks until the last minute"],
-            answer: "Prioritizing tasks and creating a schedule"
-        },
-        {
-            question: "stress management is:",
-            options: ["Ignoring stress and focusing on work", "Learning techniques to cope with and reduce stress", "Avoiding all stressful situations", "Eliminating emotions altogether"],
-            answer: "Learning techniques to cope with and reduce stress",
-            repeatCount: 3,
-            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
-        },
-        {
-            question: "Which of the following is an effective stress management technique?",
-            options: ["Regular exercise", "substance abuse", "Overeating", "Avoiding responsibilities"],
-            answer: "Regular exercise"
-        },
-        {
-            question: "the primary goal of stress management techniques",
-            options: ["To suppress emotional responses", "To eliminate all stress", "To reduce the impact of stressors on well-being", "To prevent exposure to stressors entirely"],
-            answer: "To reduce the impact of stressors on well-being"
-        },
-        {
-            question: "Which type of stressor is considered the most difficult to cope with?",
-            options: ["Mild stressors", "Physical stressors", "Anticipated stressors", "Chronic stressors"],
-            answer: "Chronic stressors"
-        },
-        {
-            question: "What is a key characteristic of healthy coping mechanisms?",
-            options: ["They involve avoidance of the stressor entirely", "They help an individual effectively manage stress and adapt positively", "They increase stress levels temporarily to build tolerance", "They provide immediate relief with no long-term benefits"],
-            answer: "They help an individual effectively manage stress and adapt positively"
-        },
-        {
-            question: "Chronic stress can contribute to all of the following EXCEPT",
-            options: ["Heart disease", "Depression", "Improved immune response", "Digestive problems"],
-            answer: "Improved immune response"
-        },
-        {
-            question: "Events that produce physical and psychological demands on a person",
-            options: ["stressor", "stress"],
-            answer: "stressor"
-        },
-        {
-            question: "imagine that you're offered a career promotion that will mean a large increase in pay, but you will have to move to a city that you hate.",
-            options: ["A conflict with approach avoidance movements", "Avoidance- avoidance conflict"],
-            answer: "A conflict with approach avoidance movements"
-        },
-        {
-            question: "It involves choosing between two or more desirable goal",
-            options: ["Double approach conflict", "Avoidance -avoidance conflict"],
-            answer: "Double approach conflict"
-        },
-        {
-            question: "the first stage of selye's stress adaptation theory is",
-            options: ["exhaustion", "alarm reaction", "resistance stage"],
-            answer: "alarm reaction"
-        },
-        {
-            question: "evaluation of the extent to which a stressful event is called",
-            options: ["alarm", "appraisal", "harm or threats", "challenge"],
-            answer: "appraisal"
-        },
-        {
-            question: "anticipation of loss that has not yet occurred during stress is:",
-            options: ["challenge", "appraisal", "threats"],
-            answer: "threats"
-        },
-        {
-            question: "use of behavioral strategies to reduce stress and improve coping skills is",
-            options: ["stress appraisal", "stress manegment", "stress coping", "stress reaction"],
-            answer: "stress manegment",
-            repeatCount: 3,
-            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
-        },
-        {
-            question: "a diffuse, vague feelings of fear and apprehension is",
-            options: ["stress", "anexiety", "fear", "conflict"],
-            answer: "anexiety"
-        },
-        {
-            question: "the person focuses only on immediate concern and sees, hears & grasps less in",
-            options: ["mild anxiety", "moderate anxiety", "sever anxiety"],
-            answer: "moderate anxiety"
-        },
-        {
-            question: "crying, sleeping, eating, yawning and laughing are considered as",
-            options: ["coping mechanism", "stress manegement", "defense mechanism"],
-            answer: "coping mechanism"
-        },
-        {
-            question: "Changing goals, way of operation, or scarifying aspects of personal needs are",
-            options: ["-Compromise", "coping", "avoidance"],
-            answer: "-Compromise"
-        },
-        {
-            question: "The person remains emotionally uninvolved by withdrawing from a situation is form of",
-            options: ["defense mechanisms", "coping mechanisms", "stress manegement"],
-            answer: "defense mechanisms"
-        },
-        {
-            question: "Use of strategies to reduce stress and improve coping skills is",
-            options: ["Stress appraisal", "stress management", "stress reaction", "Stress coping"],
-            answer: "stress management"
-        },
-        {
-            question: "Cognitive strategies for stress management include",
-            options: ["Taking vacations", "Thought stopping", "Meditation", "Stress awareness log"],
-            answer: "Thought stopping"
-        },
-        {
-            question: "It provides the energy needed to carryout the tasks involved is living",
-            options: ["normal anxiety", "abnormal anxiety", "stress", "fear"],
-            answer: "normal anxiety"
-        },
-        {
-            question: "Events that produce physical and psychological demands on a person and brings about the stress reaction is a",
-            options: ["anxiety", "burnout", "stressors", "stress"],
-            answer: "stressors"
-        },
-        {
-            question: "Mind - body based strategies for stress management include",
-            options: ["Stress awareness log", "Taking vacations", "Meditation", "Thought stopping"],
-            answer: "Meditation"
-        },
-        {
-            question: "is reaction to specific danger, objective threats (external danger) which the person and other recognize it",
-            options: ["stress", "fear"],
-            answer: "fear"
-        },
-        {
-            question: "Is associated with awe & terror, Complete loss of control, inability to communicate or function.",
-            options: ["panic anxiety", "severe anxiety", "mild anxiety", "moderate anxiety"],
-            answer: "panic anxiety"
-        },
-        {
-            question: "A good way to prevent stress is...",
-            options: ["Sleeping for long hours", "Drinking beverages high in caffeine", "Increase anxiety sources", "Getting enough sleep and a proper diet"],
-            answer: "Getting enough sleep and a proper diet"
-        },
-        {
-            question: "Death of spouse, divorce, job or academic failure are examples of",
-            options: ["situational crisis", "maturational crisis", "Adventitious crises"],
-            answer: "situational crisis"
-        },
-        {
-            question: "Is a short - term strategic therapy with action - oriented interventions that focus on solving the immediate problem.",
-            options: ["shock", "stress", "crisis intervention"],
-            answer: "crisis intervention"
-        },
-        {
-            question: "Anxiety is a:",
-            options: ["reaction to specific danger, objective threats (external danger) which the person recognize it", "normal physiological and psychological response to situations", "feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat whose actual source is unknown", "Events that produce physical and psychological demands on a person"],
-            answer: "feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat whose actual source is unknown",
-            repeatCount: 3,
-            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
-        },
-        {
-            question: "Panic anxiety: Is associated with:",
-            options: ["Complete loss of control, inability to communicate or function.", "The person sees, hears & grasps more than before.", "Motivates learning & produces growth & creativity"],
-            answer: "Complete loss of control, inability to communicate or function."
-        },
-        {
-            question: "relaxation process that makes you consciously relax your body and focus your mind on one specific thought for an extended period of time is called.....",
-            options: ["visualization", "meditation", "biofeedback"],
-            answer: "meditation"
-        },
-        {
-            question: "you're offered a career promotion that will mean a large increase in pay, but you will have to move to a city that you hate it is an example for....",
-            options: ["approach - avoidance conflict", "avoidance avoidance conflict"],
-            answer: "approach - avoidance conflict"
-        },
-        {
-            question: "Negative effects of a higher levels of anxiety, including",
-            options: ["low anxiety levels", "positive coping mechanisms", "job satisfaction", "negative coping mechanisms"],
-            answer: "negative coping mechanisms"
-        },
-        {
-            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances considered as:",
-            options: ["Physiologic stressors", "personal stressors", "environmental stressors", "Social Stressors"],
-            answer: "Physiologic stressors"
-        },
-        {
-            question: "effect of burnout include :",
-            options: ["easily agitated, increased irritability, insensitivity", "high self esteem", "positive coping strategies"],
-            answer: "easily agitated, increased irritability, insensitivity"
-        },
-        {
-            question: "risk factors of burnout include",
-            options: ["decrease exhaution", "improve self wellbeing", "decreases duties", "self-criticism, idealism, work and life imbalance"],
-            answer: "self-criticism, idealism, work and life imbalance"
-        },
-        {
-            question: "Demands to adjust as weather, noise, crowding considered as",
-            options: ["Social Stressors", "Environmental stressors", "Personal stressors", "Physiologic stressors"],
-            answer: "Environmental stressors"
-        },
-        {
-            question: "................is a normal physiological and psychological response to situations that threaten",
-            options: ["Anxiety", "stress", "exhaustion", "stressors"],
-            answer: "stress"
-        },
-        {
-            question: "A normal physiological and psychological response to situations that threaten or challenge the individual and require some kind of adjustment is called:",
-            options: ["Stress", "Frustration", "Conflict", "Stressor"],
-            answer: "Stress",
-            repeatCount: 3,
-            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26"]
-        },
-        {
-            question: "Death of spouse, divorce, job or academic failure, considered as",
-            options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "stress management"],
-            answer: "Situational crisis"
-        },
         {
             question: "A nurse who is already overloaded learns to refuse additional responsibilities when she is close to her limits. Which strategy for avoiding unnecessary stress is she using?",
             options: ["Hydrotherapy", "Being assertive", "Controlling the environment", "Avoiding stressful people"],
@@ -18335,6 +18080,261 @@ const questionBank = {
             answer: "feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat whose actual source is unknown",
             repeatCount: 3,
             repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
+        },
+        {
+            question: "Which of the following is a cognitive approach to managing stress?",
+            options: ["Changing negative thought patterns to positive ones", "Maintaining a healthy diet", "Engaging in regular exercise", "Deep breathing exercises"],
+            answer: "Changing negative thought patterns to positive ones"
+        },
+        {
+            question: "Deep breathing exercises help reduce stress by:",
+            options: ["Activating the body's relaxation response", "Increasing heart rate", "Decreasing oxygen levels in the body", "Suppressing emotions"],
+            answer: "Activating the body's relaxation response"
+        },
+        {
+            question: "Which of the following statements about coping is true?",
+            options: ["Coping strategies can vary depending on the situation and individual preferences", "Coping is only necessary for severe stress", "Avoiding stress is the best way to cope", "Everyone uses the same coping strategies effectively"],
+            answer: "Coping strategies can vary depending on the situation and individual preferences"
+        },
+        {
+            question: "a common physical symptom of stress",
+            options: ["Improved sleep quality", "Increased energy levels", "Decreased heart rate", "Muscle tension"],
+            answer: "Muscle tension"
+        },
+        {
+            question: "What is the role of social support in managing stress?",
+            options: ["Sharing concerns and receiving emotional help", "Avoiding discussions about stress", "Ignoring advice from others", "Isolating oneself from others"],
+            answer: "Sharing concerns and receiving emotional help"
+        },
+        {
+            question: "Which of the following relaxation techniques involves tensing and releasing muscles systematically?",
+            options: ["Deep breathing", "Guided imagery", "Progressive muscle relaxation", "Meditation"],
+            answer: "Progressive muscle relaxation"
+        },
+        {
+            question: "Avoiding caffeine and alcohol can help manage stress by:",
+            options: ["Suppressing appetite", "Increasing blood pressure", "Enhancing relaxation and promoting better sleep", "Reducing the body's natural stress response"],
+            answer: "Enhancing relaxation and promoting better sleep"
+        },
+        {
+            question: "Which of the following is an example of adaptive coping?",
+            options: ["Turning to unhealthy habits like smoking or drinking", "Overworking to avoid thinking about the problem", "Dairy writing to express emotions and gain clarity", "Ignoring the issue and hoping it goes away"],
+            answer: "Dairy writing to express emotions and gain clarity",
+            repeatCount: 4,
+            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26", "Midterm 26 Make-up Exam"]
+        },
+        {
+            question: "Which of the following is an example of time management to reduce stress?",
+            options: ["Prioritizing tasks and creating a schedule", "Ignoring deadlines and commitments", "Taking on more tasks than you can handle", "Delaying tasks until the last minute"],
+            answer: "Prioritizing tasks and creating a schedule"
+        },
+        {
+            question: "stress management is:",
+            options: ["Ignoring stress and focusing on work", "Learning techniques to cope with and reduce stress", "Avoiding all stressful situations", "Eliminating emotions altogether"],
+            answer: "Learning techniques to cope with and reduce stress",
+            repeatCount: 3,
+            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
+        },
+        {
+            question: "Which of the following is an effective stress management technique?",
+            options: ["Regular exercise", "substance abuse", "Overeating", "Avoiding responsibilities"],
+            answer: "Regular exercise"
+        },
+        {
+            question: "the primary goal of stress management techniques",
+            options: ["To suppress emotional responses", "To eliminate all stress", "To reduce the impact of stressors on well-being", "To prevent exposure to stressors entirely"],
+            answer: "To reduce the impact of stressors on well-being"
+        },
+        {
+            question: "Which type of stressor is considered the most difficult to cope with?",
+            options: ["Mild stressors", "Physical stressors", "Anticipated stressors", "Chronic stressors"],
+            answer: "Chronic stressors"
+        },
+        {
+            question: "What is a key characteristic of healthy coping mechanisms?",
+            options: ["They involve avoidance of the stressor entirely", "They help an individual effectively manage stress and adapt positively", "They increase stress levels temporarily to build tolerance", "They provide immediate relief with no long-term benefits"],
+            answer: "They help an individual effectively manage stress and adapt positively"
+        },
+        {
+            question: "Chronic stress can contribute to all of the following EXCEPT",
+            options: ["Heart disease", "Depression", "Improved immune response", "Digestive problems"],
+            answer: "Improved immune response"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person",
+            options: ["stressor", "stress"],
+            answer: "stressor"
+        },
+        {
+            question: "imagine that you're offered a career promotion that will mean a large increase in pay, but you will have to move to a city that you hate.",
+            options: ["A conflict with approach avoidance movements", "Avoidance- avoidance conflict"],
+            answer: "A conflict with approach avoidance movements"
+        },
+        {
+            question: "It involves choosing between two or more desirable goal",
+            options: ["Double approach conflict", "Avoidance -avoidance conflict"],
+            answer: "Double approach conflict"
+        },
+        {
+            question: "the first stage of selye's stress adaptation theory is",
+            options: ["exhaustion", "alarm reaction", "resistance stage"],
+            answer: "alarm reaction"
+        },
+        {
+            question: "evaluation of the extent to which a stressful event is called",
+            options: ["alarm", "appraisal", "harm or threats", "challenge"],
+            answer: "appraisal"
+        },
+        {
+            question: "anticipation of loss that has not yet occurred during stress is:",
+            options: ["challenge", "appraisal", "threats"],
+            answer: "threats"
+        },
+        {
+            question: "use of behavioral strategies to reduce stress and improve coping skills is",
+            options: ["stress appraisal", "stress manegment", "stress coping", "stress reaction"],
+            answer: "stress manegment",
+            repeatCount: 3,
+            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
+        },
+        {
+            question: "a diffuse, vague feelings of fear and apprehension is",
+            options: ["stress", "anexiety", "fear", "conflict"],
+            answer: "anexiety"
+        },
+        {
+            question: "the person focuses only on immediate concern and sees, hears & grasps less in",
+            options: ["mild anxiety", "moderate anxiety", "sever anxiety"],
+            answer: "moderate anxiety"
+        },
+        {
+            question: "crying, sleeping, eating, yawning and laughing are considered as",
+            options: ["coping mechanism", "stress manegement", "defense mechanism"],
+            answer: "coping mechanism"
+        },
+        {
+            question: "Changing goals, way of operation, or scarifying aspects of personal needs are",
+            options: ["-Compromise", "coping", "avoidance"],
+            answer: "-Compromise"
+        },
+        {
+            question: "The person remains emotionally uninvolved by withdrawing from a situation is form of",
+            options: ["defense mechanisms", "coping mechanisms", "stress manegement"],
+            answer: "defense mechanisms"
+        },
+        {
+            question: "Use of strategies to reduce stress and improve coping skills is",
+            options: ["Stress appraisal", "stress management", "stress reaction", "Stress coping"],
+            answer: "stress management"
+        },
+        {
+            question: "Cognitive strategies for stress management include",
+            options: ["Taking vacations", "Thought stopping", "Meditation", "Stress awareness log"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "It provides the energy needed to carryout the tasks involved is living",
+            options: ["normal anxiety", "abnormal anxiety", "stress", "fear"],
+            answer: "normal anxiety"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person and brings about the stress reaction is a",
+            options: ["anxiety", "burnout", "stressors", "stress"],
+            answer: "stressors"
+        },
+        {
+            question: "Mind - body based strategies for stress management include",
+            options: ["Stress awareness log", "Taking vacations", "Meditation", "Thought stopping"],
+            answer: "Meditation"
+        },
+        {
+            question: "is reaction to specific danger, objective threats (external danger) which the person and other recognize it",
+            options: ["stress", "fear"],
+            answer: "fear"
+        },
+        {
+            question: "Is associated with awe & terror, Complete loss of control, inability to communicate or function.",
+            options: ["panic anxiety", "severe anxiety", "mild anxiety", "moderate anxiety"],
+            answer: "panic anxiety"
+        },
+        {
+            question: "A good way to prevent stress is...",
+            options: ["Sleeping for long hours", "Drinking beverages high in caffeine", "Increase anxiety sources", "Getting enough sleep and a proper diet"],
+            answer: "Getting enough sleep and a proper diet"
+        },
+        {
+            question: "Death of spouse, divorce, job or academic failure are examples of",
+            options: ["situational crisis", "maturational crisis", "Adventitious crises"],
+            answer: "situational crisis"
+        },
+        {
+            question: "Is a short - term strategic therapy with action - oriented interventions that focus on solving the immediate problem.",
+            options: ["shock", "stress", "crisis intervention"],
+            answer: "crisis intervention"
+        },
+        {
+            question: "Anxiety is a:",
+            options: ["reaction to specific danger, objective threats (external danger) which the person recognize it", "normal physiological and psychological response to situations", "feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat whose actual source is unknown", "Events that produce physical and psychological demands on a person"],
+            answer: "feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat whose actual source is unknown",
+            repeatCount: 3,
+            repeatedIn: ["Previous Years Compilation", "Midterm 26", "Midterm 26 Make-up Exam"]
+        },
+        {
+            question: "Panic anxiety: Is associated with:",
+            options: ["Complete loss of control, inability to communicate or function.", "The person sees, hears & grasps more than before.", "Motivates learning & produces growth & creativity"],
+            answer: "Complete loss of control, inability to communicate or function."
+        },
+        {
+            question: "relaxation process that makes you consciously relax your body and focus your mind on one specific thought for an extended period of time is called.....",
+            options: ["visualization", "meditation", "biofeedback"],
+            answer: "meditation"
+        },
+        {
+            question: "you're offered a career promotion that will mean a large increase in pay, but you will have to move to a city that you hate it is an example for....",
+            options: ["approach - avoidance conflict", "avoidance avoidance conflict"],
+            answer: "approach - avoidance conflict"
+        },
+        {
+            question: "Negative effects of a higher levels of anxiety, including",
+            options: ["low anxiety levels", "positive coping mechanisms", "job satisfaction", "negative coping mechanisms"],
+            answer: "negative coping mechanisms"
+        },
+        {
+            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances considered as:",
+            options: ["Physiologic stressors", "personal stressors", "environmental stressors", "Social Stressors"],
+            answer: "Physiologic stressors"
+        },
+        {
+            question: "effect of burnout include :",
+            options: ["easily agitated, increased irritability, insensitivity", "high self esteem", "positive coping strategies"],
+            answer: "easily agitated, increased irritability, insensitivity"
+        },
+        {
+            question: "risk factors of burnout include",
+            options: ["decrease exhaution", "improve self wellbeing", "decreases duties", "self-criticism, idealism, work and life imbalance"],
+            answer: "self-criticism, idealism, work and life imbalance"
+        },
+        {
+            question: "Demands to adjust as weather, noise, crowding considered as",
+            options: ["Social Stressors", "Environmental stressors", "Personal stressors", "Physiologic stressors"],
+            answer: "Environmental stressors"
+        },
+        {
+            question: "................is a normal physiological and psychological response to situations that threaten",
+            options: ["Anxiety", "stress", "exhaustion", "stressors"],
+            answer: "stress"
+        },
+        {
+            question: "A normal physiological and psychological response to situations that threaten or challenge the individual and require some kind of adjustment is called:",
+            options: ["Stress", "Frustration", "Conflict", "Stressor"],
+            answer: "Stress",
+            repeatCount: 3,
+            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26"]
+        },
+        {
+            question: "Death of spouse, divorce, job or academic failure, considered as",
+            options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "stress management"],
+            answer: "Situational crisis"
         }
         ],
         tf: [
@@ -18522,6 +18522,198 @@ const questionBank = {
     },
     sportsCulture: {
         mcq: [
+        {
+            question: "......... هي الجانب المتكامل من التربية يعمل علي تنميه الفرد وتكيفه عن طريق الانشطة البدنيه",
+            options: ["ليس كل ما سبق", "التربية الدينية", "التربية الانسانية", "التربية البدنية"],
+            answer: "التربية البدنية",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "فى دولة ......... تقدم اعتمادات مالية عن طريق المجلس الاعلي للرياضة لمعظم الالعاب",
+            options: ["فرنسا", "الصومال", "نيجيريا", "النمسا"],
+            answer: "نيجيريا"
+        },
+        {
+            question: "في انجلترا خلال الفترة 1863 : 1894 تأسس......... رياضيا",
+            options: ["20 اتحادا", "14 اتحادا", "9 اتحادات", "16 اتحادا"],
+            answer: "16 اتحادا"
+        },
+        {
+            question: "...........لها دور فعال ومؤثر في نشر وترسيخ مبادئ الروح الرياضيه بين اللاعبيين.",
+            options: ["المبادئ", "ليس كل ما سبق", "السياسة", "الثقافة الرياضية"],
+            answer: "الثقافة الرياضية",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: ".......... لها دور فعال ومؤثر في نشر وترسيخ مبادئ الروح الرياضية بين اللاعبين.",
+            options: ["السياسة", "المبادئ", "الثقافة الرياضية", "كل ما سبق"],
+            answer: "الثقافة الرياضية",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "........هي لغه تعني الفطنه والحذاقه والذكاء وسهوله الفهم.",
+            options: ["الدراسة", "الرياضة", "ليس كل ما سبق", "الثقافة"],
+            answer: "الثقافة",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "اخذت الرياضه السمات الثقافيه المتمثله فى ادوات اللعب .............",
+            options: ["الكرات", "الاحبال", "جميع ما سبق", "العصى"],
+            answer: "جميع ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "ظهرت الرياضة في مصر في عهد",
+            options: ["المصريون القدماء", "الاحتلال الفرنسي", "محمد علي", "الاحتلال الانجليزي"],
+            answer: "المصريون القدماء",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "معني الثقافة اصطلاحا هي طريقة الحياة السائدة في المجتمع بجوانبها ......",
+            options: ["معنوية ", "مادية", "روحية", "كل ما سبق"],
+            answer: "كل ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "من أهمية الثقافة الرياضية .................",
+            options: ["زيادة الوعي للنشاط البدني", "تأصيل المعرفة النظرية للرياضة", "الانتماء", "كل ما سبق"],
+            answer: "كل ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "الثقافة الرياضية في المفهوم الحديث تعدت المفهوم البدني للبحث لتشمل المفاهيم النفسية و... ......",
+            options: ["الرياضية", "كل ما سبق", "الجمالية", "الترويحة"],
+            answer: "كل ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تقوم بعض الحكومات بمساعده الرياضة وتخصيص مبالغ لها ما عدا",
+            options: ["مصر", "أمريكا", "المانيا", "النمسا"],
+            answer: "أمريكا",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تقوم بعض الحكومات بمساعدة الرياضة وتخصيص مبالغ لها ماعدا:",
+            options: ["ألمانيا", "النمسا", "أمريكا"],
+            answer: "أمريكا",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "لا تستطيع معظم اللجان الاولمبيه الوطنيه والمؤسسات الرياضيه التخلص من النفوذ الحكومي بسبب",
+            options: ["الدعم المالي", "الاستبعاد", "القانون", "الحماية"],
+            answer: "الدعم المالي",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "يظهر التدخل الحكومي أكثر في شؤون الرياضة في الدول:",
+            options: ["النامية", "المتقدمة", "العالم الأول"],
+            answer: "النامية",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "فى دولة ................ يقدم الدعم الرياضي (الاموال) عن طريق وزاره التعليم",
+            options: ["اليابان", "فرنسا", "البرازيل", "نيجيريا"],
+            answer: "اليابان",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "فى مصر يقدم الدعم المالي للرياضة عن طريق وزارة............",
+            options: ["الإعلام", "التعليم", "الشباب والرياضة", "التعاون الدولي"],
+            answer: "الشباب والرياضة",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "في مصر يقدم الدعم المالي للرياضة عن طريق ...........:",
+            options: ["وزارة الإعلام", "وزارة التعليم", "وزارة الشباب والرياضة"],
+            answer: "وزارة الشباب والرياضة",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "أهم تنظيم رياضي فى العالم وهو اللجنة الأولمبية الدولية أنشأ في مؤتمر باريس فى ..........",
+            options: ["1984", "2004", "1994", "1894"],
+            answer: "1894",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "أهم تنظيم رياضي في العالم وهو اللجنة الأولمبية الدولية أنشئ في مؤتمر باريس في ..........:",
+            options: ["٢٣/٦/١٨٩٤", "٢٣/٣/١٩٩٤", "٣٠/١٠/١٩٨٤"],
+            answer: "٢٣/٦/١٨٩٤",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "العلاقات الرياضية الدولية تظهر في المستوى العالمى: مثل ...................كل اربع سنوات.",
+            options: ["ألعاب البحر المتوسط", "الالعاب الاولمبية", "الالعاب القارية", "البطولات المحلية"],
+            answer: "الالعاب الاولمبية",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "العلاقات الرياضية الدولية تظهر في المستوى الاقليمى: مثل اللقاءات غير المرتبطة بالنظام الاولمبي",
+            options: ["دورة البحر المتوسط", "آسيا", "أفريقيا", "جميع ما سبق"],
+            answer: "جميع ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تشكل الاتحاد الدولى لكره القدم F.I.F.A عام ......",
+            options: ["1904", "2002", "1989", "1914"],
+            answer: "1904",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تشكل الاتحاد الدولي لكرة القدم FIFA عام ......:",
+            options: ["١٩٠٤", "١٨٨٩", "١٩١٤"],
+            answer: "١٩٠٤",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تشكل الاتحاد الدولي للجمباز FIG عام .......:",
+            options: ["١٨٩٩", "١٩٨٨", "١٨٨١"],
+            answer: "١٨٨١",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تشكل الاتحاد الدولي للسباحة للهواه FINA عام",
+            options: ["1908", "1999", "2020", "1988"],
+            answer: "1908",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "من فوائد ممارسة الرياضة للجسم",
+            options: ["زيادة لياقة الجسم", "فقدان الوزن", "تحسين المزاج", "جميع ماسبق"],
+            answer: "جميع ماسبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "من فوائد ممارسة الرياضة ........",
+            options: ["تحسين الصحة", "تقوية العضلات", "تحسين الحالة النفسية", "كل ما سبق"],
+            answer: "كل ما سبق",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
         {
             question: "إن التربية تستمد أهدافها ومناهجها ونظامها وإدارتها من...؟",
             options: ["الرصيد الثقافي للمجتمع", "المدرسة", "الجامعة"],
@@ -19128,201 +19320,110 @@ const questionBank = {
             question: "الرياضة والتمارين تساعد على ........",
             options: ["تحسين الصحة", "زيادة النشاط", "تقوية الجسم", "جميع ما سبق"],
             answer: "جميع ما سبق"
-        },
-        {
-            question: "......... هي الجانب المتكامل من التربية يعمل علي تنميه الفرد وتكيفه عن طريق الانشطة البدنيه",
-            options: ["ليس كل ما سبق", "التربية الدينية", "التربية الانسانية", "التربية البدنية"],
-            answer: "التربية البدنية",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "فى دولة ......... تقدم اعتمادات مالية عن طريق المجلس الاعلي للرياضة لمعظم الالعاب",
-            options: ["فرنسا", "الصومال", "نيجيريا", "النمسا"],
-            answer: "نيجيريا"
-        },
-        {
-            question: "في انجلترا خلال الفترة 1863 : 1894 تأسس......... رياضيا",
-            options: ["20 اتحادا", "14 اتحادا", "9 اتحادات", "16 اتحادا"],
-            answer: "16 اتحادا"
-        },
-        {
-            question: "...........لها دور فعال ومؤثر في نشر وترسيخ مبادئ الروح الرياضيه بين اللاعبيين.",
-            options: ["المبادئ", "ليس كل ما سبق", "السياسة", "الثقافة الرياضية"],
-            answer: "الثقافة الرياضية",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: ".......... لها دور فعال ومؤثر في نشر وترسيخ مبادئ الروح الرياضية بين اللاعبين.",
-            options: ["السياسة", "المبادئ", "الثقافة الرياضية", "كل ما سبق"],
-            answer: "الثقافة الرياضية",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "........هي لغه تعني الفطنه والحذاقه والذكاء وسهوله الفهم.",
-            options: ["الدراسة", "الرياضة", "ليس كل ما سبق", "الثقافة"],
-            answer: "الثقافة",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "اخذت الرياضه السمات الثقافيه المتمثله فى ادوات اللعب .............",
-            options: ["الكرات", "الاحبال", "جميع ما سبق", "العصى"],
-            answer: "جميع ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "ظهرت الرياضة في مصر في عهد",
-            options: ["المصريون القدماء", "الاحتلال الفرنسي", "محمد علي", "الاحتلال الانجليزي"],
-            answer: "المصريون القدماء",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "معني الثقافة اصطلاحا هي طريقة الحياة السائدة في المجتمع بجوانبها ......",
-            options: ["معنوية ", "مادية", "روحية", "كل ما سبق"],
-            answer: "كل ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "من أهمية الثقافة الرياضية .................",
-            options: ["زيادة الوعي للنشاط البدني", "تأصيل المعرفة النظرية للرياضة", "الانتماء", "كل ما سبق"],
-            answer: "كل ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "الثقافة الرياضية في المفهوم الحديث تعدت المفهوم البدني للبحث لتشمل المفاهيم النفسية و... ......",
-            options: ["الرياضية", "كل ما سبق", "الجمالية", "الترويحة"],
-            answer: "كل ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تقوم بعض الحكومات بمساعده الرياضة وتخصيص مبالغ لها ما عدا",
-            options: ["مصر", "أمريكا", "المانيا", "النمسا"],
-            answer: "أمريكا",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تقوم بعض الحكومات بمساعدة الرياضة وتخصيص مبالغ لها ماعدا:",
-            options: ["ألمانيا", "النمسا", "أمريكا"],
-            answer: "أمريكا",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "لا تستطيع معظم اللجان الاولمبيه الوطنيه والمؤسسات الرياضيه التخلص من النفوذ الحكومي بسبب",
-            options: ["الدعم المالي", "الاستبعاد", "القانون", "الحماية"],
-            answer: "الدعم المالي",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "يظهر التدخل الحكومي أكثر في شؤون الرياضة في الدول:",
-            options: ["النامية", "المتقدمة", "العالم الأول"],
-            answer: "النامية",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "فى دولة ................ يقدم الدعم الرياضي (الاموال) عن طريق وزاره التعليم",
-            options: ["اليابان", "فرنسا", "البرازيل", "نيجيريا"],
-            answer: "اليابان",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "فى مصر يقدم الدعم المالي للرياضة عن طريق وزارة............",
-            options: ["الإعلام", "التعليم", "الشباب والرياضة", "التعاون الدولي"],
-            answer: "الشباب والرياضة",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "في مصر يقدم الدعم المالي للرياضة عن طريق ...........:",
-            options: ["وزارة الإعلام", "وزارة التعليم", "وزارة الشباب والرياضة"],
-            answer: "وزارة الشباب والرياضة",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "أهم تنظيم رياضي فى العالم وهو اللجنة الأولمبية الدولية أنشأ في مؤتمر باريس فى ..........",
-            options: ["1984", "2004", "1994", "1894"],
-            answer: "1894",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "أهم تنظيم رياضي في العالم وهو اللجنة الأولمبية الدولية أنشئ في مؤتمر باريس في ..........:",
-            options: ["٢٣/٦/١٨٩٤", "٢٣/٣/١٩٩٤", "٣٠/١٠/١٩٨٤"],
-            answer: "٢٣/٦/١٨٩٤",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "العلاقات الرياضية الدولية تظهر في المستوى العالمى: مثل ...................كل اربع سنوات.",
-            options: ["ألعاب البحر المتوسط", "الالعاب الاولمبية", "الالعاب القارية", "البطولات المحلية"],
-            answer: "الالعاب الاولمبية",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "العلاقات الرياضية الدولية تظهر في المستوى الاقليمى: مثل اللقاءات غير المرتبطة بالنظام الاولمبي",
-            options: ["دورة البحر المتوسط", "آسيا", "أفريقيا", "جميع ما سبق"],
-            answer: "جميع ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تشكل الاتحاد الدولى لكره القدم F.I.F.A عام ......",
-            options: ["1904", "2002", "1989", "1914"],
-            answer: "1904",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تشكل الاتحاد الدولي لكرة القدم FIFA عام ......:",
-            options: ["١٩٠٤", "١٨٨٩", "١٩١٤"],
-            answer: "١٩٠٤",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تشكل الاتحاد الدولي للجمباز FIG عام .......:",
-            options: ["١٨٩٩", "١٩٨٨", "١٨٨١"],
-            answer: "١٨٨١",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تشكل الاتحاد الدولي للسباحة للهواه FINA عام",
-            options: ["1908", "1999", "2020", "1988"],
-            answer: "1908",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "من فوائد ممارسة الرياضة للجسم",
-            options: ["زيادة لياقة الجسم", "فقدان الوزن", "تحسين المزاج", "جميع ماسبق"],
-            answer: "جميع ماسبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "من فوائد ممارسة الرياضة ........",
-            options: ["تحسين الصحة", "تقوية العضلات", "تحسين الحالة النفسية", "كل ما سبق"],
-            answer: "كل ما سبق",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
         }
         ],
         tf: [
+        {
+            question: "أن تنظيم الدورات الاولمبية يحتاج إلى تكاليف قليلة",
+            options: ["صح", "خطأ"],
+            answer: "خطأ",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "الحكومات لا تتدخل في المساعدة في تدعيم الرياضة ونشرها.",
+            options: ["صح", "خطأ"],
+            answer: "خطأ"
+        },
+        {
+            question: "الرياضة لا تساعد في دعم وتوطيد العلاقات السياسية والاقتصادية والاجتماعية بين الدول.",
+            options: ["صح", "خطأ"],
+            answer: "خطأ"
+        },
+        {
+            question: "عملية نقل الثقافة عملية ضرورية لاستمرار النظام الاجتماعي",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "إن التربية تقوم بدور هام في أحداث التوازن بين عناصر البيئة الاجتماعية",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تُعرف الرياضه بأنها احد اشكال الرقي للمظاهر الحركيه للانسان",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "التربية جزء لا يتجزأ من ثقافة المجتمع",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "للثقافه الرياضيه اثر واضح علي الجانب البدني والذهني.",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تمتاز الثقافة الاجتماعية بأنها متطورة ومتغيرة ونامية بإستمرار",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "الدورات الاولمبية تقام كل أربع سنوات",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "من أهداف الألعاب الأولمبية خلق الوئام والتعاون الدولي عن طريق الرياضة.",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تنظيم الدورات الأولمبية يحتاج تكاليف قليلة.",
+            options: ["صح", "خطأ"],
+            answer: "خطأ",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "تنظيم الدورات الأولمبية يحتاج تكاليف باهظة.",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "من أهمية الرياضة والتمارين أنها تجدد الشباب وتعطي سنًا بيولوجيًا أصغر من السن الزمني.",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
+        {
+            question: "ممكن البدء برياضة المشي في أي عمر.",
+            options: ["صح", "خطأ"],
+            answer: "صح",
+            repeatCount: 2,
+            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
+        },
         {
             question: "عملية نقل الثقافة ضرورية لاستمرار النظام الاجتماعي.",
             options: ["صح", "خطأ"],
@@ -19743,107 +19844,6 @@ const questionBank = {
             question: "من الصفات البدنية التي تندرج تحت نظام الطاقة الهوائي تحمل السرعة.",
             options: ["صح", "خطأ"],
             answer: "خطأ"
-        },
-        {
-            question: "أن تنظيم الدورات الاولمبية يحتاج إلى تكاليف قليلة",
-            options: ["صح", "خطأ"],
-            answer: "خطأ",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "الحكومات لا تتدخل في المساعدة في تدعيم الرياضة ونشرها.",
-            options: ["صح", "خطأ"],
-            answer: "خطأ"
-        },
-        {
-            question: "الرياضة لا تساعد في دعم وتوطيد العلاقات السياسية والاقتصادية والاجتماعية بين الدول.",
-            options: ["صح", "خطأ"],
-            answer: "خطأ"
-        },
-        {
-            question: "عملية نقل الثقافة عملية ضرورية لاستمرار النظام الاجتماعي",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "إن التربية تقوم بدور هام في أحداث التوازن بين عناصر البيئة الاجتماعية",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تُعرف الرياضه بأنها احد اشكال الرقي للمظاهر الحركيه للانسان",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "التربية جزء لا يتجزأ من ثقافة المجتمع",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "للثقافه الرياضيه اثر واضح علي الجانب البدني والذهني.",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تمتاز الثقافة الاجتماعية بأنها متطورة ومتغيرة ونامية بإستمرار",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الأول - مفاهيم الثقافة والتربية والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "الدورات الاولمبية تقام كل أربع سنوات",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "من أهداف الألعاب الأولمبية خلق الوئام والتعاون الدولي عن طريق الرياضة.",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تنظيم الدورات الأولمبية يحتاج تكاليف قليلة.",
-            options: ["صح", "خطأ"],
-            answer: "خطأ",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "تنظيم الدورات الأولمبية يحتاج تكاليف باهظة.",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "من أهمية الرياضة والتمارين أنها تجدد الشباب وتعطي سنًا بيولوجيًا أصغر من السن الزمني.",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
-        },
-        {
-            question: "ممكن البدء برياضة المشي في أي عمر.",
-            options: ["صح", "خطأ"],
-            answer: "صح",
-            repeatCount: 2,
-            repeatedIn: ["الفصل الثالث - الصحة والرياضة", "أسئلة الميدتيرم والكويزات"]
         }
         ]
     }
@@ -19851,33 +19851,33 @@ const questionBank = {
 
 const questionSections = {
     pediatricNursing: [
-        { key: "mid-term-2025-second-term", name: "Mid-Term 2025 (Second term)", mcq: [0, 49], tf: [0, 3] },
-        { key: "quizzes", name: "Quizzes", mcq: [49, 142], tf: [3, 4] },
+        { key: "quizzes", name: "Quizzes", mcq: [0, 93], tf: [0, 1] },
+        { key: "mid-term-2025-second-term", name: "Mid-Term 2025 (Second term)", mcq: [93, 142], tf: [1, 4] },
         { key: "mid-term-2025-first-term", name: "Mid-Term 2025 (First term)", mcq: [142, 160], tf: [4, 4] },
         { key: "mid-term-2024-summer", name: "Mid-Term 2024 (Summer)", mcq: [160, 187], tf: [4, 4] },
         { key: "mid-term-2024-second-term-absentees", name: "Mid-Term 2024 (Second term) - absentees", mcq: [187, 204], tf: [4, 4] },
-        { key: "important-questions-in-lecture-2024-second-term", name: "Important questions in lecture 2024 (Second term)", mcq: [204, 243], tf: [4, 4] },
-        { key: "mid-term-2024-second-term", name: "Mid-term 2024 (Second term)", mcq: [243, 276], tf: [4, 4] },
-        { key: "mid-term-2023-second-term", name: "Mid-term 2023 (Second term)", mcq: [276, 292], tf: [4, 6] },
-        { key: "mid-term-2023-first-term", name: "Mid-term 2023 (First term)", mcq: [292, 302], tf: [6, 6] },
-        { key: "mid-term-2022-first-term", name: "Mid-term 2022 (First term)", mcq: [302, 312], tf: [6, 6] },
-        { key: "mid-term-2022-second-term", name: "Mid-term 2022 (Second term)", mcq: [312, 323], tf: [6, 10] },
-        { key: "final-2024-first-term", name: "Final 2024 (First term)", mcq: [323, 361], tf: [10, 10] },
-        { key: "final-2024-summer", name: "Final 2024 (Summer)", mcq: [361, 472], tf: [10, 26] },
-        { key: "final-2025-first-term", name: "Final 2025 (First term)", mcq: [472, 588], tf: [26, 38] },
-        { key: "final-2025-second-term", name: "Final 2025 (Second term)", mcq: [588, 682], tf: [38, 63] },
-        { key: "mid-term-2026-first-term", name: "Mid-Term 2026 (First term)", mcq: [682, 735], tf: [63, 65] },
-        { key: "growth-and-development", name: "Growth and Development", mcq: [735, 803], tf: [65, 82] },
-        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [803, 1077], tf: [82, 190] },
-        { key: "normal-newborn", name: "Normal Newborn", mcq: [1077, 1161], tf: [190, 230] },
-        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1161, 1192], tf: [230, 237] },
-        { key: "blood-disorder", name: "Blood Disorder", mcq: [1192, 1239], tf: [237, 239] },
-        { key: "communicable-disease", name: "Communicable Disease", mcq: [1239, 1259], tf: [239, 254] },
-        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [1259, 1279], tf: [254, 254] },
-        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [1279, 1297], tf: [254, 254] },
-        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [1297, 1321], tf: [254, 254] },
-        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1321, 1334], tf: [254, 268] },
-        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [1334, 1423], tf: [268, 278] }
+        { key: "mid-term-2024-second-term", name: "Mid-term 2024 (Second term)", mcq: [204, 237], tf: [4, 4] },
+        { key: "mid-term-2023-second-term", name: "Mid-term 2023 (Second term)", mcq: [237, 253], tf: [4, 6] },
+        { key: "mid-term-2023-first-term", name: "Mid-term 2023 (First term)", mcq: [253, 263], tf: [6, 6] },
+        { key: "mid-term-2022-first-term", name: "Mid-term 2022 (First term)", mcq: [263, 273], tf: [6, 6] },
+        { key: "mid-term-2022-second-term", name: "Mid-term 2022 (Second term)", mcq: [273, 284], tf: [6, 10] },
+        { key: "mid-term-2026-first-term", name: "Mid-Term 2026 (First term)", mcq: [284, 337], tf: [10, 12] },
+        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [337, 357], tf: [12, 12] },
+        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [357, 375], tf: [12, 12] },
+        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [375, 399], tf: [12, 12] },
+        { key: "final-2024-first-term", name: "Final 2024 (First term)", mcq: [399, 437], tf: [12, 12] },
+        { key: "final-2024-summer", name: "Final 2024 (Summer)", mcq: [437, 548], tf: [12, 28] },
+        { key: "final-2025-first-term", name: "Final 2025 (First term)", mcq: [548, 664], tf: [28, 40] },
+        { key: "final-2025-second-term", name: "Final 2025 (Second term)", mcq: [664, 758], tf: [40, 65] },
+        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [758, 847], tf: [65, 75] },
+        { key: "important-questions-in-lecture-2024-second-term", name: "Important questions in lecture 2024 (Second term)", mcq: [847, 886], tf: [75, 75] },
+        { key: "growth-and-development", name: "Growth and Development", mcq: [886, 954], tf: [75, 92] },
+        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [954, 1228], tf: [92, 200] },
+        { key: "normal-newborn", name: "Normal Newborn", mcq: [1228, 1312], tf: [200, 240] },
+        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1312, 1343], tf: [240, 247] },
+        { key: "blood-disorder", name: "Blood Disorder", mcq: [1343, 1390], tf: [247, 249] },
+        { key: "communicable-disease", name: "Communicable Disease", mcq: [1390, 1410], tf: [249, 264] },
+        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1410, 1423], tf: [264, 278] }
     ],
     pediatricMedicine: [
         { key: "lecture-1-diarrhea-gastroenteritis-and-dysentery", name: "Lecture 1 - Diarrhea, Gastroenteritis and Dysentery", mcq: [0, 26], tf: [0, 12] },
@@ -19891,46 +19891,46 @@ const questionSections = {
         { key: "previous-years-papers", name: "Previous Years Papers", mcq: [179, 326], tf: [123, 158] }
     ],
     pediatricSurgery: [
-        { key: "lecture-recording-1", name: "Lecture Recording 1", mcq: [0, 5], tf: [0, 0] },
-        { key: "lecture-recording-2", name: "Lecture Recording 2", mcq: [5, 27], tf: [0, 2] },
-        { key: "lecture-recording-3", name: "Lecture Recording 3", mcq: [27, 60], tf: [2, 7] },
-        { key: "lecture-recording-4", name: "Lecture Recording 4", mcq: [60, 85], tf: [7, 13] },
-        { key: "lecture-recording-5", name: "Lecture Recording 5", mcq: [85, 104], tf: [13, 19] },
-        { key: "lecture-recording-6", name: "Lecture Recording 6", mcq: [104, 119], tf: [19, 25] },
-        { key: "book-general-pediatric-surgery-self-assessment", name: "Book: General Pediatric Surgery (Self Assessment)", mcq: [119, 157], tf: [25, 25] },
-        { key: "book-volume-i-mcq-testis-scrotum", name: "Book: Volume-I MCQ (Testis & Scrotum)", mcq: [157, 195], tf: [25, 25] },
-        { key: "book-intestinal-obstruction-pediatric-surgery", name: "Book: Intestinal Obstruction & Pediatric Surgery", mcq: [195, 220], tf: [25, 95] },
-        { key: "midterm-26-final-review-questions", name: "Midterm 26 & Final Review Questions", mcq: [220, 247], tf: [95, 106] }
+        { key: "midterm-26-final-review-questions", name: "Midterm 26 & Final Review Questions", mcq: [0, 27], tf: [0, 11] },
+        { key: "lecture-recording-1", name: "Lecture Recording 1", mcq: [27, 32], tf: [11, 11] },
+        { key: "lecture-recording-2", name: "Lecture Recording 2", mcq: [32, 54], tf: [11, 13] },
+        { key: "lecture-recording-3", name: "Lecture Recording 3", mcq: [54, 87], tf: [13, 18] },
+        { key: "lecture-recording-4", name: "Lecture Recording 4", mcq: [87, 112], tf: [18, 24] },
+        { key: "lecture-recording-5", name: "Lecture Recording 5", mcq: [112, 131], tf: [24, 30] },
+        { key: "lecture-recording-6", name: "Lecture Recording 6", mcq: [131, 146], tf: [30, 36] },
+        { key: "book-general-pediatric-surgery-self-assessment", name: "Book: General Pediatric Surgery (Self Assessment)", mcq: [146, 184], tf: [36, 36] },
+        { key: "book-volume-i-mcq-testis-scrotum", name: "Book: Volume-I MCQ (Testis & Scrotum)", mcq: [184, 222], tf: [36, 36] },
+        { key: "book-intestinal-obstruction-pediatric-surgery", name: "Book: Intestinal Obstruction & Pediatric Surgery", mcq: [222, 247], tf: [36, 106] }
     ],
     evidenceBasedPractice: [
-        { key: "midterm-practice", name: "Midterm Practice", mcq: [0, 9], tf: [0, 4] },
-        { key: "final-practice-2025", name: "Final Practice 2025", mcq: [9, 81], tf: [4, 4] },
-        { key: "final-practice-2024", name: "Final Practice 2024", mcq: [81, 123], tf: [4, 30] },
-        { key: "final-practice-2023", name: "Final Practice 2023", mcq: [123, 190], tf: [30, 35] },
-        { key: "quizzes", name: "Quizzes", mcq: [190, 231], tf: [35, 45] },
-        { key: "dr-hala-s-questions", name: "Dr. Hala's Questions", mcq: [231, 257], tf: [45, 54] },
-        { key: "instructor-s-questions-2026", name: "Instructor's Questions 2026", mcq: [257, 271], tf: [54, 54] },
-        { key: "dr-lawahez-s-questions", name: "Dr. Lawahez's Questions", mcq: [271, 287], tf: [54, 59] },
-        { key: "research-design-questions", name: "Research Design Questions", mcq: [287, 294], tf: [59, 59] },
-        { key: "evidence-based-practice-final-exam", name: "Evidence-Based Practice Final Exam", mcq: [294, 374], tf: [59, 69] }
+        { key: "quizzes", name: "Quizzes", mcq: [0, 41], tf: [0, 10] },
+        { key: "midterm-practice", name: "Midterm Practice", mcq: [41, 50], tf: [10, 14] },
+        { key: "final-practice-2025", name: "Final Practice 2025", mcq: [50, 122], tf: [14, 14] },
+        { key: "final-practice-2024", name: "Final Practice 2024", mcq: [122, 164], tf: [14, 40] },
+        { key: "final-practice-2023", name: "Final Practice 2023", mcq: [164, 231], tf: [40, 45] },
+        { key: "evidence-based-practice-final-exam", name: "Evidence-Based Practice Final Exam", mcq: [231, 311], tf: [45, 55] },
+        { key: "dr-hala-s-questions", name: "Dr. Hala's Questions", mcq: [311, 337], tf: [55, 64] },
+        { key: "instructor-s-questions-2026", name: "Instructor's Questions 2026", mcq: [337, 351], tf: [64, 64] },
+        { key: "dr-lawahez-s-questions", name: "Dr. Lawahez's Questions", mcq: [351, 367], tf: [64, 69] },
+        { key: "research-design-questions", name: "Research Design Questions", mcq: [367, 374], tf: [69, 69] }
     ],
     pediatricSpecialNeeds: [
-        { key: "textbook-questions", name: "Textbook Questions", mcq: [0, 33], tf: [0, 17] },
-        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [33, 64], tf: [17, 34] },
-        { key: "midterm-retake-26", name: "Midterm Retake 26", mcq: [64, 75], tf: [34, 34] },
-        { key: "midterm-26", name: "Midterm 26", mcq: [75, 89], tf: [34, 35] },
-        { key: "quizzes", name: "Quizzes", mcq: [89, 94], tf: [35, 35] }
+        { key: "quizzes", name: "Quizzes", mcq: [0, 5], tf: [0, 0] },
+        { key: "midterm-retake-26", name: "Midterm Retake 26", mcq: [5, 16], tf: [0, 0] },
+        { key: "midterm-26", name: "Midterm 26", mcq: [16, 30], tf: [0, 1] },
+        { key: "textbook-questions", name: "Textbook Questions", mcq: [30, 63], tf: [1, 18] },
+        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [63, 94], tf: [18, 35] }
     ],
     stressAndCoping: [
-        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [0, 49], tf: [0, 36] },
-        { key: "quizzes", name: "Quizzes", mcq: [49, 60], tf: [36, 36] },
-        { key: "midterm-26", name: "Midterm 26", mcq: [60, 94], tf: [36, 36] },
-        { key: "midterm-26-make-up-exam", name: "Midterm 26 Make-up Exam", mcq: [94, 108], tf: [36, 36] }
+        { key: "quizzes", name: "Quizzes", mcq: [0, 11], tf: [0, 0] },
+        { key: "midterm-26", name: "Midterm 26", mcq: [11, 45], tf: [0, 0] },
+        { key: "midterm-26-make-up-exam", name: "Midterm 26 Make-up Exam", mcq: [45, 59], tf: [0, 0] },
+        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [59, 108], tf: [0, 36] }
     ],
     sportsCulture: [
-        { key: "chapter-1-concepts-of-culture-education-and-sport", name: "الفصل الأول - مفاهيم الثقافة والتربية والرياضة", mcq: [0, 30], tf: [0, 31] },
-        { key: "chapter-2-sports-organizations-institutions-and-policy", name: "الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", mcq: [30, 85], tf: [31, 50] },
-        { key: "chapter-3-health-and-sport", name: "الفصل الثالث - الصحة والرياضة", mcq: [85, 111], tf: [50, 79] },
-        { key: "midterm-exam-quiz-questions", name: "أسئلة الميدتيرم والكويزات", mcq: [111, 139], tf: [79, 94] }
+        { key: "midterm-exam-quiz-questions", name: "أسئلة الميدتيرم والكويزات", mcq: [0, 28], tf: [0, 15] },
+        { key: "chapter-1-concepts-of-culture-education-and-sport", name: "الفصل الأول - مفاهيم الثقافة والتربية والرياضة", mcq: [28, 58], tf: [15, 46] },
+        { key: "chapter-2-sports-organizations-institutions-and-policy", name: "الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", mcq: [58, 113], tf: [46, 65] },
+        { key: "chapter-3-health-and-sport", name: "الفصل الثالث - الصحة والرياضة", mcq: [113, 139], tf: [65, 94] }
     ]
 };
