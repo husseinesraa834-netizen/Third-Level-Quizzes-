@@ -7,7 +7,6 @@ let selectedSubject = "";
 let selectedSubjectName = "";
 let selectedSection = "all";
 let selectedMode = "";
-let autoStartedMode = false;
 
 let userAnswers = [];
 let answeredQuestions = [];
@@ -169,64 +168,13 @@ function showSections(subjectKey, subjectName) {
     document.getElementById("section-screen").classList.remove("hidden");
 }
 
-function sectionCounts(sectionKey) {
-    const bank = questionBank[selectedSubject] || {};
-
-    const section = sectionKey === "all"
-        ? null
-        : (subjectSections(selectedSubject).find(item => item.key === sectionKey) || null);
-
-    return {
-        mcq: sliceSection(bank.mcq || [], section && section.mcq).length,
-        tf: sliceSection(bank.tf || [], section && section.tf).length
-    };
-}
-
-function modeButton(mode) {
-    return document.querySelector('#mode-screen button[onclick*="' + mode + '"]');
-}
-
-function showModeButtons(counts) {
-    ["mcq", "tf", "all"].forEach(mode => {
-        const button = modeButton(mode);
-        if (button) button.style.display = "";
-    });
-
-    if (!counts.mcq) {
-        const button = modeButton("mcq");
-        if (button) button.style.display = "none";
-    }
-
-    if (!counts.tf) {
-        const button = modeButton("tf");
-        if (button) button.style.display = "none";
-    }
-}
-
 function selectSection(sectionKey, sectionName) {
     selectedSection = sectionKey;
-    autoStartedMode = false;
 
     document.getElementById("subject-selected-title").textContent =
         sectionKey === "all" ? selectedSubjectName : selectedSubjectName + " · " + sectionName;
 
-    const counts = sectionCounts(sectionKey);
-
-    const onlyMode = counts.mcq > 0 && counts.tf === 0
-        ? "mcq"
-        : (counts.tf > 0 && counts.mcq === 0 ? "tf" : "");
-
-    if (onlyMode) {
-        autoStartedMode = true;
-        startQuiz(onlyMode);
-        return;
-    }
-
-    hideAllScreens();
-    showModeButtons(counts);
-    document.getElementById("mode-screen").classList.remove("hidden");
-
-    saveProgress("mode");
+    startQuiz("all");
 }
 
 function currentSection() {
@@ -669,7 +617,7 @@ function restoreProgress() {
             return;
         }
 
-        // Restore the mode selection screen
+        // The mode screen is no longer used: go back to the section list
         if (progress.screen === "mode") {
             const department = departments[selectedDepartment];
 
@@ -682,15 +630,7 @@ function restoreProgress() {
                 return;
             }
 
-            const section = currentSection();
-
-            document.getElementById("subject-selected-title").textContent =
-                section && selectedSection !== "all"
-                    ? subject.name + " · " + section.name
-                    : subject.name;
-
-            hideAllScreens();
-            document.getElementById("mode-screen").classList.remove("hidden");
+            showSections(selectedSubject, selectedSubjectName);
             return;
         }
 
@@ -753,16 +693,6 @@ window.addEventListener("load", restoreProgress);
 
 
 function exitQuiz() {
-    if (autoStartedMode) {
-        autoStartedMode = false;
-        showSections(selectedSubject, selectedSubjectName);
-        return;
-    }
-
-    saveProgress("mode");
-
-    hideAllScreens();
-
-    document.getElementById("mode-screen").classList.remove("hidden");
+    showSections(selectedSubject, selectedSubjectName);
 }
 
