@@ -1,5 +1,10 @@
+// Nursing Quiz
+// Every section opens as one scrollable page that lists all of its questions.
+// There is no Next / Previous stepping: you answer the whole section, then press
+// Submit Exam to hand it in and see the result.
+
 let currentQuestions = [];
-let currentIndex = 0;
+let currentIndex = 0;          // kept for saved-progress compatibility (always 0 now)
 let score = 0;
 
 let selectedDepartment = "";
@@ -29,6 +34,101 @@ const departments = {
         ]
     }
 };
+
+/* ------------------------------------------------------------------ */
+/* Styles for the one-page question list                               */
+/* Colours are inherited (currentColor / the panel colours from         */
+/* style.css) so the page keeps working with any colour theme.          */
+/* ------------------------------------------------------------------ */
+
+function injectStyles() {
+    if (document.getElementById("one-page-styles")) return;
+
+    const style = document.createElement("style");
+    style.id = "one-page-styles";
+    style.textContent = `
+        .quiz-header {
+            text-align: center;
+        }
+
+        #question-counter,
+        #score-display {
+            display: block;
+        }
+
+        #exam-list {
+            margin-top: 8px;
+        }
+
+        .exam-q {
+            padding: 18px 0;
+            border-bottom: 1px solid rgba(150, 150, 150, 0.25);
+        }
+
+        .exam-q:first-child {
+            padding-top: 4px;
+        }
+
+        .exam-q:last-child {
+            border-bottom: none;
+            padding-bottom: 4px;
+        }
+
+        .exam-q-text {
+            text-align: left;
+            font-size: 17px;
+            line-height: 1.6;
+            font-weight: bold;
+            margin: 0 0 8px;
+        }
+
+        .exam-q-repeat {
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #f59e0b;
+            margin: 0 0 10px;
+        }
+
+        .exam-q-options {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        #exam-list .option-btn {
+            text-align: left;
+        }
+
+        .exam-q-feedback {
+            text-align: center;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 10px 0 0;
+        }
+
+        .exam-q-feedback:empty {
+            display: none;
+        }
+
+        #exam-actions {
+            margin-top: 26px;
+        }
+
+        #exam-actions button {
+            width: 100%;
+        }
+    `;
+
+    document.head.appendChild(style);
+}
+
+injectStyles();
+
+/* ------------------------------------------------------------------ */
+/* Saved progress                                                      */
+/* ------------------------------------------------------------------ */
 
 function saveProgress(screen = "quiz") {
     const progress = {
@@ -65,6 +165,10 @@ function hideAllScreens() {
         screen.classList.add("hidden");
     });
 }
+
+/* ------------------------------------------------------------------ */
+/* Navigation                                                          */
+/* ------------------------------------------------------------------ */
 
 function showDepartments() {
     hideAllScreens();
@@ -177,6 +281,10 @@ function selectSection(sectionKey, sectionName) {
     startQuiz("all");
 }
 
+/* ------------------------------------------------------------------ */
+/* Building the question list                                          */
+/* ------------------------------------------------------------------ */
+
 function currentSection() {
     if (selectedSection === "all") return null;
     const sections = subjectSections(selectedSubject);
@@ -186,38 +294,6 @@ function currentSection() {
 function sliceSection(list, range) {
     if (!range) return [...list];
     return list.slice(range[0], range[1]);
-}
-
-function showRepeatMark(question) {
-    const mark = document.getElementById("question-repeat");
-    if (!mark) return;
-
-    if (!question || !question.repeatCount || question.repeatCount < 2) {
-        mark.textContent = "";
-        mark.style.display = "none";
-        return;
-    }
-
-    const times = question.repeatCount === 2 ? "متكرر مرتين" : "متكرر " + question.repeatCount + " مرات";
-    const where = question.repeatedIn || [];
-
-    mark.innerHTML = "";
-
-    const label = document.createElement("span");
-    label.dir = "rtl";
-    label.textContent = where.length ? times + " · ظهر في:" : times;
-    mark.appendChild(label);
-
-    if (where.length) {
-        mark.appendChild(document.createElement("br"));
-
-        const list = document.createElement("span");
-        list.dir = "ltr";
-        list.textContent = where.join(" · ");
-        mark.appendChild(list);
-    }
-
-    mark.style.display = "";
 }
 
 function buildQuestionList() {
@@ -239,6 +315,203 @@ function buildQuestionList() {
 
     return [...mcqQuestions, ...tfQuestions];
 }
+
+function examTitle() {
+    const section = currentSection();
+    const subject = selectedSubjectName || "";
+    return section ? subject + " · " + section.name : subject + " · All sections";
+}
+
+/* ------------------------------------------------------------------ */
+/* Drawing the one-page exam                                           */
+/* ------------------------------------------------------------------ */
+
+function escapeHtml(value) {
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
+function repeatMarkHtml(question) {
+    if (!question || !question.repeatCount || question.repeatCount < 2) return "";
+
+    const times = question.repeatCount === 2
+        ? "متكرر مرتين"
+        : "متكرر " + question.repeatCount + " مرات";
+
+    const where = question.repeatedIn || [];
+
+    let html = '<p class="exam-q-repeat" dir="rtl">';
+    html += escapeHtml(where.length ? times + " · ظهر في:" : times);
+
+    if (where.length) {
+        html += '<br><span dir="ltr">' + escapeHtml(where.join(" · ")) + "</span>";
+    }
+
+    return html + "</p>";
+}
+
+function feedbackHtml(question, answered, correctIndex, chosen) {
+    if (!answered) return '<p class="exam-q-feedback"></p>';
+
+    const isCorrect = chosen === correctIndex;
+
+    const text = isCorrect
+        ? "Correct Answer! ✓"
+        : "Wrong Answer! Correct answer: " + question.answer;
+
+    const classes = isCorrect ? "correct-feedback" : "wrong-feedback";
+
+    return '<p class="exam-q-feedback ' + classes + '">' + escapeHtml(text) + "</p>";
+}
+
+function questionCardHtml(question, index) {
+    const chosen = userAnswers[index];
+    const answered = answeredQuestions[index] && chosen !== null && chosen !== undefined;
+
+    const correctIndex = (question.options || []).indexOf(question.answer);
+
+    let html = '<div class="exam-q" data-index="' + index + '">';
+
+    html += '<p class="exam-q-text">' + (index + 1) + ". " +
+        escapeHtml(question.question) + "</p>";
+
+    html += repeatMarkHtml(question);
+
+    html += '<div class="exam-q-options">';
+
+    (question.options || []).forEach((option, optionIndex) => {
+        let classes = "option-btn";
+
+        if (answered) {
+            if (optionIndex === correctIndex) {
+                classes += " correct";
+            } else if (optionIndex === chosen) {
+                classes += " wrong";
+            }
+        }
+
+        html += '<button type="button" class="' + classes +
+            '" data-question="' + index + '" data-option="' + optionIndex + '">' +
+            escapeHtml(option) + "</button>";
+    });
+
+    html += "</div>";
+
+    html += feedbackHtml(question, answered, correctIndex, chosen);
+
+    html += "</div>";
+
+    return html;
+}
+
+function renderExamPage() {
+    const screen = document.getElementById("quiz-screen");
+    if (!screen) return;
+
+    screen.innerHTML = [
+        '<div class="quiz-header">',
+        '<span id="question-counter"></span>',
+        '<span id="score-display"></span>',
+        "</div>",
+        '<div class="progress-container"><div id="progress-bar"></div></div>',
+        '<div id="exam-list"></div>',
+        '<div id="exam-actions">',
+        '<button id="submit-btn" type="button" onclick="submitExam()">Submit Exam</button>',
+        '<button id="exit-btn" class="back-btn" type="button" onclick="exitQuiz()">Exit Quiz</button>',
+        "</div>"
+    ].join("\n");
+
+    const list = document.getElementById("exam-list");
+
+    const cards = new Array(currentQuestions.length);
+    for (let index = 0; index < currentQuestions.length; index++) {
+        cards[index] = questionCardHtml(currentQuestions[index], index);
+    }
+    list.innerHTML = cards.join("");
+
+    list.addEventListener("click", handleOptionClick);
+
+    updateExamStatus();
+
+    window.scrollTo(0, 0);
+}
+
+function updateExamStatus() {
+    const total = currentQuestions.length;
+    const answered = answeredQuestions.filter(Boolean).length;
+
+    calculateScore();
+
+    const counter = document.getElementById("question-counter");
+    if (counter) {
+        counter.textContent = examTitle() + " · " + total + " questions";
+    }
+
+    const status = document.getElementById("score-display");
+    if (status) {
+        status.textContent = "Answered: " + answered + " / " + total +
+            " | Score: " + score + " / " + total;
+    }
+
+    const bar = document.getElementById("progress-bar");
+    if (bar) {
+        bar.style.width = (total ? (answered / total) * 100 : 0) + "%";
+    }
+}
+
+function handleOptionClick(event) {
+    const button = event.target.closest ? event.target.closest(".option-btn") : null;
+    if (!button) return;
+    if (examSubmitted) return;
+
+    const questionIndex = Number(button.getAttribute("data-question"));
+    const optionIndex = Number(button.getAttribute("data-option"));
+
+    if (!Number.isInteger(questionIndex) || !Number.isInteger(optionIndex)) return;
+
+    const question = currentQuestions[questionIndex];
+    if (!question) return;
+
+    userAnswers[questionIndex] = optionIndex;
+    answeredQuestions[questionIndex] = true;
+
+    const correctIndex = question.options.indexOf(question.answer);
+    const isCorrect = optionIndex === correctIndex;
+
+    const card = button.closest(".exam-q");
+    if (card) {
+        card.querySelectorAll(".option-btn").forEach((other, index) => {
+            other.classList.remove("correct", "wrong");
+
+            if (index === correctIndex) {
+                other.classList.add("correct");
+            } else if (index === optionIndex) {
+                other.classList.add("wrong");
+            }
+        });
+
+        const feedback = card.querySelector(".exam-q-feedback");
+        if (feedback) {
+            feedback.textContent = isCorrect
+                ? "Correct Answer! ✓"
+                : "Wrong Answer! Correct answer: " + question.answer;
+
+            feedback.className = "exam-q-feedback " +
+                (isCorrect ? "correct-feedback" : "wrong-feedback");
+        }
+    }
+
+    updateExamStatus();
+    saveProgress("quiz");
+}
+
+/* ------------------------------------------------------------------ */
+/* Starting, submitting, scoring                                       */
+/* ------------------------------------------------------------------ */
 
 function startQuiz(mode) {
     selectedMode = mode;
@@ -262,188 +535,20 @@ function startQuiz(mode) {
     hideAllScreens();
     document.getElementById("quiz-screen").classList.remove("hidden");
 
-    showQuestion();
-}
-
-function updateNavigation() {
-    const previousButton = document.getElementById("previous-btn");
-    const nextButton = document.getElementById("next-btn");
-    const submitButton = document.getElementById("submit-btn");
-
-    if (previousButton) {
-        previousButton.disabled = currentIndex === 0;
-    }
-
-    const isLastQuestion = currentIndex === currentQuestions.length - 1;
-
-    if (nextButton) {
-        nextButton.style.display = isLastQuestion ? "none" : "";
-    }
-
-    if (submitButton) {
-        submitButton.style.display = isLastQuestion ? "" : "none";
-    }
-}
-
-function showQuestion() {
-    if (currentIndex < 0 || currentIndex >= currentQuestions.length) return;
-
-    const question = currentQuestions[currentIndex];
-
-    document.getElementById("question-counter").textContent =
-        `Question ${currentIndex + 1} / ${currentQuestions.length}`;
-
-    calculateScore();
-
-    document.getElementById("score-display").textContent =
-        `Answered: ${answeredQuestions.filter(Boolean).length} / ${currentQuestions.length} | Score: ${score} / ${currentQuestions.length}`;
-
-    document.getElementById("question-text").textContent = question.question;
-
-    showRepeatMark(question);
-
-    const progress = ((currentIndex + 1) / currentQuestions.length) * 100;
-    document.getElementById("progress-bar").style.width = progress + "%";
-
-    const optionsContainer = document.getElementById("options-container");
-    optionsContainer.innerHTML = "";
-
-    const feedback = document.getElementById("feedback");
-    feedback.textContent = "";
-    feedback.className = "";
-    feedback.style.color = "";
-    feedback.style.fontWeight = "";
-
-    const correctIndex = question.options.findIndex(
-        option => option === question.answer
-    );
-
-    question.options.forEach((option, index) => {
-        const button = document.createElement("button");
-
-        button.textContent = option;
-        button.classList.add("option-btn");
-
-        if (userAnswers[currentIndex] === index) {
-            button.classList.add("selected");
-        }
-
-        if (answeredQuestions[currentIndex]) {
-            if (index === correctIndex) {
-                button.style.border = "3px solid #16a34a";
-            } else if (index === userAnswers[currentIndex]) {
-                button.style.border = "3px solid #dc2626";
-            }
-        } else if (userAnswers[currentIndex] === index) {
-            button.style.border = "3px solid #4c8bf5";
-        }
-
-        button.onclick = () => selectAnswer(index);
-
-        optionsContainer.appendChild(button);
-    });
-
-    if (answeredQuestions[currentIndex]) {
-        feedback.textContent = userAnswers[currentIndex] === correctIndex
-            ? "Correct Answer! ✓"
-            : `Wrong Answer! Correct answer: ${question.answer}`;
-
-        feedback.style.color = userAnswers[currentIndex] === correctIndex
-            ? "#16a34a"
-            : "#dc2626";
-
-        feedback.style.fontWeight = "bold";
-    }
-
-    updateNavigation();
-}
-
-function selectAnswer(selectedIndex) {
-    if (examSubmitted) return;
-
-    userAnswers[currentIndex] = selectedIndex;
-    answeredQuestions[currentIndex] = true;
-
-    const question = currentQuestions[currentIndex];
-    const correctIndex = question.options.findIndex(
-        option => option === question.answer
-    );
-
-    const buttons = document.querySelectorAll("#options-container button");
-    const feedback = document.getElementById("feedback");
-
-    buttons.forEach((button, index) => {
-        button.classList.remove("selected");
-        button.style.border = "";
-
-        if (index === selectedIndex) {
-            button.classList.add("selected");
-
-            button.style.border = selectedIndex === correctIndex
-                ? "3px solid #16a34a"
-                : "3px solid #dc2626";
-        }
-
-        if (index === correctIndex) {
-            button.style.border = "3px solid #16a34a";
-        }
-    });
-
-    feedback.textContent = selectedIndex === correctIndex
-        ? "Correct Answer! ✓"
-        : `Wrong Answer! Correct answer: ${question.answer}`;
-
-    feedback.style.color = selectedIndex === correctIndex
-        ? "#16a34a"
-        : "#dc2626";
-
-    feedback.style.fontWeight = "bold";
-
-    calculateScore();
-
-    document.getElementById("score-display").textContent =
-        `Answered: ${answeredQuestions.filter(Boolean).length} / ${currentQuestions.length} | Score: ${score} / ${currentQuestions.length}`;
-
-    saveProgress("quiz");
-}
-
-function nextQuestion() {
-    if (examSubmitted) return;
-
-    if (currentIndex >= currentQuestions.length - 1) return;
-
-    currentIndex++;
-
-    saveProgress("quiz");
-    showQuestion();
-}
-
-function previousQuestion() {
-    if (examSubmitted) return;
-
-    if (currentIndex <= 0) return;
-
-    currentIndex--;
-
-    saveProgress("quiz");
-    showQuestion();
+    renderExamPage();
 }
 
 function submitExam() {
     if (examSubmitted) return;
+    if (currentQuestions.length === 0) return;
 
     const unansweredCount = answeredQuestions.filter(answer => !answer).length;
 
-    if (unansweredCount > 0) {
-        const confirmSubmit = confirm(
-            `You have ${unansweredCount} unanswered question(s). Do you want to submit anyway?`
-        );
+    const message = unansweredCount > 0
+        ? `You have ${unansweredCount} unanswered question(s). Do you want to submit anyway?`
+        : "Are you sure you want to submit your exam?";
 
-        if (!confirmSubmit) return;
-    } else {
-        const confirmSubmit = confirm("Are you sure you want to submit your exam?");
-        if (!confirmSubmit) return;
-    }
+    if (!confirm(message)) return;
 
     calculateScore();
 
@@ -489,6 +594,8 @@ function showResults() {
         `Your score: ${percentage.toFixed(1)}%`;
 
     showReview();
+
+    window.scrollTo(0, 0);
 }
 
 function showReview() {
@@ -565,6 +672,14 @@ function goHome() {
     document.getElementById("welcome-screen").classList.remove("hidden");
 }
 
+function exitQuiz() {
+    showSections(selectedSubject, selectedSubjectName);
+}
+
+/* ------------------------------------------------------------------ */
+/* Restoring a previous visit                                          */
+/* ------------------------------------------------------------------ */
+
 function restoreProgress() {
     let saved;
 
@@ -634,7 +749,7 @@ function restoreProgress() {
             return;
         }
 
-        // Restore quiz questions or results
+        // Restore the open section page or the results
         if (progress.screen === "quiz" || progress.screen === "result") {
             currentQuestions = buildQuestionList();
 
@@ -679,7 +794,7 @@ function restoreProgress() {
 
             hideAllScreens();
             document.getElementById("quiz-screen").classList.remove("hidden");
-            showQuestion();
+            renderExamPage();
             return;
         }
 
@@ -690,9 +805,3 @@ function restoreProgress() {
 }
 
 window.addEventListener("load", restoreProgress);
-
-
-function exitQuiz() {
-    showSections(selectedSubject, selectedSubjectName);
-}
-
