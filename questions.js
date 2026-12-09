@@ -19,14 +19,14 @@ const questionBank = {
             options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "The important aim of treatment plan for children with sickle cell anemia is:",
@@ -115,7 +115,7 @@ const questionBank = {
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "The most common communicable disease caused by bacteria:",
@@ -252,7 +252,7 @@ const questionBank = {
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Antibodies produced after recovery from sickness represent:",
@@ -266,28 +266,28 @@ const questionBank = {
             options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
             answer: "Hand-and-foot syndrome",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Active immunity is:",
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A neonate with RDS is receiving continuous positive airway pressure (CPAP). What assessment finding indicates a positive response to CPAP therapy?",
@@ -308,14 +308,14 @@ const questionBank = {
             options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "Preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable",
             options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "The nurse's priority action immediately following the birth of a newborn is to:",
@@ -423,6 +423,13 @@ const questionBank = {
             answer: "Eleven"
         },
         {
+            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
+            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
+            answer: "Incubation period",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
+        },
+        {
             question: "Is a surgical incision of the eardrum, to alleviate the severe pain of AOM and to provide drainage of infected middle ear fluid",
             options: ["Myringotomy", "Tympanostomy tube", "Tracheostomy", "Grommet"],
             answer: "Myringotomy"
@@ -474,6 +481,13 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2025 (Second term)"]
         },
         {
+            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tiered?",
+            options: ["Standing", "Squatting", "Sitting", "Supine"],
+            answer: "Squatting",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
+        },
+        {
             question: "Cooley's anemia is known as",
             options: ["Thalassemia major", "Thalassemia minor", "Thalassemia intermedia", "Sickle cell disease"],
             answer: "Thalassemia major"
@@ -514,7 +528,7 @@ const questionBank = {
             options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
             answer: "Promote compliance with transfusion and chelation therapy",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
         },
         {
             question: "Which abnormal lung sound would require immediate intervention?",
@@ -540,7 +554,7 @@ const questionBank = {
             options: ["moderate low birth weight", "Very low birth weight", "mild low birth weight", "Extremely low birth weight"],
             answer: "moderate low birth weight",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
         },
         {
             question: "The nurse practicing in the perinatal setting should promote kangaroo care regardless of an infant's gestational age. This intervention:",
@@ -552,14 +566,14 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A child's parent asks the nurse what treatment the child will need for the diagnosis of strep throat. Which is the nurse's best response?",
@@ -595,6 +609,34 @@ const questionBank = {
             question: "Which should be included in instructions to the parent of a child prescribed amoxicillin to treat an ear infection?",
             options: ["\"Administer an over-the-counter antihistamine with the antibiotic\".", "\"Allow your child to administer his own dose of amoxicillin\".", "\"Administer the amoxicillin until all the medication is gone\".", "\"Continue the amoxicillin until the child's symptoms subside.\""],
             answer: "\"Administer the amoxicillin until all the medication is gone\"."
+        },
+        {
+            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by ..............weeks' postnatal age, regardless of gestational age at birth",
+            options: ["1 to 2", "2 to 4", "3 to 5", "4 to 6"],
+            answer: "2 to 4",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
+        },
+        {
+            question: "Some sucking and swallowing activities are not fully synchronized until ..... weeks of gestation.",
+            options: ["32 to 34", "35 to 36", "36 to 37", "38 to 40"],
+            answer: "36 to 37",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Mid-term 2024 (Second term)"]
+        },
+        {
+            question: "The nurse is assessing the reflexes of a newborn infant. In eliciting the Moro reflex, the nurse should perform which action?",
+            options: ["Make a loud, abrupt noise to startle the newborn", "Stimulate the perioral cavity of the newborn infant with a finger", "Stimulate the ball of the foot of the newborn", "Stimulate the pads of the newborn infant's hands by firm pressure"],
+            answer: "Make a loud, abrupt noise to startle the newborn",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)"]
+        },
+        {
+            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
+            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
+            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
         },
         {
             question: "Which of the following measures are not included in management of neonates under phototherapy:",
@@ -691,32 +733,11 @@ const questionBank = {
             answer: "Nosocomial infection can be prevented by effective hand washing: early-onset infections cannot."
         },
         {
-            question: "It is the time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease:",
-            options: ["Transmission period", "Incubation period", "Communicable period", "Invasion period"],
-            answer: "Incubation period",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
-            options: ["Immediate after birth", "2 to 4 weeks' postnatal age", "Prenatal", "3 to 5 weeks' postnatal age"],
-            answer: "2 to 4 weeks' postnatal age",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by ..............weeks' postnatal age, regardless of gestational age at birth",
-            options: ["1 to 2", "2 to 4", "3 to 5", "4 to 6"],
-            answer: "2 to 4",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "For clinical purposes, preterm and post-term infants are defined as:",
@@ -726,20 +747,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees"]
         },
         {
-            question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tiered?",
-            options: ["Standing", "Squatting", "Sitting", "Supine"],
-            answer: "Squatting",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "Some sucking and swallowing activities are not fully synchronized until ..... weeks of gestation.",
-            options: ["32 to 34", "35 to 36", "36 to 37", "38 to 40"],
-            answer: "36 to 37",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Mid-term 2024 (Second term)"]
-        },
-        {
             question: "Which intervention would best protect the newborn from the most common form of heat loss?",
             options: ["Removing wet linens from the isolate", "Placing newborn away from air currents", "Pre-warming exam table", "Drying newborn thoroughly"],
             answer: "Drying newborn thoroughly",
@@ -747,25 +754,18 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-term 2023 (Second term)"]
         },
         {
-            question: "The nurse is assessing the reflexes of a newborn infant. In eliciting the Moro reflex, the nurse should perform which action?",
-            options: ["Make a loud, abrupt noise to startle the newborn", "Stimulate the perioral cavity of the newborn infant with a finger", "Stimulate the ball of the foot of the newborn", "Stimulate the pads of the newborn infant's hands by firm pressure"],
-            answer: "Make a loud, abrupt noise to startle the newborn",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)"]
-        },
-        {
-            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
-            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
-            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
+            question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
+            options: ["Immediate after birth", "2 to 4 weeks' postnatal age", "Prenatal", "3 to 5 weeks' postnatal age"],
+            answer: "2 to 4 weeks' postnatal age",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
         },
         {
             question: "...........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or formula preventing mucosal atrophy and may be given by gavage as soon as the infant is stable",
             options: ["NNS", "Trophic feeding", "Gavage Feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "A newborn has severe coarctation of the aorta. What signs and symptoms would you find in this patient?",
@@ -800,7 +800,7 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
             answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "In most preterm infants, the skin barrier properties resemble those of the term infant regardless of gestational age at birth by:",
@@ -835,28 +835,28 @@ const questionBank = {
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "An infant whose birth weight is between 1,500-2,499 grams, regardless of gestational age, is classified as:",
             options: ["Very low birth weight", "Moderate low birth weight", "Extremely low birth weight", "Mild low birth weight"],
             answer: "Moderate low birth weight",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
         },
         {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
             options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with \\beta-thalassemia?",
             options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
             answer: "Promote compliance with transfusion and chelation therapy",
             repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
         },
         {
             question: "The nurse observes a newborn's head to be elongated, with overriding sagittal sutures. The nurse documents this as:",
@@ -985,7 +985,7 @@ const questionBank = {
             options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
             answer: "6-24months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
@@ -1034,21 +1034,21 @@ const questionBank = {
             options: ["Newborn has a square window angle of 90°", "Newborn has popliteal angle of 90°", "Newborn has leathery and cracked skin", "Newborn has pronounced plantar creases"],
             answer: "Newborn has a square window angle of 90°",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
         },
         {
             question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks the nurse why her newborn infant needs the injection. The best response by the nurse would be:",
             options: ["Your infant needs vitamin K to develop immunity", "The vitamin K will protect your infant from being jaundiced", "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding", "Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel."],
             answer: "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
         },
         {
             question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expects to find?",
             options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior and fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
             answer: "Closed anterior and posterior fontanels",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
         },
         {
             question: "Disease caused by discharges from mucous membranes of nose and Naso-pharynx, skin and other lesions of infected person",
@@ -1102,7 +1102,7 @@ const questionBank = {
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
@@ -1123,7 +1123,7 @@ const questionBank = {
             options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
@@ -1144,28 +1144,28 @@ const questionBank = {
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
             options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks why her newborn infant needs the injection. The best response by the nurse would be:",
             options: ["\"Your infant needs vitamin K to develop immunity.\"", "\"The vitamin K will protect your infant from being jaundiced.\"", "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"", "\"Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
         },
         {
             question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expect to find?",
             options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
             answer: "Closed anterior and posterior fontanels",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
         },
         {
             question: "A neonatal nurse is providing instructions to the mother of a newborn with hyperbilirubinemia who is being breastfed. The nurse provides which most appropriate instructions to the mother?",
@@ -1182,7 +1182,7 @@ const questionBank = {
             options: ["I", "II", "III", "IV"],
             answer: "I",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
         },
         {
             question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
@@ -1245,7 +1245,7 @@ const questionBank = {
             options: ["Iron supplement", "Ringer lactate", "Sodium chloride", "Deferoxamine"],
             answer: "Deferoxamine",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
         },
         {
             question: "A newborn's mother is alarmed to find small amounts of blood on her infant girl's diaper. Which explanation to the newborn's mother is most appropriate?",
@@ -1266,7 +1266,7 @@ const questionBank = {
             options: ["Stage I", "Stage II", "Stage III", "Stage IV"],
             answer: "Stage I",
             repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
         },
         {
             question: "A child with congenital heart disease is at risk for infective endocarditis. What is the nurse's priority teaching for the parents?",
@@ -1519,7 +1519,7 @@ const questionBank = {
             options: ["Measles", "Chickenpox", "Rubella", "Scarlet fever"],
             answer: "Rubella",
             repeatCount: 2,
-            repeatedIn: ["Mid-term 2024 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-term 2024 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Bleeding into joint cavities is known as:",
@@ -1617,7 +1617,7 @@ const questionBank = {
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Thirty seconds after birth a baby, who appears preterm, has exhibited no effort to breathe even after being stimulated. The heart rate is assessed at 50 bpm. Which of the following actions should the nurse perform first?",
@@ -1680,7 +1680,7 @@ const questionBank = {
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "When assessing the preterm neonate, the nurse understands that compared with the term infant, the preterm infant has:",
@@ -1870,7 +1870,7 @@ const questionBank = {
             options: ["Bronchial spasm", "Lack of surfactant", "Immature bronchioles", "Pulmonary over load"],
             answer: "Lack of surfactant",
             repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-term 2022 (First term)", "High Risk Neonate"]
         },
         {
             question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of post maturity. The nurse expects to find which of the following during the initial newborn assessment?",
@@ -2027,14 +2027,14 @@ const questionBank = {
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A sick infant should be handled as little as possible because:",
@@ -2110,7 +2110,7 @@ const questionBank = {
             options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tiered?",
@@ -2138,7 +2138,7 @@ const questionBank = {
             options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "Veronica's parents were told that their daughter needs ribavirin (Virazole). This drug is used to treat which of the following?",
@@ -2152,21 +2152,21 @@ const questionBank = {
             options: ["NNS", "Trophic feeding", "Gavage Feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "During play, a toddler with a history of tetralogy of Fallot (TOF) might assume which position when tired?",
@@ -2180,14 +2180,14 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
@@ -2522,7 +2522,7 @@ const questionBank = {
             options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "Small, irregular red spots with a minute, bluish-white center first seen on buccal mucosa opposite molars 2 days before rash:",
@@ -2536,7 +2536,7 @@ const questionBank = {
             options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
             answer: "6-24months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
@@ -2620,7 +2620,7 @@ const questionBank = {
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse is performing Apgar scoring for a newborn immediately after birth. nurse notes that the heart rate is less than 100, respiratory effort is irregular and muscle tone shows extremity flexion, nurse should document which of the following Apgar scores",
@@ -2662,14 +2662,14 @@ const questionBank = {
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A sick infant should be handled as little as possible because:",
@@ -2690,7 +2690,7 @@ const questionBank = {
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
@@ -2753,21 +2753,21 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
@@ -2830,7 +2830,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Antibodies produced after recovery from sickness represent:",
@@ -2844,21 +2844,21 @@ const questionBank = {
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
             options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
@@ -2879,7 +2879,7 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
             answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "In most preterm infants, the skin barrier properties resemble those of the term infant regardless of gestational age at birth by:",
@@ -2935,28 +2935,28 @@ const questionBank = {
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
             options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
             options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Keeping preterm neonates in ......... position is preferable to conserve energy and to maintain sense of equilibrium.",
@@ -2968,21 +2968,21 @@ const questionBank = {
             options: ["NNS", "Trophic feeding", "Gavage Feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Tactile stimulation is one of the most important methods that can be used in treat ........... in preterm neonates",
@@ -3128,7 +3128,7 @@ const questionBank = {
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "For confirmation child's diagnosis with thalassemia, we should perform:",
@@ -3210,7 +3210,7 @@ const questionBank = {
             options: ["Markedly enlarged spleen", "Enlarged head and maxilla", "Hemosiderosis", "All of the above"],
             answer: "All of the above",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "A philosophy of care that requires rethinking the relationships between the infant, family and healthcare providers in the NICU.",
@@ -3488,14 +3488,14 @@ const questionBank = {
             options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then vesicle in:",
@@ -3509,14 +3509,14 @@ const questionBank = {
             options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "Preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable",
             options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
             answer: "Trophic feeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "A child with beta-thalassemia usually suffering from excess iron deposition in the tissues associated with tissues damage, which called:",
@@ -3558,14 +3558,14 @@ const questionBank = {
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
@@ -3663,7 +3663,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "The clinical manifestations of sickle cell anemia are caused by ...... resulting from severe hemolytic anemia and chronic vaso-occlusive episodes:",
@@ -3684,21 +3684,21 @@ const questionBank = {
             options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
             answer: "Hand-and-foot syndrome",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Active immunity is:",
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
@@ -3719,14 +3719,14 @@ const questionBank = {
             options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "The most common manifestations of \\beta-Thalassemia Major are the following EXCEPT:",
             options: ["Markedly enlarged spleen", "Decrease ferritin level", "Hemosiderosis", "Enlarged head and maxilla"],
             answer: "Decrease ferritin level",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "High Risk Neonate"]
         },
         {
             question: "Adequate hydration assists in the treatment of hyperbilirubinemia through",
@@ -3994,7 +3994,7 @@ const questionBank = {
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Antibodies produced as a result from vaccination is known as",
@@ -4099,7 +4099,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "When the presence of leukemic cells is observed in the bone marrow, C.N.S. or other sites, the child has relapsed. Therapy for the child who has relapsed includes...",
@@ -4190,7 +4190,7 @@ const questionBank = {
             options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "......... is a scaly, raised, coin-shaped rash that appears on the face, scalp, or arms in children with Systemic Lupus Erythematosus.",
@@ -4218,7 +4218,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A newborn has severe coarctation of the aorta. What signs and symptoms would you find in this patient?",
@@ -4246,7 +4246,7 @@ const questionBank = {
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Hematopoiesis is the process of development of blood cells and other formed element occurs in childhood period at:",
@@ -4288,7 +4288,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Papules develop into thin-walled blisters filled with fluid. This is known as:",
@@ -4302,21 +4302,21 @@ const questionBank = {
             options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
             answer: "Hand-and-foot syndrome",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Active immunity is:",
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Precipitating factors or triggers of sickle cell crises include:",
@@ -4414,7 +4414,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Papules develop into thin-walled blisters filled with fluid. This is known as:",
@@ -4482,7 +4482,7 @@ const questionBank = {
             options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
             answer: "Hand-and-foot syndrome",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "The process of hematopoiesis of blood cells in children occurs in:",
@@ -4555,14 +4555,14 @@ const questionBank = {
             options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Antibodies produced after recovery from sickness.",
@@ -4590,7 +4590,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Foreign proteins, that stimulate the formation of antibodies.",
@@ -4604,14 +4604,14 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
             options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
             answer: "Dactylitis",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Precipitating factors or triggers of sickle cell crises is:",
@@ -4632,14 +4632,14 @@ const questionBank = {
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Growth can be viewed as: Growth is referred to... Growth is best defined as:",
@@ -5966,11 +5966,471 @@ const questionBank = {
             repeatedIn: ["Growth and Development", "High Risk Neonate"]
         },
         {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
+            options: ["Incubation period", "Communicability period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following is a Live attenuated virus vaccine?",
+            options: ["MMR", "DPT", "DT", "Typhoid"],
+            answer: "MMR"
+        },
+        {
+            question: "A newborn born by elective caesarian section under general anesthesia. He is in 20th percentile in intrauterine growth chart. Which of the following is the classification of this newborn by using intrauterine growth chart?",
+            options: ["He is small for gestational age", "He is appropriate for gestational age", "He is very low birth weight", "He is extremely low birth weight"],
+            answer: "He is appropriate for gestational age"
+        },
+        {
+            question: "A 30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. The neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
+            options: ["Lack of surfactant", "Bronchial spasm", "Pulmonary overload", "Immature bronchioles"],
+            answer: "Lack of surfactant"
+        },
+        {
+            question: "An infant whose birth weight is between 1,500-2,499 grams, regardless of gestational age, is classified as:",
+            options: ["Very low birth weight", "Moderate low birth weight", "Extremely low birth weight", "Mild low birth weight"],
+            answer: "Moderate low birth weight",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
+            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "_ is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
+            options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
+            answer: "Trophic feeding"
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with \\beta-thalassemia?",
+            options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
+            answer: "Promote compliance with transfusion and chelation therapy",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
+        },
+        {
+            question: "Nursing interventions for \\beta-thalassemia include all EXCEPT:",
+            options: ["Promoting infection prevention", "Monitoring for transfusion reactions", "Encouraging physical therapy and rest", "Administering aspirin to reduce iron overload"],
+            answer: "Administering aspirin to reduce iron overload"
+        },
+        {
+            question: "The most common manifestations of \\beta-Thalassemia Major are the following EXCEPT:",
+            options: ["Markedly enlarged spleen", "Decrease ferritin level", "Hemosiderosis", "Enlarged head and maxilla"],
+            answer: "Decrease ferritin level",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Select the option that stimulates the formation of antibodies:",
+            options: ["Antibodies", "Antibiotic", "Antigen", "Antibiol"],
+            answer: "Antigen"
+        },
+        {
+            question: "One of the following type of immunity in which antibodies are produced after recovery from sickness:",
+            options: ["Natural active immunity", "Artificial passive immunity", "Artificial active immunity", "Natural passive immunity"],
+            answer: "Natural active immunity"
+        },
+        {
+            question: "One of the following type of immunity in which antibodies are produced as a result from vaccination is known as:",
+            options: ["Artificial active immunity", "Natural active immunity", "Artificial passive immunity", "Natural passive immunity"],
+            answer: "Artificial active immunity"
+        },
+        {
+            question: "The following sign indicates that the infant is sick:",
+            options: ["Delivery by Caesarean section", "Birth weight of 1500 g (or less)", "Apnoea", "Preterm delivery"],
+            answer: "Apnoea"
+        },
+        {
+            question: "The weight of a 4 years old child is:",
+            options: ["6 kg", "14 kg", "10 kg", "16 kg"],
+            answer: "16 kg"
+        },
+        {
+            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
+            options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
+            answer: "6-24 months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The following are manifestations of \\beta-thalassemia major EXCEPT:",
+            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
+            answer: "Decrease serum ferritin"
+        },
+        {
+            question: "For which of the following reasons would a nurse report to the neonatologist that a newborn appears to be preterm?",
+            options: ["Newborn has a square window angle of 90", "Newborn has popliteal angle of 90", "Newborn has leathery and cracked skin", "Newborn has pronounced plantar creases"],
+            answer: "Newborn has a square window angle of 90"
+        },
+        {
+            question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks why her newborn infant needs the injection. The best response by the nurse would be:",
+            options: ["\"Your infant needs vitamin K to develop immunity.\"", "\"The vitamin K will protect your infant from being jaundiced.\"", "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"", "\"Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
+        },
+        {
+            question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expect to find?",
+            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
+            answer: "Closed anterior and posterior fontanels",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
+        },
+        {
+            question: "The nurse provides home care instruction to the mother of a child with chicken pox about preventing transmission of the virus. Which instruction should the nurse include?",
+            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses specific single-use utensils", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for a prescription for antibiotics for all household members"],
+            answer: "Isolate the child until the skin vesicles have dried and crusted"
+        },
+        {
+            question: "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of which stage of kernicterus?",
+            options: ["Stage I", "Stage II", "Stage III", "Stage IV"],
+            answer: "Stage I",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
+        },
+        {
+            question: "A girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increased ferritin level. What should the nurse give for her to prevent complication?",
+            options: ["Ringer lactate", "Iron supplement", "Deferoxamine", "Sodium chloride"],
+            answer: "Deferoxamine"
+        },
+        {
+            question: "A 8-year-old child was diagnosed with heart failure. Which of the following shows that he is strictly following the directed therapeutic regimen?",
+            options: ["Daily use of an antibiotic", "Normal weight for age", "Pulse rate less than 50 beats/minute", "Elevation in red blood cell (RBC) count"],
+            answer: "Normal weight for age"
+        },
+        {
+            question: "A child presents with mild fever, lymphadenopathy, and a maculopapular rash that started on the face and spread downward. What is the most likely diagnosis?",
+            options: ["Measles", "Chickenpox", "Rubella", "Scarlet fever"],
+            answer: "Rubella",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2024 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
+            options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
+            answer: "Continuous positive airway pressure (CPAP)",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Respiratory Distress Syndrome (RDS) has many causes?",
+            options: ["Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause", "No, RDS has only one cause", "RDS only occurs in full-term infants", "Surfactant deficiency never causes RDS"],
+            answer: "Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause"
+        },
+        {
+            question: "If lung maturity is complete, will it decrease?",
+            options: ["No, it becomes active", "Yes, surfactant production stops completely", "It turns into hyaline membrane disease", "It disappears before birth"],
+            answer: "No, it becomes active"
+        },
+        {
+            question: "Should I listen to her or listen to you?",
+            options: ["Listen to the student asking a relevant scientific question", "Ignore all students during the lecture", "Only listen to students sitting in the front row", "Stop the lecture completely"],
+            answer: "Listen to the student asking a relevant scientific question"
+        },
+        {
+            question: "So should I listen to her or what?",
+            options: ["Listen to her question and answer it scientifically", "End the session immediately", "Ask her to leave without answering", "Change the topic without addressing the question"],
+            answer: "Listen to her question and answer it scientifically"
+        },
+        {
+            question: "Why does a pregnant mother who is going to deliver at term need an antenatal corticosteroid (such as betamethasone or dexamethasone) injection?",
+            options: ["To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness", "To stop labor permanently", "To increase maternal blood sugar only", "Because a term infant always lacks surfactant"],
+            answer: "To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness"
+        },
+        {
+            question: "So why wouldn't I give it when indicated?",
+            options: ["Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth", "Because it always harms the fetus", "Because it prevents normal delivery", "Because it has no effect on fetal readiness"],
+            answer: "Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth"
+        },
+        {
+            question: "Why is an infant born with a congenital problem even when conditions appear normal?",
+            options: ["The exact cause may be unknown or multifactorial despite normal expectations", "It is always caused by poor maternal nutrition alone", "It only happens after the first month of life", "It can always be prevented by antibiotics"],
+            answer: "The exact cause may be unknown or multifactorial despite normal expectations"
+        },
+        {
+            question: "Who is the highest-ranking person who will come to you after that in the pediatric department?",
+            options: ["No one above the head of the pediatric department within the department hierarchy", "The resident doctor", "The intern nurse", "The ward clerk"],
+            answer: "No one above the head of the pediatric department within the department hierarchy"
+        },
+        {
+            question: "What do you say to it (the endotracheal/tracheal tube and positioning)?",
+            options: ["Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol", "Leave the tube unsecured without checking position", "Remove the tube immediately after insertion", "Ignore lung lobe anatomy"],
+            answer: "Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol"
+        },
+        {
+            question: "The lung has an upper lobe and a _ lobe.",
+            options: ["Lower lobe", "Middle-only lobe", "Gastric lobe", "Hepatic lobe"],
+            answer: "Lower lobe"
+        },
+        {
+            question: "Why do I give it in the second mode (SIMV)?",
+            options: ["Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator", "To prevent the infant from breathing on their own forever", "To turn off the oxygen sensor", "To cause barotrauma intentionally"],
+            answer: "Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator"
+        },
+        {
+            question: "My ventilator parameters are set for how long / based on what?",
+            options: ["Set according to the infant's clinical condition and reassessed/adjusted as needed", "Fixed once for the entire life of the infant", "Chosen randomly without assessment", "Independent of oxygen and respiratory status"],
+            answer: "Set according to the infant's clinical condition and reassessed/adjusted as needed"
+        },
+        {
+            question: "What are the four main parameters of a mechanical ventilator?",
+            options: ["FiO2, respiratory rate, pressure, and mode", "Heart rate, temperature, blood pressure, and weight", "Hemoglobin, bilirubin, glucose, and sodium", "Tidal volume only, humidity, alarm, and battery"],
+            answer: "FiO2, respiratory rate, pressure, and mode"
+        },
+        {
+            question: "What percentage of oxygen is in the room air around us?",
+            options: ["21%", "50%", "78%", "100%"],
+            answer: "21%"
+        },
+        {
+            question: "Which mode do I put on which patient?",
+            options: ["Choose the mode based on the infant's clinical condition and ability to breathe spontaneously", "Always use the same mode for every infant regardless of condition", "Use CPAP when full mandatory ventilation is required", "Use CMV when the infant only needs continuous positive airway pressure"],
+            answer: "Choose the mode based on the infant's clinical condition and ability to breathe spontaneously"
+        },
+        {
+            question: "Is it difficult, easy, or okay?",
+            options: ["It becomes clear and manageable once broken down step by step with clinical examples", "Impossible to understand for nursing students", "Unrelated to pediatric nursing care", "Only theoretical with no bedside value"],
+            answer: "It becomes clear and manageable once broken down step by step with clinical examples"
+        },
+        {
+            question: "So it means hypoglycemia in a full-term infant is below what level?",
+            options: ["Below 40 mg/dL", "Below 10 mg/dL", "Above 80 mg/dL", "Equal to 120 mg/dL"],
+            answer: "Below 40 mg/dL"
+        },
+        {
+            question: "Should I stop the IV infusion (IVI) now?",
+            options: ["No, do not stop until blood glucose stabilizes across at least three consecutive readings", "Yes, stop after a single reading", "Stop immediately before checking blood glucose", "Stop as soon as the infant cries once"],
+            answer: "No, do not stop until blood glucose stabilizes across at least three consecutive readings"
+        },
+        {
+            question: "What else among the things that cause pathological jaundice?",
+            options: ["Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising", "Normal breast milk feeding on day three alone", "Normal physiological liver immaturity resolving normally", "Adequate hydration and normal feeding"],
+            answer: "Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising"
+        },
+        {
+            question: "What happens in blood group or Rh incompatibility?",
+            options: ["Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice", "Red blood cells increase in number without breakdown", "Bilirubin drops to zero immediately", "The liver stops producing bile salts permanently"],
+            answer: "Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice"
+        },
+        {
+            question: "What is the purpose of this device (transcutaneous bilirubinometer) for infants?",
+            options: ["To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time", "To deliver mechanical ventilation breaths", "To measure blood glucose intravenously", "To administer phototherapy light"],
+            answer: "To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time"
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
+            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
+            options: ["Communicability period", "Incubation period", "Latent period", "None"],
+            answer: "Incubation period",
+            repeatCount: 7,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: ".........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
+            options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
+            answer: "Trophic feeding",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable",
+            options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
+            answer: "Trophic feeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
+            options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
+            answer: "6-24months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The following reasons would a nurse report to the neonatologist that a newborn appears to be preterm",
+            options: ["Newborn has a square window angle of 90°", "Newborn has popliteal angle of 90°", "Newborn has leathery and cracked skin", "Newborn has pronounced plantar creases"],
+            answer: "Newborn has a square window angle of 90°",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
+        },
+        {
+            question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks the nurse why her newborn infant needs the injection. The best response by the nurse would be:",
+            options: ["Your infant needs vitamin K to develop immunity", "The vitamin K will protect your infant from being jaundiced", "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding", "Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel."],
+            answer: "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
+        },
+        {
+            question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expects to find?",
+            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior and fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
+            answer: "Closed anterior and posterior fontanels",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "High Risk Neonate"]
+        },
+        {
+            question: "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of stage .... kernicterus",
+            options: ["I", "II", "III", "IV"],
+            answer: "I",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
+        },
+        {
+            question: "Girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increase ferritin level. What should the nurse give for her to prevent complication?",
+            options: ["Iron supplement", "Ringer lactate", "Sodium chloride", "Deferoxamine"],
+            answer: "Deferoxamine",
+            repeatCount: 2,
+            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "High Risk Neonate"]
+        },
+        {
+            question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with B-thalassemia?",
+            options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
+            answer: "Promote compliance with transfusion and chelation therapy",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
+        },
+        {
+            question: "30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. the neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
+            options: ["Bronchial spasm", "Lack of surfactant", "Immature bronchioles", "Pulmonary over load"],
+            answer: "Lack of surfactant",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2022 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "An infant whose birth weight is between 1.500-2.499 grams, regardless of gestational age they are classified as:",
+            options: ["moderate low birth weight", "Very low birth weight", "mild low birth weight", "Extremely low birth weight"],
+            answer: "moderate low birth weight",
+            repeatCount: 2,
+            repeatedIn: ["Quizzes", "High Risk Neonate"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
+            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
+            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
+            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
+            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "...........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or formula preventing mucosal atrophy and may be given by gavage as soon as the infant is stable",
+            options: ["NNS", "Trophic feeding", "Gavage Feeding", "Fortified feeding"],
+            answer: "Trophic feeding",
+            repeatCount: 4,
+            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
+            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
+            answer: "Feeding neonate every 2 to 3 hours",
+            repeatCount: 5,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
+            options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
+            answer: "Continuous positive airway pressure",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
+            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
+            answer: "Dactylitis",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "The most common manifestations of beta-Thalassemia Major are:",
+            options: ["Markedly enlarged spleen", "Enlarged head and maxilla", "Hemosiderosis", "All of the above"],
+            answer: "All of the above",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (First term)", "High Risk Neonate"]
+        },
+        {
             question: "Kangaroo mother care is:",
             options: ["A natural way of caring for infants", "Expensive way of providing infant care", "Only useful in poor countries", "Only used in intensive care units of large hospitals"],
             answer: "A natural way of caring for infants",
             repeatCount: 2,
             repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
+            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
+            answer: "Continuous positive airway pressure",
+            repeatCount: 7,
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
+            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
+            answer: "Hand-and-foot syndrome",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "Active immunity is:",
+            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
+            answer: "Antibodies produced by the body itself",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Artificial passive immunity means:",
+            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
+            answer: "Antibodies obtained through injection of serum",
+            repeatCount: 8,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
+        },
+        {
+            question: "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
+            options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
+            answer: "6-24 months",
+            repeatCount: 4,
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
+        },
+        {
+            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
+            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
+            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
+            repeatCount: 5,
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "Extremely low birth weight infant weighs:",
@@ -6807,7 +7267,7 @@ const questionBank = {
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Passive immunity can be acquired:",
@@ -6824,7 +7284,7 @@ const questionBank = {
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "The incubation period of Chickenpox (Varicella) is usually:",
@@ -6906,7 +7366,7 @@ const questionBank = {
             options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
@@ -6932,7 +7392,7 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
             answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A parent brings a 19-month-old toddler to the clinic for a well-child checkup. Regarding the toddler's fontanels, the nurse should expect to find:",
@@ -6972,7 +7432,7 @@ const questionBank = {
             options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
             answer: "6-24months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises, one of the most life threatening one is:",
@@ -6993,14 +7453,14 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
@@ -7028,14 +7488,14 @@ const questionBank = {
             options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
             options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
             answer: "6-24 months",
             repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "For caring for a hospitalized child, the length of the preparation session should be essentially tailored to the child's:",
@@ -7525,7 +7985,7 @@ const questionBank = {
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse is performing Apgar scoring for a newborn immediately after birth. nurse notes that the heart rate is less than 100, respiratory effort is irregular and muscle tone shows extremity flexion, nurse should document which of the following Apgar scores",
@@ -7539,14 +7999,14 @@ const questionBank = {
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
@@ -7791,7 +8251,7 @@ const questionBank = {
             options: ["Communicability period", "Incubation period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
@@ -7840,7 +8300,7 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin. Which correctly describes this finding?",
@@ -7861,14 +8321,14 @@ const questionBank = {
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
             options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
@@ -7917,7 +8377,7 @@ const questionBank = {
             options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "Antibodies produced after recovery from sickness represent:",
@@ -7931,14 +8391,14 @@ const questionBank = {
             options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
             answer: "Antibodies produced by the body itself",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Artificial passive immunity means:",
             options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
             answer: "Antibodies obtained through injection of serum",
             repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
             question: "Children with sickle cell anemia are exposed to many types of sickle cell crises. One of the most life-threatening is:",
@@ -7959,7 +8419,7 @@ const questionBank = {
             options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
             answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
@@ -7973,481 +8433,21 @@ const questionBank = {
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
             repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
             options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
             repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
             answer: "Feeding neonate every 2 to 3 hours",
             repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
-            options: ["Incubation period", "Communicability period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Which of the following is a Live attenuated virus vaccine?",
-            options: ["MMR", "DPT", "DT", "Typhoid"],
-            answer: "MMR"
-        },
-        {
-            question: "A newborn born by elective caesarian section under general anesthesia. He is in 20th percentile in intrauterine growth chart. Which of the following is the classification of this newborn by using intrauterine growth chart?",
-            options: ["He is small for gestational age", "He is appropriate for gestational age", "He is very low birth weight", "He is extremely low birth weight"],
-            answer: "He is appropriate for gestational age"
-        },
-        {
-            question: "A 30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. The neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
-            options: ["Lack of surfactant", "Bronchial spasm", "Pulmonary overload", "Immature bronchioles"],
-            answer: "Lack of surfactant"
-        },
-        {
-            question: "An infant whose birth weight is between 1,500-2,499 grams, regardless of gestational age, is classified as:",
-            options: ["Very low birth weight", "Moderate low birth weight", "Extremely low birth weight", "Mild low birth weight"],
-            answer: "Moderate low birth weight",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
-            options: ["\"The vitamin K will protect your newborn from being jaundiced.\"", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"", "\"Your newborn needs vitamin K to develop immunity.\"", "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "_ is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
-            options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
-            answer: "Trophic feeding"
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with \\beta-thalassemia?",
-            options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
-            answer: "Promote compliance with transfusion and chelation therapy",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
-        },
-        {
-            question: "Nursing interventions for \\beta-thalassemia include all EXCEPT:",
-            options: ["Promoting infection prevention", "Monitoring for transfusion reactions", "Encouraging physical therapy and rest", "Administering aspirin to reduce iron overload"],
-            answer: "Administering aspirin to reduce iron overload"
-        },
-        {
-            question: "The most common manifestations of \\beta-Thalassemia Major are the following EXCEPT:",
-            options: ["Markedly enlarged spleen", "Decrease ferritin level", "Hemosiderosis", "Enlarged head and maxilla"],
-            answer: "Decrease ferritin level",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Select the option that stimulates the formation of antibodies:",
-            options: ["Antibodies", "Antibiotic", "Antigen", "Antibiol"],
-            answer: "Antigen"
-        },
-        {
-            question: "One of the following type of immunity in which antibodies are produced after recovery from sickness:",
-            options: ["Natural active immunity", "Artificial passive immunity", "Artificial active immunity", "Natural passive immunity"],
-            answer: "Natural active immunity"
-        },
-        {
-            question: "One of the following type of immunity in which antibodies are produced as a result from vaccination is known as:",
-            options: ["Artificial active immunity", "Natural active immunity", "Artificial passive immunity", "Natural passive immunity"],
-            answer: "Artificial active immunity"
-        },
-        {
-            question: "The following sign indicates that the infant is sick:",
-            options: ["Delivery by Caesarean section", "Birth weight of 1500 g (or less)", "Apnoea", "Preterm delivery"],
-            answer: "Apnoea"
-        },
-        {
-            question: "The weight of a 4 years old child is:",
-            options: ["6 kg", "14 kg", "10 kg", "16 kg"],
-            answer: "16 kg"
-        },
-        {
-            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
-            options: ["2-6 months", "6-24 months", "4-6 years", "2-4 years"],
-            answer: "6-24 months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "The following are manifestations of \\beta-thalassemia major EXCEPT:",
-            options: ["Hemochromatosis", "Hemosiderosis", "Enlarged head and maxilla", "Decrease serum ferritin"],
-            answer: "Decrease serum ferritin"
-        },
-        {
-            question: "For which of the following reasons would a nurse report to the neonatologist that a newborn appears to be preterm?",
-            options: ["Newborn has a square window angle of 90", "Newborn has popliteal angle of 90", "Newborn has leathery and cracked skin", "Newborn has pronounced plantar creases"],
-            answer: "Newborn has a square window angle of 90"
-        },
-        {
-            question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks why her newborn infant needs the injection. The best response by the nurse would be:",
-            options: ["\"Your infant needs vitamin K to develop immunity.\"", "\"The vitamin K will protect your infant from being jaundiced.\"", "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"", "\"Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
-        },
-        {
-            question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expect to find?",
-            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
-            answer: "Closed anterior and posterior fontanels",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
-        },
-        {
-            question: "The nurse provides home care instruction to the mother of a child with chicken pox about preventing transmission of the virus. Which instruction should the nurse include?",
-            options: ["Isolate the child until the skin vesicles have dried and crusted", "Ensure that the child uses specific single-use utensils", "Bring all household members to the clinic immediately for varicella vaccine", "Ask the health care provider for a prescription for antibiotics for all household members"],
-            answer: "Isolate the child until the skin vesicles have dried and crusted"
-        },
-        {
-            question: "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of which stage of kernicterus?",
-            options: ["Stage I", "Stage II", "Stage III", "Stage IV"],
-            answer: "Stage I",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
-        },
-        {
-            question: "A girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increased ferritin level. What should the nurse give for her to prevent complication?",
-            options: ["Ringer lactate", "Iron supplement", "Deferoxamine", "Sodium chloride"],
-            answer: "Deferoxamine"
-        },
-        {
-            question: "A 8-year-old child was diagnosed with heart failure. Which of the following shows that he is strictly following the directed therapeutic regimen?",
-            options: ["Daily use of an antibiotic", "Normal weight for age", "Pulse rate less than 50 beats/minute", "Elevation in red blood cell (RBC) count"],
-            answer: "Normal weight for age"
-        },
-        {
-            question: "A child presents with mild fever, lymphadenopathy, and a maculopapular rash that started on the face and spread downward. What is the most likely diagnosis?",
-            options: ["Measles", "Chickenpox", "Rubella", "Scarlet fever"],
-            answer: "Rubella",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2024 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
-            options: ["Start positive pressure ventilation", "Start chest compression", "Deep pharyngeal suction", "Continuous positive airway pressure (CPAP)"],
-            answer: "Continuous positive airway pressure (CPAP)",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
-            options: ["Kyphosis", "Osteoporosis", "Dactylitis", "Bone marrow hyperplasia"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
-            options: ["Communicability period", "Incubation period", "Latent period", "None"],
-            answer: "Incubation period",
-            repeatCount: 7,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Quizzes", "Mid-Term 2024 (Summer)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: ".........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
-            options: ["Gavage Feeding", "NNS", "Trophic feeding", "Fortified feeding"],
-            answer: "Trophic feeding",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable",
-            options: ["NNS", "Gavage Feeding", "Trophic feeding", "Fortified feeding"],
-            answer: "Trophic feeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
-            options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
-            answer: "6-24months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "The following reasons would a nurse report to the neonatologist that a newborn appears to be preterm",
-            options: ["Newborn has a square window angle of 90°", "Newborn has popliteal angle of 90°", "Newborn has leathery and cracked skin", "Newborn has pronounced plantar creases"],
-            answer: "Newborn has a square window angle of 90°",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
-        },
-        {
-            question: "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks the nurse why her newborn infant needs the injection. The best response by the nurse would be:",
-            options: ["Your infant needs vitamin K to develop immunity", "The vitamin K will protect your infant from being jaundiced", "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding", "Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel."],
-            answer: "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
-        },
-        {
-            question: "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expects to find?",
-            options: ["Closed anterior fontanel and open posterior fontanel", "Open anterior and fontanel and closed posterior fontanel", "Closed anterior and posterior fontanels", "Open anterior and posterior fontanels"],
-            answer: "Closed anterior and posterior fontanels",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Neonatal examination paper"]
-        },
-        {
-            question: "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of stage .... kernicterus",
-            options: ["I", "II", "III", "IV"],
-            answer: "I",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
-        },
-        {
-            question: "Girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increase ferritin level. What should the nurse give for her to prevent complication?",
-            options: ["Iron supplement", "Ringer lactate", "Sodium chloride", "Deferoxamine"],
-            answer: "Deferoxamine",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Second term) - absentees", "Neonatal examination paper"]
-        },
-        {
-            question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with B-thalassemia?",
-            options: ["Promote physical therapy to prevent bone changes", "Promote compliance with transfusion and chelation therapy", "Foster the family's adjustment to the acute illness", "Teach family to prevent tissue deoxygenation"],
-            answer: "Promote compliance with transfusion and chelation therapy",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
-        },
-        {
-            question: "30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. the neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
-            options: ["Bronchial spasm", "Lack of surfactant", "Immature bronchioles", "Pulmonary over load"],
-            answer: "Lack of surfactant",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "An infant whose birth weight is between 1.500-2.499 grams, regardless of gestational age they are classified as:",
-            options: ["moderate low birth weight", "Very low birth weight", "mild low birth weight", "Extremely low birth weight"],
-            answer: "moderate low birth weight",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Neonatal examination paper"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
-            options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
-            answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
-            options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
-            answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "...........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or formula preventing mucosal atrophy and may be given by gavage as soon as the infant is stable",
-            options: ["NNS", "Trophic feeding", "Gavage Feeding", "Fortified feeding"],
-            answer: "Trophic feeding",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (First term)", "Final 2025 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
-            options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
-            answer: "Feeding neonate every 2 to 3 hours",
-            repeatCount: 5,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
-            options: ["Start positive pressure ventilation", "Continuous positive airway pressure", "Start chest compression", "Deep pharyngeal suction"],
-            answer: "Continuous positive airway pressure",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
-            options: ["Bone marrow hyperplasia", "Dactylitis", "Osteoporosis", "Kyphosis"],
-            answer: "Dactylitis",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "The most common manifestations of beta-Thalassemia Major are:",
-            options: ["Markedly enlarged spleen", "Enlarged head and maxilla", "Hemosiderosis", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
-            options: ["Start positive pressure ventilation", "Start chest compression", "Continuous positive airway pressure", "Deep pharyngeal suction"],
-            answer: "Continuous positive airway pressure",
-            repeatCount: 7,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
-            options: ["Kyphosis", "Hand-and-foot syndrome", "Osteoporosis", "Bone marrow hyperplasia"],
-            answer: "Hand-and-foot syndrome",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Active immunity is:",
-            options: ["Antibodies obtained from others", "Antibodies produced by the body itself", "Only temporary", "Only through breast milk"],
-            answer: "Antibodies produced by the body itself",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Artificial passive immunity means:",
-            options: ["Antibodies obtained through injection of serum", "Antibodies produced after infection", "Antibodies transferred through placenta", "Immunity without antibodies"],
-            answer: "Antibodies obtained through injection of serum",
-            repeatCount: 8,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Communicable Disease", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
-            options: ["2-6 months", "6-24 months", "2-4 years", "4-6 years"],
-            answer: "6-24 months",
-            repeatCount: 4,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
-            options: ["The vitamin K will protect your newborn from being jaundiced", "Fetus needs vitamin K to develop immunity", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines", "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"],
-            answer: "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
-            repeatCount: 5,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025", "Neonatal examination paper"]
-        },
-        {
-            question: "Respiratory Distress Syndrome (RDS) has many causes?",
-            options: ["Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause", "No, RDS has only one cause", "RDS only occurs in full-term infants", "Surfactant deficiency never causes RDS"],
-            answer: "Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause"
-        },
-        {
-            question: "If lung maturity is complete, will it decrease?",
-            options: ["No, it becomes active", "Yes, surfactant production stops completely", "It turns into hyaline membrane disease", "It disappears before birth"],
-            answer: "No, it becomes active"
-        },
-        {
-            question: "Should I listen to her or listen to you?",
-            options: ["Listen to the student asking a relevant scientific question", "Ignore all students during the lecture", "Only listen to students sitting in the front row", "Stop the lecture completely"],
-            answer: "Listen to the student asking a relevant scientific question"
-        },
-        {
-            question: "So should I listen to her or what?",
-            options: ["Listen to her question and answer it scientifically", "End the session immediately", "Ask her to leave without answering", "Change the topic without addressing the question"],
-            answer: "Listen to her question and answer it scientifically"
-        },
-        {
-            question: "Why does a pregnant mother who is going to deliver at term need an antenatal corticosteroid (such as betamethasone or dexamethasone) injection?",
-            options: ["To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness", "To stop labor permanently", "To increase maternal blood sugar only", "Because a term infant always lacks surfactant"],
-            answer: "To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness"
-        },
-        {
-            question: "So why wouldn't I give it when indicated?",
-            options: ["Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth", "Because it always harms the fetus", "Because it prevents normal delivery", "Because it has no effect on fetal readiness"],
-            answer: "Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth"
-        },
-        {
-            question: "Why is an infant born with a congenital problem even when conditions appear normal?",
-            options: ["The exact cause may be unknown or multifactorial despite normal expectations", "It is always caused by poor maternal nutrition alone", "It only happens after the first month of life", "It can always be prevented by antibiotics"],
-            answer: "The exact cause may be unknown or multifactorial despite normal expectations"
-        },
-        {
-            question: "Who is the highest-ranking person who will come to you after that in the pediatric department?",
-            options: ["No one above the head of the pediatric department within the department hierarchy", "The resident doctor", "The intern nurse", "The ward clerk"],
-            answer: "No one above the head of the pediatric department within the department hierarchy"
-        },
-        {
-            question: "What do you say to it (the endotracheal/tracheal tube and positioning)?",
-            options: ["Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol", "Leave the tube unsecured without checking position", "Remove the tube immediately after insertion", "Ignore lung lobe anatomy"],
-            answer: "Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol"
-        },
-        {
-            question: "The lung has an upper lobe and a _ lobe.",
-            options: ["Lower lobe", "Middle-only lobe", "Gastric lobe", "Hepatic lobe"],
-            answer: "Lower lobe"
-        },
-        {
-            question: "Why do I give it in the second mode (SIMV)?",
-            options: ["Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator", "To prevent the infant from breathing on their own forever", "To turn off the oxygen sensor", "To cause barotrauma intentionally"],
-            answer: "Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator"
-        },
-        {
-            question: "My ventilator parameters are set for how long / based on what?",
-            options: ["Set according to the infant's clinical condition and reassessed/adjusted as needed", "Fixed once for the entire life of the infant", "Chosen randomly without assessment", "Independent of oxygen and respiratory status"],
-            answer: "Set according to the infant's clinical condition and reassessed/adjusted as needed"
-        },
-        {
-            question: "What are the four main parameters of a mechanical ventilator?",
-            options: ["FiO2, respiratory rate, pressure, and mode", "Heart rate, temperature, blood pressure, and weight", "Hemoglobin, bilirubin, glucose, and sodium", "Tidal volume only, humidity, alarm, and battery"],
-            answer: "FiO2, respiratory rate, pressure, and mode"
-        },
-        {
-            question: "What percentage of oxygen is in the room air around us?",
-            options: ["21%", "50%", "78%", "100%"],
-            answer: "21%"
-        },
-        {
-            question: "Which mode do I put on which patient?",
-            options: ["Choose the mode based on the infant's clinical condition and ability to breathe spontaneously", "Always use the same mode for every infant regardless of condition", "Use CPAP when full mandatory ventilation is required", "Use CMV when the infant only needs continuous positive airway pressure"],
-            answer: "Choose the mode based on the infant's clinical condition and ability to breathe spontaneously"
-        },
-        {
-            question: "Is it difficult, easy, or okay?",
-            options: ["It becomes clear and manageable once broken down step by step with clinical examples", "Impossible to understand for nursing students", "Unrelated to pediatric nursing care", "Only theoretical with no bedside value"],
-            answer: "It becomes clear and manageable once broken down step by step with clinical examples"
-        },
-        {
-            question: "So it means hypoglycemia in a full-term infant is below what level?",
-            options: ["Below 40 mg/dL", "Below 10 mg/dL", "Above 80 mg/dL", "Equal to 120 mg/dL"],
-            answer: "Below 40 mg/dL"
-        },
-        {
-            question: "Should I stop the IV infusion (IVI) now?",
-            options: ["No, do not stop until blood glucose stabilizes across at least three consecutive readings", "Yes, stop after a single reading", "Stop immediately before checking blood glucose", "Stop as soon as the infant cries once"],
-            answer: "No, do not stop until blood glucose stabilizes across at least three consecutive readings"
-        },
-        {
-            question: "What else among the things that cause pathological jaundice?",
-            options: ["Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising", "Normal breast milk feeding on day three alone", "Normal physiological liver immaturity resolving normally", "Adequate hydration and normal feeding"],
-            answer: "Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising"
-        },
-        {
-            question: "What happens in blood group or Rh incompatibility?",
-            options: ["Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice", "Red blood cells increase in number without breakdown", "Bilirubin drops to zero immediately", "The liver stops producing bile salts permanently"],
-            answer: "Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice"
-        },
-        {
-            question: "What is the purpose of this device (transcutaneous bilirubinometer) for infants?",
-            options: ["To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time", "To deliver mechanical ventilation breaths", "To measure blood glucose intravenously", "To administer phototherapy light"],
-            answer: "To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time"
+            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         }
         ],
         tf: [
@@ -8456,28 +8456,28 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "4. Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "A child with cleft lip must not be feed milk immediately postoperatively",
@@ -8491,7 +8491,7 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-term 2023 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Umbilical cord has two veins and one artery.",
@@ -8519,7 +8519,7 @@ const questionBank = {
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-term 2022 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Intussusception is an acquired type of intestinal obstruction",
@@ -8639,14 +8639,14 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "The clinical manifestations of sickle cell anemia are caused by ischemia resulting from hemolytic anemia and chronic vaso-occlusive episodes.",
@@ -8686,154 +8686,154 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "1. Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon, ligament or other connective tissue.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "2. Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "3. To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "4. Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "5. Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "6. Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "7. Appropriate handling results in the infant crying and squirming.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Appropriate handling results in the infant crying and squirming.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "8. Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "9. Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins.",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "The measles rash typically appears 3-5 days after the initial symptoms of fever, cough, and runny nose",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Zovirax is the most common treatment for diphtheria",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "No photophobia appears on children with rubella",
@@ -8845,28 +8845,28 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "To make a formal diagnosis of SLE, the child must have had at least 7 from 11 revised criteria",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
             options: ["True", "False"],
             answer: "False",
             repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
             question: "The clinical manifestations of sickle cell anemia are caused by ischemia resulting from hemolytic anemia and chronic vaso-occlusive episodes.",
@@ -8880,7 +8880,7 @@ const questionBank = {
             options: ["True", "False"],
             answer: "True",
             repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
             question: "Birth weight normally doubles at 6 months, triples at 1 year, and quadruples at 2 years.",
@@ -9333,6 +9333,235 @@ const questionBank = {
             answer: "True"
         },
         {
+            question: "Treatment of rubeola includes Vitamin A.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Appropriate for gestational age means an infant whose weight falls between the 10th and 90th percentiles.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2022 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "A child with cleft lip must not be fed milk immediately postoperatively.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "In spina bifida occulta, there is protrusion of interspinal contents and the spinal cord.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Mid-term 2023 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "10. Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "11. Children with varicella should be treated with aspirin.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "12. The measles rash typically appears 3–5 days after the initial symptoms of fever, cough, and runny nose.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "13. Zovirax is the most common treatment for diphteria.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "14. No photophobia appear on children with rubella.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "15. Cyanosis may occur in VSD when blood shunt is reversed from left to right.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Children with varicella should be treated with aspirin",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "To make a formal diagnosis of SLE, the child must have had at least 7 from 11 revised criteria",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "1. Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon, ligament or other connective tissue.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "2. Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "3. To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 3,
+            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "4. Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 3,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 5,
+            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
+        },
+        {
+            question: "5. Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "6. Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "7. Appropriate handling results in the infant crying and squirming.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Appropriate handling results in the infant crying and squirming.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "8. Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "9. Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins.",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "The measles rash typically appears 3-5 days after the initial symptoms of fever, cough, and runny nose",
+            options: ["True", "False"],
+            answer: "True",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "Zovirax is the most common treatment for diphtheria",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
+        },
+        {
+            question: "A child with cleft lip must not be fed milk postoperatively.",
+            options: ["True", "False"],
+            answer: "False",
+            repeatCount: 2,
+            repeatedIn: ["High Risk Neonate", "Questions from Previous Exams"]
+        },
+        {
             question: "If the newborn does not start breathing spontaneously, resuscitation may be required.",
             options: ["True", "False"],
             answer: "True"
@@ -9682,7 +9911,7 @@ const questionBank = {
             options: ["True", "False"],
             answer: "False",
             repeatCount: 2,
-            repeatedIn: ["Questions from Previous Exams", "Neonatal examination paper"]
+            repeatedIn: ["High Risk Neonate", "Questions from Previous Exams"]
         },
         {
             question: "Appropriate for gestational age is between the 10th and 90th percentile.",
@@ -9795,235 +10024,6 @@ const questionBank = {
             answer: "True",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Treatment of rubeola includes Vitamin A.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "Appropriate for gestational age means an infant whose weight falls between the 10th and 90th percentiles.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "A child with cleft lip must not be fed milk immediately postoperatively.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "In spina bifida occulta, there is protrusion of interspinal contents and the spinal cord.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "10. Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "11. Children with varicella should be treated with aspirin.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "12. The measles rash typically appears 3–5 days after the initial symptoms of fever, cough, and runny nose.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "13. Zovirax is the most common treatment for diphteria.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "14. No photophobia appear on children with rubella.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "15. Cyanosis may occur in VSD when blood shunt is reversed from left to right.",
-            options: ["True", "False"],
-            answer: "False"
-        },
-        {
-            question: "Children with varicella should be treated with aspirin",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "To make a formal diagnosis of SLE, the child must have had at least 7 from 11 revised criteria",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "1. Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon, ligament or other connective tissue.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "2. Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "3. To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "4. Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 5,
-            repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "Neonatal examination paper"]
-        },
-        {
-            question: "5. Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "6. Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "7. Appropriate handling results in the infant crying and squirming.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Appropriate handling results in the infant crying and squirming.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "8. Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "9. Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins.",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "The measles rash typically appears 3-5 days after the initial symptoms of fever, cough, and runny nose",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "Zovirax is the most common treatment for diphtheria",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Final 2025 (Second term)", "Neonatal examination paper"]
-        },
-        {
-            question: "A child with cleft lip must not be fed milk postoperatively.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["Questions from Previous Exams", "Neonatal examination paper"]
         }
         ]
     },
@@ -15477,6 +15477,48 @@ const questionBank = {
             answer: "Cochrane library"
         },
         {
+            question: "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
+            options: ["Intervention", "Diagnosis", "Frequency.", "Prognosis"],
+            answer: "Diagnosis",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics. To do this you have to utilize which of the following:",
+            options: ["Single blinding", "Intention to treat analysis.", "Random assignment", "Double blinding"],
+            answer: "Random assignment",
+            repeatCount: 4,
+            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "To ensure that the study sample is homogenous, you should perform which of the following:",
+            options: ["Select subjects randomly", "Ensure that the study groups are large enough", "Apply intention to treat principle", "Apply relevant inclusion/exclusion criteria"],
+            answer: "Apply relevant inclusion/exclusion criteria",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
+            options: ["A guide for nurses in making clinical decisions.", "Based on the latest textbook information.", "Easily attained at the bedside.", "Always right for all situations"],
+            answer: "A guide for nurses in making clinical decisions.",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "RCTs are characterized by all the following EXCEPT:",
+            options: ["Comparative studies.", "Examine cause-effect relation between variables", "A type of quantitative research.", "It is feasible for all research problems"],
+            answer: "It is feasible for all research problems",
+            repeatCount: 2,
+            repeatedIn: ["Final Practice 2023", "Quizzes"]
+        },
+        {
             question: "The best statement which describes the meaning of research is:",
             options: ["Studies concerning nursing practice only", "Acquiring body of knowledge on a topic", "Finding out evidence from database", "Systematic inquiry designed to develop and extend nursing knowledge"],
             answer: "Systematic inquiry designed to develop and extend nursing knowledge"
@@ -15495,6 +15537,20 @@ const questionBank = {
             question: "The research design which is used to identify any gaps in current research to suggest areas for further investigation:",
             options: ["Cohort study", "Randomized control trial", "Case control study.", "Systematic Reviews"],
             answer: "Systematic Reviews"
+        },
+        {
+            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
+            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
+            answer: "Systematic review and meta-analysis",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
+        },
+        {
+            question: "Nurses must verify that the information supporting their clinical care is.....",
+            options: ["Detailed", "Simple", "Applicable", "Attractive"],
+            answer: "Applicable",
+            repeatCount: 3,
+            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
         },
         {
             question: "Clinical question:",
@@ -15518,46 +15574,11 @@ const questionBank = {
             repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
         },
         {
-            question: "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
-            options: ["Intervention", "Diagnosis", "Frequency.", "Prognosis"],
-            answer: "Diagnosis",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "If you want to study the effectiveness of back massage on labor pain for primiparous women and you need to have a \"massage\" and \"no massage\" groups equal with respect to extraneous characteristics. To do this you have to utilize which of the following:",
-            options: ["Single blinding", "Intention to treat analysis.", "Random assignment", "Double blinding"],
-            answer: "Random assignment",
-            repeatCount: 4,
-            repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
             question: "Intention to treat analysis means that:",
             options: ["Your attention should be given to treatment group", "Analyze only subjects who complete the treatment", "Subjects should be analyzed in the groups to which they were randomized", "Exclude subjects who has an adverse effect from treatment from analysis"],
             answer: "Subjects should be analyzed in the groups to which they were randomized",
             repeatCount: 4,
             repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "To ensure that the study sample is homogenous, you should perform which of the following:",
-            options: ["Select subjects randomly", "Ensure that the study groups are large enough", "Apply intention to treat principle", "Apply relevant inclusion/exclusion criteria"],
-            answer: "Apply relevant inclusion/exclusion criteria",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "Nurses must verify that the information supporting their clinical care is.....",
-            options: ["Detailed", "Simple", "Applicable", "Attractive"],
-            answer: "Applicable",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2025", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
-            options: ["A guide for nurses in making clinical decisions.", "Based on the latest textbook information.", "Easily attained at the bedside.", "Always right for all situations"],
-            answer: "A guide for nurses in making clinical decisions.",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
         },
         {
             question: "For critically ill children, are constant low-pressure beds more effective than high specification foam mattresses? What is the missing element in this question?",
@@ -15572,27 +15593,6 @@ const questionBank = {
             answer: "Random assignment",
             repeatCount: 4,
             repeatedIn: ["Final Practice 2025", "Final Practice 2023", "Quizzes", "Evidence-Based Practice Final Exam"]
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is:",
-            options: ["Systematic review and meta-analysis", "Randomized control trial", "Case control study.", "Control trial without randomization"],
-            answer: "Systematic review and meta-analysis",
-            repeatCount: 3,
-            repeatedIn: ["Final Practice 2023", "Quizzes", "Dr. Hala's Questions"]
-        },
-        {
-            question: "RCTs are characterized by all the following EXCEPT:",
-            options: ["Comparative studies.", "Examine cause-effect relation between variables", "A type of quantitative research.", "It is feasible for all research problems"],
-            answer: "It is feasible for all research problems",
-            repeatCount: 2,
-            repeatedIn: ["Final Practice 2023", "Quizzes"]
         },
         {
             question: "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer in immobilized patient? What is the most appropriate research design to answer this clinical question?",
@@ -18043,18 +18043,18 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Midterm 26"]
         },
         {
-            question: "Which of the following is an example of adaptive coping?",
-            options: ["Turning to unhealthy habits like smoking or drinking", "Overworking to avoid thinking about the problem", "Dairy writing to express emotions and gain clarity", "Ignoring the issue and hoping it goes away"],
-            answer: "Dairy writing to express emotions and gain clarity",
-            repeatCount: 4,
-            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26", "Midterm 26 Make-up Exam"]
-        },
-        {
             question: "A normal physiological and psychological response to situations that threaten or challenge the individual and require some kind of adjustment is called:",
             options: ["Stress", "Frustration", "Conflict", "Stressor"],
             answer: "Stress",
             repeatCount: 3,
             repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26"]
+        },
+        {
+            question: "Which of the following is an example of adaptive coping?",
+            options: ["Turning to unhealthy habits like smoking or drinking", "Overworking to avoid thinking about the problem", "Dairy writing to express emotions and gain clarity", "Ignoring the issue and hoping it goes away"],
+            answer: "Dairy writing to express emotions and gain clarity",
+            repeatCount: 4,
+            repeatedIn: ["Previous Years Compilation", "Quizzes", "Midterm 26", "Midterm 26 Make-up Exam"]
         },
         {
             question: "The difference between stress and a stressor is that a stressor is:",
@@ -19868,18 +19868,16 @@ const questionSections = {
         { key: "final-2025-second-term", name: "Final 2025 (Second term)", mcq: [588, 682], tf: [38, 63] },
         { key: "mid-term-2026-first-term", name: "Mid-Term 2026 (First term)", mcq: [682, 735], tf: [63, 65] },
         { key: "growth-and-development", name: "Growth and Development", mcq: [735, 803], tf: [65, 82] },
-        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [803, 1001], tf: [82, 155] },
-        { key: "normal-newborn", name: "Normal Newborn", mcq: [1001, 1085], tf: [155, 195] },
-        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1085, 1116], tf: [195, 202] },
-        { key: "blood-disorder", name: "Blood Disorder", mcq: [1116, 1163], tf: [202, 204] },
-        { key: "communicable-disease", name: "Communicable Disease", mcq: [1163, 1183], tf: [204, 219] },
-        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [1183, 1203], tf: [219, 219] },
-        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [1203, 1221], tf: [219, 219] },
-        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [1221, 1245], tf: [219, 219] },
-        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1245, 1258], tf: [219, 233] },
-        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [1258, 1347], tf: [233, 243] },
-        { key: "neonatal-examination-paper", name: "Neonatal examination paper", mcq: [1347, 1402], tf: [243, 278] },
-        { key: "respiratory-distress-syndrome", name: "Respiratory Distress Syndrome", mcq: [1402, 1423], tf: [278, 278] }
+        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [803, 1077], tf: [82, 190] },
+        { key: "normal-newborn", name: "Normal Newborn", mcq: [1077, 1161], tf: [190, 230] },
+        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1161, 1192], tf: [230, 237] },
+        { key: "blood-disorder", name: "Blood Disorder", mcq: [1192, 1239], tf: [237, 239] },
+        { key: "communicable-disease", name: "Communicable Disease", mcq: [1239, 1259], tf: [239, 254] },
+        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [1259, 1279], tf: [254, 254] },
+        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [1279, 1297], tf: [254, 254] },
+        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [1297, 1321], tf: [254, 254] },
+        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1321, 1334], tf: [254, 268] },
+        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [1334, 1423], tf: [268, 278] }
     ],
     pediatricMedicine: [
         { key: "lecture-1-diarrhea-gastroenteritis-and-dysentery", name: "Lecture 1 - Diarrhea, Gastroenteritis and Dysentery", mcq: [0, 26], tf: [0, 12] },
