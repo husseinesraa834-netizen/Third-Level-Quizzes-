@@ -82,12 +82,42 @@ function injectStyles() {
             margin: 0 0 8px;
         }
 
-        .exam-q-repeat {
+        .exam-q-repeat-wrap {
             text-align: center;
-            font-size: 14px;
-            line-height: 1.5;
-            color: #f59e0b;
             margin: 0 0 10px;
+        }
+
+        .repeat-badge {
+            display: inline-block;
+            width: auto;
+            margin: 0;
+            padding: 3px 12px;
+            font-size: 12px;
+            font-weight: bold;
+            line-height: 1.6;
+            color: #f59e0b;
+            background: rgba(245, 158, 11, 0.14);
+            border: 1px solid rgba(245, 158, 11, 0.55);
+            border-radius: 999px;
+            cursor: pointer;
+        }
+
+        .repeat-badge:hover {
+            background: rgba(245, 158, 11, 0.24);
+            transform: none;
+            box-shadow: none;
+        }
+
+        .repeat-badge-static {
+            cursor: default;
+        }
+
+        .exam-q-repeat-detail {
+            text-align: center;
+            font-size: 13px;
+            line-height: 1.6;
+            color: #f59e0b;
+            margin: 6px 0 0;
         }
 
         .exam-q-options {
@@ -335,23 +365,78 @@ function escapeHtml(value) {
         .replace(/'/g, "&#39;");
 }
 
-function repeatMarkHtml(question) {
+const ARABIC_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
+
+function arabicNumber(value) {
+    return String(value)
+        .split("")
+        .map(digit => (/[0-9]/.test(digit) ? ARABIC_DIGITS[Number(digit)] : digit))
+        .join("");
+}
+
+function repeatYears(question) {
+    const years = [];
+
+    (question.repeatedIn || []).forEach(name => {
+        const text = String(name);
+
+        const full = text.match(/\b(?:19|20)\d{2}\b/g) || [];
+
+        if (full.length) {
+            full.forEach(year => {
+                if (!years.includes(year)) years.push(year);
+            });
+            return;
+        }
+
+        const short = text.match(/\b(?:midterm|mid-term|final|exam|quiz|retake)\b[^0-9]{0,24}(\d{2})\b/i);
+
+        if (short) {
+            const year = String(2000 + Number(short[1]));
+            if (!years.includes(year)) years.push(year);
+        }
+    });
+
+    return years.sort((a, b) => Number(b) - Number(a));
+}
+
+function repeatBadgeHtml(question) {
     if (!question || !question.repeatCount || question.repeatCount < 2) return "";
 
-    const times = question.repeatCount === 2
-        ? "متكرر مرتين"
-        : "متكرر " + question.repeatCount + " مرات";
+    const label = "متكرر ×" + arabicNumber(question.repeatCount);
+    const years = repeatYears(question);
 
-    const where = question.repeatedIn || [];
+    let html = '<div class="exam-q-repeat-wrap">';
 
-    let html = '<p class="exam-q-repeat" dir="rtl">';
-    html += escapeHtml(where.length ? times + " · ظهر في:" : times);
+    if (years.length) {
+        html += '<button type="button" class="repeat-badge" aria-expanded="false">' +
+            label + "</button>";
 
-    if (where.length) {
-        html += '<br><span dir="ltr">' + escapeHtml(where.join(" · ")) + "</span>";
+        html += '<p class="exam-q-repeat-detail" hidden><span dir="ltr">' +
+            escapeHtml(years.join(" · ")) + "</span></p>";
+    } else {
+        html += '<span class="repeat-badge repeat-badge-static">' + label + "</span>";
     }
 
-    return html + "</p>";
+    return html + "</div>";
+}
+
+function toggleRepeatDetail(badge) {
+    const wrap = badge.parentNode;
+    if (!wrap) return;
+
+    const detail = wrap.querySelector(".exam-q-repeat-detail");
+    if (!detail) return;
+
+    const isOpen = badge.getAttribute("aria-expanded") === "true";
+
+    badge.setAttribute("aria-expanded", isOpen ? "false" : "true");
+
+    if (isOpen) {
+        detail.setAttribute("hidden", "");
+    } else {
+        detail.removeAttribute("hidden");
+    }
 }
 
 function feedbackHtml(question, answered, correctIndex, chosen) {
@@ -359,9 +444,7 @@ function feedbackHtml(question, answered, correctIndex, chosen) {
 
     const isCorrect = chosen === correctIndex;
 
-    const text = isCorrect
-        ? "Correct Answer! ✓"
-        : "Wrong Answer! Correct answer: " + question.answer;
+    const text = isCorrect ? "Correct Answer! ✓" : "Wrong Answer!";
 
     const classes = isCorrect ? "correct-feedback" : "wrong-feedback";
 
@@ -379,7 +462,7 @@ function questionCardHtml(question, index) {
     html += '<p class="exam-q-text">' + (index + 1) + ". " +
         escapeHtml(question.question) + "</p>";
 
-    html += repeatMarkHtml(question);
+    html += repeatBadgeHtml(question);
 
     html += '<div class="exam-q-options">';
 
@@ -433,7 +516,7 @@ function renderExamPage() {
     }
     list.innerHTML = cards.join("");
 
-    list.addEventListener("click", handleOptionClick);
+    list.addEventListener("click", handleListClick);
 
     updateExamStatus();
 
@@ -463,8 +546,16 @@ function updateExamStatus() {
     }
 }
 
-function handleOptionClick(event) {
-    const button = event.target.closest ? event.target.closest(".option-btn") : null;
+function handleListClick(event) {
+    const target = event.target;
+
+    const badge = target.closest ? target.closest(".repeat-badge") : null;
+    if (badge) {
+        toggleRepeatDetail(badge);
+        return;
+    }
+
+    const button = target.closest ? target.closest(".option-btn") : null;
     if (!button) return;
     if (examSubmitted) return;
 
@@ -496,9 +587,7 @@ function handleOptionClick(event) {
 
         const feedback = card.querySelector(".exam-q-feedback");
         if (feedback) {
-            feedback.textContent = isCorrect
-                ? "Correct Answer! ✓"
-                : "Wrong Answer! Correct answer: " + question.answer;
+            feedback.textContent = isCorrect ? "Correct Answer! ✓" : "Wrong Answer!";
 
             feedback.className = "exam-q-feedback " +
                 (isCorrect ? "correct-feedback" : "wrong-feedback");
