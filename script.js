@@ -101,6 +101,20 @@ function injectStyles() {
             text-align: left;
         }
 
+        .exam-q.answered .option-btn {
+            cursor: default;
+            pointer-events: none;
+        }
+
+        .exam-q.answered .option-btn:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
+        .exam-q.answered .option-btn:not(.correct):not(.wrong) {
+            opacity: 0.45;
+        }
+
         .exam-q-feedback {
             text-align: center;
             font-size: 15px;
@@ -405,7 +419,7 @@ function questionCardHtml(question, index) {
 
     const correctIndex = (question.options || []).indexOf(question.answer);
 
-    let html = '<div class="exam-q" data-index="' + index + '">';
+    let html = '<div class="exam-q' + (answered ? " answered" : "") + '" data-index="' + index + '">';
 
     html += repeatHintHtml(question);
 
@@ -507,6 +521,9 @@ function handleListClick(event) {
     const question = currentQuestions[questionIndex];
     if (!question) return;
 
+    // an answered question is locked: the correction stays as it is
+    if (answeredQuestions[questionIndex]) return;
+
     userAnswers[questionIndex] = optionIndex;
     answeredQuestions[questionIndex] = true;
 
@@ -515,6 +532,8 @@ function handleListClick(event) {
 
     const card = button.closest(".exam-q");
     if (card) {
+        card.classList.add("answered");
+
         card.querySelectorAll(".option-btn").forEach((other, index) => {
             other.classList.remove("correct", "wrong");
 
