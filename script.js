@@ -82,42 +82,12 @@ function injectStyles() {
             margin: 0 0 8px;
         }
 
-        .exam-q-repeat-wrap {
-            text-align: center;
-            margin: 0 0 10px;
-        }
-
-        .repeat-badge {
-            display: inline-block;
-            width: auto;
-            margin: 0;
-            padding: 3px 12px;
+        .exam-q-repeat-hint {
+            text-align: left;
             font-size: 12px;
-            font-weight: bold;
-            line-height: 1.6;
+            line-height: 1.5;
             color: #f59e0b;
-            background: rgba(245, 158, 11, 0.14);
-            border: 1px solid rgba(245, 158, 11, 0.55);
-            border-radius: 999px;
-            cursor: pointer;
-        }
-
-        .repeat-badge:hover {
-            background: rgba(245, 158, 11, 0.24);
-            transform: none;
-            box-shadow: none;
-        }
-
-        .repeat-badge-static {
-            cursor: default;
-        }
-
-        .exam-q-repeat-detail {
-            text-align: center;
-            font-size: 13px;
-            line-height: 1.6;
-            color: #f59e0b;
-            margin: 6px 0 0;
+            margin: 0 0 4px;
         }
 
         .exam-q-options {
@@ -348,8 +318,16 @@ function buildQuestionList() {
 
 function examTitle() {
     const section = currentSection();
-    const subject = selectedSubjectName || "";
-    return section ? subject + " · " + section.name : subject + " · All sections";
+    return shortSectionTitle(section ? section.name : "All sections");
+}
+
+function shortSectionTitle(name) {
+    const text = String(name || "");
+
+    if (/\bmid[\s-]?terms?\b/i.test(text)) return "Mid";
+    if (/\bfinals?\b/i.test(text)) return "Final";
+
+    return text;
 }
 
 /* ------------------------------------------------------------------ */
@@ -365,90 +343,60 @@ function escapeHtml(value) {
         .replace(/'/g, "&#39;");
 }
 
-const ARABIC_DIGITS = ["٠", "١", "٢", "٣", "٤", "٥", "٦", "٧", "٨", "٩"];
+function sectionYear(name) {
+    const text = String(name || "");
 
-function arabicNumber(value) {
-    return String(value)
-        .split("")
-        .map(digit => (/[0-9]/.test(digit) ? ARABIC_DIGITS[Number(digit)] : digit))
-        .join("");
+    const full = text.match(/\b(?:19|20)\d{2}\b/);
+
+    if (full) return Number(full[0]);
+
+    const short = text.match(/\b(?:midterm|mid-term|final|exam|quiz|retake)\b[^0-9]{0,24}(\d{2})\b/i);
+
+    return short ? 2000 + Number(short[1]) : 0;
 }
 
-function repeatYears(question) {
-    const years = [];
+function repeatLabels(question) {
+    const entries = (question.repeatedIn || []).map((name, index) => ({
+        label: shortSectionTitle(name),
+        year: sectionYear(name),
+        order: index
+    }));
 
-    (question.repeatedIn || []).forEach(name => {
-        const text = String(name);
+    entries.sort((a, b) => (b.year - a.year) || (a.order - b.order));
 
-        const full = text.match(/\b(?:19|20)\d{2}\b/g) || [];
+    const labels = [];
 
-        if (full.length) {
-            full.forEach(year => {
-                if (!years.includes(year)) years.push(year);
-            });
-            return;
-        }
-
-        const short = text.match(/\b(?:midterm|mid-term|final|exam|quiz|retake)\b[^0-9]{0,24}(\d{2})\b/i);
-
-        if (short) {
-            const year = String(2000 + Number(short[1]));
-            if (!years.includes(year)) years.push(year);
-        }
+    entries.forEach(entry => {
+        if (entry.label !== "Final" && entry.label !== "Mid") return;
+        if (!labels.includes(entry.label)) labels.push(entry.label);
     });
 
-    return years.sort((a, b) => Number(b) - Number(a));
+    return labels;
 }
 
-function repeatBadgeHtml(question) {
+function repeatHintHtml(question) {
     if (!question || !question.repeatCount || question.repeatCount < 2) return "";
 
-    const label = "متكرر ×" + arabicNumber(question.repeatCount);
-    const years = repeatYears(question);
+    const labels = repeatLabels(question);
+    if (!labels.length) return "";
 
-    let html = '<div class="exam-q-repeat-wrap">';
-
-    if (years.length) {
-        html += '<button type="button" class="repeat-badge" aria-expanded="false">' +
-            label + "</button>";
-
-        html += '<p class="exam-q-repeat-detail" hidden><span dir="ltr">' +
-            escapeHtml(years.join(" · ")) + "</span></p>";
-    } else {
-        html += '<span class="repeat-badge repeat-badge-static">' + label + "</span>";
-    }
-
-    return html + "</div>";
+    return '<p class="exam-q-repeat-hint" dir="auto">' +
+        escapeHtml(labels.join(" · ")) + "</p>";
 }
 
-function toggleRepeatDetail(badge) {
-    const wrap = badge.parentNode;
-    if (!wrap) return;
-
-    const detail = wrap.querySelector(".exam-q-repeat-detail");
-    if (!detail) return;
-
-    const isOpen = badge.getAttribute("aria-expanded") === "true";
-
-    badge.setAttribute("aria-expanded", isOpen ? "false" : "true");
-
-    if (isOpen) {
-        detail.setAttribute("hidden", "");
-    } else {
-        detail.removeAttribute("hidden");
-    }
+function feedbackParts(isCorrect) {
+    return {
+        classes: isCorrect ? "correct-feedback" : "wrong-feedback",
+        html: escapeHtml(isCorrect ? "Correct Answer! ✓" : "Wrong Answer!")
+    };
 }
 
-function feedbackHtml(question, answered, correctIndex, chosen) {
+function feedbackHtml(answered, correctIndex, chosen) {
     if (!answered) return '<p class="exam-q-feedback"></p>';
 
-    const isCorrect = chosen === correctIndex;
+    const parts = feedbackParts(chosen === correctIndex);
 
-    const text = isCorrect ? "Correct Answer! ✓" : "Wrong Answer!";
-
-    const classes = isCorrect ? "correct-feedback" : "wrong-feedback";
-
-    return '<p class="exam-q-feedback ' + classes + '">' + escapeHtml(text) + "</p>";
+    return '<p class="exam-q-feedback ' + parts.classes + '">' + parts.html + "</p>";
 }
 
 function questionCardHtml(question, index) {
@@ -459,10 +407,10 @@ function questionCardHtml(question, index) {
 
     let html = '<div class="exam-q" data-index="' + index + '">';
 
+    html += repeatHintHtml(question);
+
     html += '<p class="exam-q-text">' + (index + 1) + ". " +
         escapeHtml(question.question) + "</p>";
-
-    html += repeatBadgeHtml(question);
 
     html += '<div class="exam-q-options">';
 
@@ -484,7 +432,7 @@ function questionCardHtml(question, index) {
 
     html += "</div>";
 
-    html += feedbackHtml(question, answered, correctIndex, chosen);
+    html += feedbackHtml(answered, correctIndex, chosen);
 
     html += "</div>";
 
@@ -531,7 +479,7 @@ function updateExamStatus() {
 
     const counter = document.getElementById("question-counter");
     if (counter) {
-        counter.textContent = examTitle() + " · " + total + " questions";
+        counter.textContent = examTitle();
     }
 
     const status = document.getElementById("score-display");
@@ -547,15 +495,7 @@ function updateExamStatus() {
 }
 
 function handleListClick(event) {
-    const target = event.target;
-
-    const badge = target.closest ? target.closest(".repeat-badge") : null;
-    if (badge) {
-        toggleRepeatDetail(badge);
-        return;
-    }
-
-    const button = target.closest ? target.closest(".option-btn") : null;
+    const button = event.target.closest ? event.target.closest(".option-btn") : null;
     if (!button) return;
     if (examSubmitted) return;
 
@@ -587,10 +527,10 @@ function handleListClick(event) {
 
         const feedback = card.querySelector(".exam-q-feedback");
         if (feedback) {
-            feedback.textContent = isCorrect ? "Correct Answer! ✓" : "Wrong Answer!";
+            const parts = feedbackParts(isCorrect);
 
-            feedback.className = "exam-q-feedback " +
-                (isCorrect ? "correct-feedback" : "wrong-feedback");
+            feedback.className = "exam-q-feedback " + parts.classes;
+            feedback.innerHTML = parts.html;
         }
     }
 
