@@ -40,6 +40,17 @@
             </button>
         </section>
 
+
+        <!-- Section Screen -->
+        <section id="section-screen" class="screen hidden">
+            <h2 id="section-subject-title">Select Section</h2>
+            <div id="sections-container"></div>
+
+            <button class="back-btn" onclick="goBack('subject-screen')">
+                Back
+            </button>
+        </section>
+
         <!-- Quiz Mode Screen -->
         <section id="mode-screen" class="screen hidden">
             <h2 id="subject-selected-title">Selected Subject</h2>
@@ -67,6 +78,8 @@
             </div>
 
             <h2 id="question-text"></h2>
+
+            <p id="question-repeat" dir="auto" style="display:none; margin: -6px 0 14px; font-size: 14px; color: #f59e0b; text-align: center; line-height: 1.5;"></p>
 
             <div id="options-container"></div>
 

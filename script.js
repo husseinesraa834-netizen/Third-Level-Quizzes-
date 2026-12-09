@@ -4,6 +4,8 @@ let score = 0;
 
 let selectedDepartment = "";
 let selectedSubject = "";
+let selectedSubjectName = "";
+let selectedSection = "all";
 let selectedMode = "";
 
 let userAnswers = [];
@@ -32,6 +34,8 @@ function saveProgress(screen = "quiz") {
     const progress = {
         department: selectedDepartment,
         subject: selectedSubject,
+        subjectName: selectedSubjectName,
+        section: selectedSection,
         mode: selectedMode,
         index: currentIndex,
         score: score,
@@ -94,13 +98,115 @@ function showSubjects(departmentKey) {
 
 function selectSubject(subjectKey, subjectName) {
     selectedSubject = subjectKey;
+    selectedSubjectName = subjectName;
+    selectedSection = "all";
 
-    document.getElementById("subject-selected-title").textContent = subjectName;
+    showSections(subjectKey, subjectName);
+
+    saveProgress("section");
+}
+
+function subjectSections(subjectKey) {
+    if (typeof questionSections === "undefined") return [];
+    return questionSections[subjectKey] || [];
+}
+
+function sectionLabel(section) {
+    const mcqCount = section.mcq[1] - section.mcq[0];
+    const tfCount = section.tf[1] - section.tf[0];
+    const parts = [];
+    if (mcqCount) parts.push(mcqCount + " MCQ");
+    if (tfCount) parts.push(tfCount + " True/False");
+    return parts.join(" · ");
+}
+
+function showSections(subjectKey, subjectName) {
+    selectedSubject = subjectKey;
+    if (subjectName) selectedSubjectName = subjectName;
+
+    const title = document.getElementById("section-subject-title");
+    if (title) title.textContent = selectedSubjectName || "Select Section";
+
+    const container = document.getElementById("sections-container");
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    const bank = questionBank[subjectKey] || {};
+    const sections = subjectSections(subjectKey);
+
+    const entries = [{
+        key: "all",
+        name: "All sections",
+        mcq: [0, (bank.mcq || []).length],
+        tf: [0, (bank.tf || []).length]
+    }].concat(sections);
+
+    entries.forEach(section => {
+        const button = document.createElement("button");
+        const counts = sectionLabel(section);
+        button.textContent = counts ? section.name + " (" + counts + ")" : section.name;
+        button.onclick = () => selectSection(section.key, section.name);
+        container.appendChild(button);
+    });
+
+    hideAllScreens();
+    document.getElementById("section-screen").classList.remove("hidden");
+}
+
+function selectSection(sectionKey, sectionName) {
+    selectedSection = sectionKey;
+
+    document.getElementById("subject-selected-title").textContent =
+        sectionKey === "all" ? selectedSubjectName : selectedSubjectName + " · " + sectionName;
 
     hideAllScreens();
     document.getElementById("mode-screen").classList.remove("hidden");
 
     saveProgress("mode");
+}
+
+function currentSection() {
+    if (selectedSection === "all") return null;
+    const sections = subjectSections(selectedSubject);
+    return sections.find(section => section.key === selectedSection) || null;
+}
+
+function sliceSection(list, range) {
+    if (!range) return [...list];
+    return list.slice(range[0], range[1]);
+}
+
+function showRepeatMark(question) {
+    const mark = document.getElementById("question-repeat");
+    if (!mark) return;
+
+    if (!question || !question.repeatCount || question.repeatCount < 2) {
+        mark.textContent = "";
+        mark.style.display = "none";
+        return;
+    }
+
+    const times = question.repeatCount === 2 ? "متكرر مرتين" : "متكرر " + question.repeatCount + " مرات";
+    const where = question.repeatedIn || [];
+
+    mark.innerHTML = "";
+
+    const label = document.createElement("span");
+    label.dir = "rtl";
+    label.textContent = where.length ? times + " · ظهر في:" : times;
+    mark.appendChild(label);
+
+    if (where.length) {
+        mark.appendChild(document.createElement("br"));
+
+        const list = document.createElement("span");
+        list.dir = "ltr";
+        list.textContent = where.join(" · ");
+        mark.appendChild(list);
+    }
+
+    mark.style.display = "";
 }
 
 function buildQuestionList() {
@@ -112,8 +218,10 @@ function buildQuestionList() {
 
     if (!subjectBank) return [];
 
-    const mcqQuestions = subjectBank.mcq || [];
-    const tfQuestions = subjectBank.tf || [];
+    const section = currentSection();
+
+    const mcqQuestions = sliceSection(subjectBank.mcq || [], section && section.mcq);
+    const tfQuestions = sliceSection(subjectBank.tf || [], section && section.tf);
 
     if (selectedMode === "mcq") return [...mcqQuestions];
     if (selectedMode === "tf") return [...tfQuestions];
@@ -180,6 +288,8 @@ function showQuestion() {
         `Answered: ${answeredQuestions.filter(Boolean).length} / ${currentQuestions.length} | Score: ${score} / ${currentQuestions.length}`;
 
     document.getElementById("question-text").textContent = question.question;
+
+    showRepeatMark(question);
 
     const progress = ((currentIndex + 1) / currentQuestions.length) * 100;
     document.getElementById("progress-bar").style.width = progress + "%";
@@ -461,6 +571,8 @@ function restoreProgress() {
 
         selectedDepartment = progress.department;
         selectedSubject = progress.subject;
+        selectedSubjectName = progress.subjectName || selectedSubject;
+        selectedSection = progress.section || "all";
         selectedMode = progress.mode;
         currentIndex = progress.index || 0;
         score = progress.score || 0;
@@ -483,6 +595,17 @@ function restoreProgress() {
             return;
         }
 
+        // Restore the section screen
+        if (progress.screen === "section") {
+            if (!departments[selectedDepartment]) {
+                clearProgress();
+                return;
+            }
+
+            showSections(selectedSubject, selectedSubjectName);
+            return;
+        }
+
         // Restore the mode selection screen
         if (progress.screen === "mode") {
             const department = departments[selectedDepartment];
@@ -496,8 +619,12 @@ function restoreProgress() {
                 return;
             }
 
+            const section = currentSection();
+
             document.getElementById("subject-selected-title").textContent =
-                subject.name;
+                section && selectedSection !== "all"
+                    ? subject.name + " · " + section.name
+                    : subject.name;
 
             hideAllScreens();
             document.getElementById("mode-screen").classList.remove("hidden");
