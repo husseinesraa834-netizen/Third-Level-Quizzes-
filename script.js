@@ -47,13 +47,66 @@ function injectStyles() {
     const style = document.createElement("style");
     style.id = "one-page-styles";
     style.textContent = `
+        /* The bar stays pinned to the top while the section is scrolled. */
         .quiz-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            text-align: center;
+            padding: 10px 0 6px;
+            border-bottom: 1px solid rgba(150, 150, 150, 0.25);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+        }
+
+        .quiz-header-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quiz-header-text {
+            flex: 1 1 auto;
+            min-width: 0;
             text-align: center;
         }
 
         #question-counter,
         #score-display {
             display: block;
+        }
+
+        .quiz-header-text #question-counter {
+            margin-bottom: 2px;
+        }
+
+        .quiz-header-text #score-display {
+            margin-bottom: 0;
+        }
+
+        .quiz-header .progress-container {
+            height: 6px;
+            margin: 8px 0 0;
+        }
+
+        /* Leave the exam from anywhere: the section list is one tap away. */
+        .quiz-exit-btn {
+            flex: 0 0 auto;
+            width: auto;
+            margin: 0;
+            padding: 9px 14px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            border-radius: 10px;
+            background: #dc2626;
+            color: #ffffff;
+        }
+
+        .quiz-exit-btn:hover {
+            background: #ef4444;
+            box-shadow: none;
+            transform: none;
         }
 
         #exam-list {
@@ -459,10 +512,16 @@ function renderExamPage() {
 
     screen.innerHTML = [
         '<div class="quiz-header">',
+        '<div class="quiz-header-row">',
+        '<div class="quiz-header-text">',
         '<span id="question-counter"></span>',
         '<span id="score-display"></span>',
         "</div>",
+        '<button id="exam-exit-btn" class="quiz-exit-btn" type="button" ' +
+            'onclick="exitQuiz()">EXIT</button>',
+        "</div>",
         '<div class="progress-container"><div id="progress-bar"></div></div>',
+        "</div>",
         '<div id="exam-list"></div>',
         '<div id="exam-actions">',
         '<button id="submit-btn" type="button" onclick="submitExam()">Submit Exam</button>',
@@ -480,9 +539,26 @@ function renderExamPage() {
 
     list.addEventListener("click", handleListClick);
 
+    paintStickyHeader();
     updateExamStatus();
 
     window.scrollTo(0, 0);
+}
+
+// The bar sits over the questions while scrolling, so it needs the same
+// solid background as the panel it lives in (whatever style.css sets).
+function paintStickyHeader() {
+    const header = document.querySelector("#quiz-screen .quiz-header");
+    if (!header) return;
+
+    const panel = document.querySelector(".container");
+    let colour = panel ? window.getComputedStyle(panel).backgroundColor : "";
+
+    if (!colour || colour === "transparent" || colour === "rgba(0, 0, 0, 0)") {
+        colour = "#122238";
+    }
+
+    header.style.backgroundColor = colour;
 }
 
 function updateExamStatus() {
@@ -722,6 +798,9 @@ function goHome() {
 
 function exitQuiz() {
     showSections(selectedSubject, selectedSubjectName);
+
+    // land at the top of the lecture list, not wherever the questions were scrolled to
+    window.scrollTo(0, 0);
 }
 
 /* ------------------------------------------------------------------ */
