@@ -6263,27 +6263,27 @@ const questionBank = {
         {
             question: "Infant weighs 1300 g and is 5 days old. What is the incubator temperature?",
             options: ["32.0 °C", "33.0 °C", "34.0 °C", "35.0 °C"],
-            answer: "33.0 °C"
+            answer: "35.0 °C"
         },
         {
             question: "Infant weighs 1200 g and is 10 days old. What is the incubator temperature?",
             options: ["33.0 °C", "35.0 °C", "36.0 °C", "32.5 °C"],
-            answer: "33.0 °C"
+            answer: "35.0 °C"
         },
         {
             question: "Infant weighs 1800 g and is 15 days old. What is the incubator temperature?",
             options: ["33.5 °C", "34.5 °C", "35.5 °C", "32.5 °C"],
-            answer: "32.5 °C"
+            answer: "33.5 °C"
         },
         {
             question: "Infant weighs 2300 g and is 5 days old. What is the incubator temperature?",
             options: ["33.0 °C", "34.0 °C", "32.5 °C", "35.0 °C"],
-            answer: "32.5 °C"
+            answer: "33.0 °C"
         },
         {
             question: "Infant weighs 2800 g and is 10 days old. What is the incubator temperature?",
             options: ["32.0 °C", "33.0 °C", "34.0 °C", "31.5 °C"],
-            answer: "31.5 °C"
+            answer: "32.0 °C"
         },
         {
             question: "Infant weighs 3200 g and is 5 days old. What is the incubator temperature?",
@@ -6298,7 +6298,7 @@ const questionBank = {
         {
             question: "Infant weighs 1500 g and is 10 days old. What is the incubator temperature?",
             options: ["32.5 °C", "33.5 °C", "34.5 °C", "35.0 °C"],
-            answer: "32.5 °C"
+            answer: "33.5 °C"
         },
         {
             question: "Infant weighs 2500 g and is 15 days old. What is the incubator temperature?",
@@ -6308,12 +6308,12 @@ const questionBank = {
         {
             question: "Infant weighs 1800 g on Day 0. What is the incubator temperature?",
             options: ["35.0 °C", "34.0 °C", "33.5 °C", "36.0 °C"],
-            answer: "34.0 °C"
+            answer: "35.0 °C"
         },
         {
             question: "Infant 2000-2500 g at Day 5 should be set at 33.0 °C. (T/F)",
             options: ["True", "False", "Not applicable", "Unknown"],
-            answer: "False"
+            answer: "True"
         },
         {
             question: "Infant weighing 3000 g at Day 15 needs 32.0 °C. (T/F)",
@@ -17310,7 +17310,7 @@ const questionBank = {
         {
             question: "The clinical condition of children with moderate mental retardation characterized by:",
             options: ["Capable of learning reading and mathematics skills.", "Can learn self-care and practical skills.", "Speech delays and academic potential is limited.", "Delay in motor development, little or no communication skills."],
-            answer: "Can learn self-care and practical skills."
+            answer: "Speech delays and academic potential is limited."
         },
         {
             question: "................. is a genetic condition in which a child is born with an extra full or partial copy of the chromosome 21",
