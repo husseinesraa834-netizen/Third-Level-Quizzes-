@@ -6108,7 +6108,7 @@ const questionBank = {
         {
             question: "A neonate delivered at 42 weeks exactly is classified as:",
             options: ["Preterm infant", "Full-term infant", "Late-preterm infant", "Post-term infant"],
-            answer: "Post-term infant"
+            answer: "Full-term infant"
         },
         {
             question: "A newborn is delivered at 43 weeks of gestation. This is considered:",
@@ -6413,7 +6413,7 @@ const questionBank = {
         {
             question: "Which type of apnea is considered the most common in newborns?",
             options: ["Central apnea", "Obstructive apnea", "Mixed apnea", "Secondary apnea"],
-            answer: "Central apnea"
+            answer: "Mixed apnea"
         },
         {
             question: "Which serum glucose level indicates hypoglycemia in a term neonate?",
@@ -6423,7 +6423,7 @@ const questionBank = {
         {
             question: "Hypoglycemia in a preterm neonate is diagnosed when serum glucose level is:",
             options: ["<40 mg/dl", "<30 mg/dl", "<50 mg/dl", "<45 mg/dl"],
-            answer: "<50 mg/dl"
+            answer: "<30 mg/dl"
         },
         {
             question: "The normal plasma glucose level in neonates of normoglycemic mothers is approximately:",
