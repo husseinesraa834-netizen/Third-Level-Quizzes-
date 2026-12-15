@@ -184,11 +184,6 @@ const questionBank = {
             answer: "RBCs casts"
         },
         {
-            question: "The first phase to eradicate leukemic cell almost immediately after confirmation of the diagnosis is begun and lasts 4 to 6 weeks is called",
-            options: ["Remission Induction", "Maintenance therapy", "Consolidation therapy", "Reinduction therapy"],
-            answer: "Remission Induction"
-        },
-        {
             question: "Daily intake of protein in children with nephrotic syndrome should be.... than daily requirements",
             options: ["+2 gm/kg/day", "-1 gm/kg/day", "+1 gm/kg/day", "+3 gm/kg/day"],
             answer: "+1 gm/kg/day",
@@ -220,23 +215,11 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2025 (First term)"]
         },
         {
-            question: "Type of shock that occurs due to either obstruction of venous return as pneumothorax & cardiac tamponade or obstruction of arterial flow as critical aortic stenosis & critical coarctation.",
-            options: ["Septic shock", "Obstructive shock", "Cardiogenic shock", "Hypovolemic shock"],
-            answer: "Obstructive shock",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)"]
-        },
-        {
             question: "Maged, with suspected rheumatic fever, is admitted to pediatric unit. When obtaining the child's history, the nurse considers which information to be most important?",
             options: ["A fever that started 3 days ago", "Lack of interest in food", "A recent episode of pharyngitis", "Vomiting for 2 days"],
             answer: "A recent episode of pharyngitis",
             repeatCount: 2,
             repeatedIn: ["Quizzes", "Final 2024 (First term)"]
-        },
-        {
-            question: "An infant has weight loss, delayed capillary refill time, and decreased skin turgor. The priority nursing diagnosis is",
-            options: ["Knowledge deficit", "High risk for altered skin integrity", "Fluid volume deficit", "Altered nutrition, more than body requirements"],
-            answer: "Fluid volume deficit"
         },
         {
             question: "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with B-thalassemia?",
@@ -249,20 +232,6 @@ const questionBank = {
             question: "Which abnormal lung sound would require immediate intervention?",
             options: ["Crackles", "Stridor", "Wheezing", "Ronchi"],
             answer: "Stridor"
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
-            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "An infant whose birth weight is between 1.500-2.499 grams, regardless of gestational age they are classified as:",
@@ -301,19 +270,9 @@ const questionBank = {
             answer: "There is blood in your child's urine that causes it to be tea-colored"
         },
         {
-            question: "A nurse is evaluating an infant brought to the clinic with severe diarrhea. What signs and symptoms indicate that the infant has severe dehydration?",
-            options: ["Tachycardia, decreased tears, 5% weight loss", "Tachycardia, capillary refill greater than 3 seconds, very sunken eyes and fontanel", "Irritability, moderate thirst, normal eyes and fontanel", "Normal pulse and blood pressure, intense thirst"],
-            answer: "Tachycardia, capillary refill greater than 3 seconds, very sunken eyes and fontanel"
-        },
-        {
             question: "Pre-renal causes of acute renal failure",
             options: ["Acute glomerulonephritis", "Dehydration", "Functional vesicourethral reflux", "Acquired stones or clots"],
             answer: "Dehydration"
-        },
-        {
-            question: "Dehydration results in more loss of electrolyte than water is:",
-            options: ["Hypertonic dehydration", "Hypotonic dehydration", "Severe dehydration", "Isotonic dehydration"],
-            answer: "Hypotonic dehydration"
         },
         {
             question: "Which laboratory result will provide the most important information regarding the respiratory status of a child with an acute asthma exacerbation?",
@@ -345,13 +304,6 @@ const questionBank = {
             answer: "Make a loud, abrupt noise to startle the newborn",
             repeatCount: 2,
             repeatedIn: ["Quizzes", "Mid-term 2023 (First term)"]
-        },
-        {
-            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
-            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
-            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
         },
         {
             question: "Which of the following measures are not included in management of neonates under phototherapy:",
@@ -416,16 +368,6 @@ const questionBank = {
             question: "When assessing the preterm infant, the nurse understands that compared with the term infant, the preterm infant has:",
             options: ["Well-developed flexor muscles", "Few blood vessels visible through skin", "More subcutaneous fat", "Greater surface area in proportion to weight"],
             answer: "Greater surface area in proportion to weight"
-        },
-        {
-            question: "4-month-old has had vomiting and diarrhea for 24 hours. The infant is fussy, and the anterior fontanel is sunken. Which task will help confirm the diagnosis of dehydration?",
-            options: ["Analysis of serum electrolytes", "Analysis of cerebrospinal fluid", "Urinalysis obtained by bagged specimen", "Urinalysis obtained by sterile catheterization"],
-            answer: "Analysis of serum electrolytes"
-        },
-        {
-            question: "A preschooler with severe vomiting and diarrhea was admitted to the hospital. The vomiting has stopped and rehydration has begun intravenously. When should the nurse begin feeding the child solid food?",
-            options: ["After the child has been rehydrated", "When the IV rehydration can be stopped", "After the diarrhea has stopped for 24 hours", "When the parents give their permission to feed their child"],
-            answer: "After the child has been rehydrated"
         },
         {
             question: "Diagnosed when a child has chest indrawing",
@@ -523,13 +465,6 @@ const questionBank = {
             answer: "2 to 4 weeks' postnatal age",
             repeatCount: 5,
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
@@ -880,25 +815,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "Which intervention helps a hospitalized toddler feel a sense of control?",
-            options: ["Require parents to stay with the child", "Put cover over child's crib", "Assign the same nurses to care for the child", "Follow the child's routines for feeding and bedtime"],
-            answer: "Follow the child's routines for feeding and bedtime",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "For caring with hospitalized child, the length of the session of preparation process should be essentially tailored to the child's",
-            options: ["Level of activity", "Family existence", "Coping abilities", "Attention span"],
-            answer: "Attention span"
-        },
-        {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction as they deal with this difficulty. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when parents will visit or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it."],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
             question: "Proximodistal law means that the infant can:",
             options: ["Uses his arm before his hands", "Stands before he walks", "Sits steadily before he stands", "Raise his head before his chest"],
             answer: "Uses his arm before his hands",
@@ -960,13 +876,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-Term 2025 (First term)", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026"]
         },
         {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when the parents will visit, or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it"],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
             question: "When a toddler gains a greater sense of personal control, he will develop a sense of:",
             options: ["Trust", "Initiative", "Autonomy", "Industry"],
             answer: "Autonomy",
@@ -1021,13 +930,6 @@ const questionBank = {
             answer: "Swaddle baby in blanket",
             repeatCount: 4,
             repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When performing a physical examination on an infant, the nurse in charge notes abnormally low- set ears. This finding is associated with:",
-            options: ["Tracheoesophageal fistula", "Renal anomalies", "Congenital heart defects", "Hirschsprung"],
-            answer: "Renal anomalies",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Midterm Summer Pediatric 2025"]
         },
         {
             question: "The following reasons would a nurse report to the neonatologist that a newborn appears to be preterm",
@@ -1284,11 +1186,6 @@ const questionBank = {
             answer: "Cover the baby with a blanket"
         },
         {
-            question: "A child with leukemia who experienced a relapse after initial treatment will most likely receive which of the following?",
-            options: ["Maintenance therapy", "Radiotherapy", "Palliative care", "Reinduction therapy"],
-            answer: "Reinduction therapy"
-        },
-        {
             question: "Communicable diseases) A child presents with mild fever, lymphadenopathy, and a maculopapular rash that started on the face and spread downward. What is the most likely diagnosis?",
             options: ["Measles", "Chickenpox", "Rubella", "Scarlet fever"],
             answer: "Rubella"
@@ -1333,11 +1230,6 @@ const questionBank = {
             answer: "Hemoglobin electrophoresis"
         },
         {
-            question: "What is the most common type of leukemia in children with generally good prognosis?",
-            options: ["Acute myeloid leukemia", "Acute lymphoid leukemia", "Chronic lymphoid leukemia", "Chronic myeloid leukemia"],
-            answer: "Acute lymphoid leukemia"
-        },
-        {
             question: "If iron must be given by injection, which method is preferred to avoid complications?",
             options: ["Intravenous (IV) push", "Subcutaneous injection", "Intramuscular injection without technique", "Intramuscular injection using Z-track method"],
             answer: "Intramuscular injection using Z-track method"
@@ -1355,13 +1247,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-term 2024 (Second term)"]
         },
         {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, which of the following findings should the nurse expect?",
-            options: ["Cyanosis and cough", "Bruising, fever, and weakness", "Weight gain and edema", "Joint stiffness and rash"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
             question: "What is the most likely presentation of a child with severe hemophilia?",
             options: ["Mild bruising after trauma", "Frequent nosebleeds only", "Spontaneous bleeding without trauma", "Delayed tooth eruption"],
             answer: "Spontaneous bleeding without trauma"
@@ -1375,11 +1260,6 @@ const questionBank = {
             question: "What is the main cause of the manifestations in sickle cell anemia?",
             options: ["Anemia", "Infection", "Ischemia", "Electrolyte imbalance"],
             answer: "Ischemia"
-        },
-        {
-            question: "Which type of anemia is most commonly present in a child with leukemia?",
-            options: ["Iron deficiency anemia", "Pernicious anemia", "Pancytopenia", "Hemolytic anemia"],
-            answer: "Pancytopenia"
         },
         {
             question: "What is the first action a nurse should take immediately after the birth of a female newborn?",
@@ -1434,13 +1314,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect which of the following?",
-            options: ["Pallor and dehydration", "Skin rash and joint pain", "Cough and dyspnea", "Bruising, fever, and weakness"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
             question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect for which of the following?",
             options: ["Elevation of the thrombocytes", "Bruising easily, fever, and weakness", "Elevation of the leukocytes (especially neutrophils)", "Recent weight gain"],
             answer: "Bruising easily, fever, and weakness",
@@ -1469,30 +1342,11 @@ const questionBank = {
             repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2023 (First term)"]
         },
         {
-            question: "The nurse is caring for an 8-week-old infant being evaluated for pyloric stenosis. Which statement by the parent would be typical for a child with this diagnosis?",
-            options: ["The baby is a very fussy eater and just does not want to eat", "The baby tends to have vomiting episode about 30 minutes after most feedings", "The baby is always hungry after vomiting so I refeed", "The baby is happy in spite of getting Really upset after vomiting"],
-            answer: "The baby is always hungry after vomiting so I refeed",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2023 (First term)"]
-        },
-        {
             question: "Which intervention would best protect the newborn from the most common form of heat loss?",
             options: ["Removing wet linens from the isolate", "Placing newborn away from air currents", "Pre-warming exam table", "Drying newborn thoroughly"],
             answer: "Drying newborn thoroughly",
             repeatCount: 2,
             repeatedIn: ["Quizzes", "Mid-term 2023 (Second term)"]
-        },
-        {
-            question: "After teaching the parents of an infant diagnosed with Hirschsprung's disease, the nurse determines that they understand the diagnosis when they state which of the following",
-            options: ["There is no rectal opening for stool to pass", "There is invagination of part of colon into another part", "The nerves at the end of the large colon are missing", "The muscle below the stomach is too tight"],
-            answer: "The nerves at the end of the large colon are missing"
-        },
-        {
-            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
-            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
-            answer: "Offering a pacifier",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Baby Melody is a neonate who has a very low-birth-weight. Nurse Josie carefully monitors inspiratory pressure and oxygen (02) concentration to prevent which of the following?",
@@ -1563,11 +1417,6 @@ const questionBank = {
             answer: "Hold the child in knee-chest position to decrease venous blood return"
         },
         {
-            question: "Most important treatment for diarrhea during attack",
-            options: ["Oral rehydration therapy", "Slowing peristalsis", "Antibiotics", "Eating bulky foods"],
-            answer: "Oral rehydration therapy"
-        },
-        {
             question: "A 6-month-old who has episodes of cyanosis after crying could have the congenital heart defect (CHD) of decreased pulmonary blood flow called",
             options: ["Ventricular septal defect", "Patent ductus arteriosus", "Tetralogy of Fallot", "Atrial septal defect"],
             answer: "Tetralogy of Fallot"
@@ -1590,13 +1439,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-term 2023 (First term)"]
         },
         {
-            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
-            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
-            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
             question: "In which congenital heart defect (CHD) would the nurse need to take upper and lower extremity BPS",
             options: ["Transposition of the great vessels", "Aortic stenosis (AS)", "Coarctation of the aorta (COA)", "Tetralogy of Fallot (TOF)"],
             answer: "Coarctation of the aorta (COA)"
@@ -1609,28 +1451,9 @@ const questionBank = {
             repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2023 (First term)"]
         },
         {
-            question: "The nurse is caring for an 8-week-old infant being evaluated for pyloric stenosis. Which statement by the parent would be typical for a child with this diagnosis?",
-            options: ["The baby is a very fussy eater and just does not want to eat", "The baby tends to have vomiting episode about 30 minutes after most feedings", "The baby is always hungry after vomiting so I refeed", "The baby is happy in spite of getting Really upset after vomiting"],
-            answer: "The baby is always hungry after vomiting so I refeed",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2023 (First term)"]
-        },
-        {
             question: "A client with group AB blood whose husband has group O has just given birth. The major sign of ABO blood incompatibility in the neonate is which complication or test result?",
             options: ["Negative Coombs test", "Bleeding from the nose and ear", "Jaundice after the first 24 hours of life", "Jaundice within the first 24 hours of life"],
             answer: "Jaundice within the first 24 hours of life"
-        },
-        {
-            question: "A 3-month-old infant is admitted to the pediatric unit with a diagnosis of Hirschsprung's disease. What is most important when monitoring the infant's status?",
-            options: ["Weigh the infant every morning", "Measure abdominal girth every 4 hours", "Maintain intake and output records", "Check serum electrolyte levels"],
-            answer: "Measure abdominal girth every 4 hours",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Mid-term 2022 (Second term)"]
-        },
-        {
-            question: "A 7-week-old infant boy is admitted with projectile vomiting, decreased bowel movements and weight loss. The nurse observes left-to-right peristaltic waves. The nurse would expect to find which of the following during the physical assessment?",
-            options: ["Hirschsprung's disease", "Intussusception", "A palpable pyloric mass", "Lymphadenopathy"],
-            answer: "A palpable pyloric mass"
         },
         {
             question: "Which neonate is at greatest risk for developing respiratory distress syndrome?",
@@ -1701,42 +1524,11 @@ const questionBank = {
             answer: "Severe atrial septal defect"
         },
         {
-            question: "The nurse is teaching the mother of a newborn who has a cleft lip and palate to feed the infant. Which would be least appropriate to include?",
-            options: ["Place the tip of the syringe at the front of the baby's mouth so that the baby can suck", "Rinse the mouth with saline after each feeding to minimize infections", "Feed the baby in an upright position and bubble frequently to reduce air in the stomach", "Apply lanolin to lips to reduce dryness associated with mouth breathing"],
-            answer: "Place the tip of the syringe at the front of the baby's mouth so that the baby can suck",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
-        },
-        {
-            question: "Which assessment finding the nurse expects in an infant diagnosed with pyloric stenosis?",
-            options: ["Abdominal rigidity", "Visible waves of peristalsis", "Red currant jelly stools", "Rectal prolapse"],
-            answer: "Visible waves of peristalsis"
-        },
-        {
-            question: "The nurse is feeding newborn infant glucose water. Which finding would make the nurse suspect that the infant has esophageal atresia?",
-            options: ["The infant has projectile vomiting", "The infant sucks very slowly", "The infant chokes after taking a few sucks of water", "The infant seems fatigued after only a few sucks"],
-            answer: "The infant chokes after taking a few sucks of water"
-        },
-        {
-            question: "A 3-month-old infant is admitted to the pediatric unit with a diagnosis of Hirschsprung's disease. What is most important when monitoring the infant's status?",
-            options: ["Weigh the infant every morning", "Measure abdominal girth every 4 hours", "Maintain intake and output records", "Check serum electrolyte levels"],
-            answer: "Measure abdominal girth every 4 hours",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (First term)", "Mid-term 2022 (Second term)"]
-        },
-        {
             question: "Which neonate is at greatest risk for developing respiratory distress syndrome?",
             options: ["A neonate with a history of intrauterine growth retardation", "A neonate born at less than 35 weeks' gestation", "A neonate whose mother experienced prolonged rupture of membranes", "A neonate born at 38 weeks' gestation"],
             answer: "A neonate born at less than 35 weeks' gestation",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (First term)", "Mid-term 2022 (Second term)"]
-        },
-        {
-            question: "The nurse is teaching the mother of a newborn who has a cleft lip and palate to feed the infant. Which is least appropriate?",
-            options: ["Place syringe tip at front of mouth", "Rinse the mouth with saline after feeding", "Feed infant upright and burp frequently", "Apply lanolin to lips"],
-            answer: "Place syringe tip at front of mouth",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
         },
         {
             question: "Precipitating factors or triggers of sickle cell crises include:",
@@ -2121,13 +1913,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
-            question: "When performing a physical examination on an infant, the nurse in charge notes abnormally low- set ears. This finding is associated with:",
-            options: ["Tracheoesophageal fistula", "Renal anomalies", "Congenital heart defects", "Hirschsprung"],
-            answer: "Renal anomalies",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2024 (Summer)", "Midterm Summer Pediatric 2025"]
-        },
-        {
             question: "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
             options: ["2-6 months", "6-24months", "2-4years", "4-6years"],
             answer: "6-24months",
@@ -2198,18 +1983,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025"]
         },
         {
-            question: "For caring for a hospitalized child, the length of the preparation session should be essentially tailored to the child's:",
-            options: ["Level of activity", "Coping abilities", "Family existence", "Attention span"],
-            answer: "Attention span"
-        },
-        {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when the parents will visit, or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it"],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
             question: "When a toddler gains a greater sense of personal control, he will develop a sense of:",
             options: ["Trust", "Initiative", "Autonomy", "Industry"],
             answer: "Autonomy",
@@ -2264,13 +2037,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "Which intervention helps a hospitalized toddler feel a sense of control?",
-            options: ["Require parents to stay with the child", "Put cover over child's crib", "Assign the same nurses to care for the child", "Follow the child's routines for feeding and bedtime"],
-            answer: "Follow the child's routines for feeding and bedtime",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
             question: "Proximodistal law means that the infant can:",
             options: ["Uses his arm before his hands", "Stands before he walks", "Sits steadily before he stands", "Raise his head before his chest"],
             answer: "Uses his arm before his hands",
@@ -2297,13 +2063,6 @@ const questionBank = {
             answer: "Physical growth",
             repeatCount: 3,
             repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (Second term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
-            question: "Separation anxiety is something that affects children when they are hospitalized. Each developmental stage has a somewhat different reaction as they deal with this difficulty. Which stage corresponds to the adolescent stage?",
-            options: ["May demonstrate separation anxiety by refusing to eat, difficulty in sleeping, crying quietly for their parents, continually asking when parents will visit or withdrawing from others", "Separation anxiety comes in stages: protest, despair, detachment", "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance", "May need and desire parental guidance or support from other adult figures but may be unable or unwilling to ask for it."],
-            answer: "Loss of peer group contact may pose a severe emotional threat because of loss of group status, inability to exert group control or leadership, and loss of group acceptance",
-            repeatCount: 2,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
         },
         {
             question: "When a toddler gains a greater sense of personal control, he will develop sense of:",
@@ -2357,11 +2116,6 @@ const questionBank = {
             answer: "32 to 34 weeks of gestation"
         },
         {
-            question: "The eleven-pattern tool that includes questions related to activities of daily living is used as:",
-            options: ["Pain management tool", "Maintaining child's routine and independence tool", "Assessment tool on admission", "Nutritional assessment tool"],
-            answer: "Assessment tool on admission"
-        },
-        {
             question: "Assessment of a child reveals a tension pneumothorax. The nurse would prepare the child for which of the following?",
             options: ["Needle thoracotomy", "Suctioning", "Intubation", "Defibrillation"],
             answer: "Needle thoracotomy"
@@ -2380,13 +2134,6 @@ const questionBank = {
             question: "Hemorrhagic disease in neonates is caused by deficiency in:",
             options: ["Vitamin A", "Vitamin K", "Vitamin D", "Vitamin C"],
             answer: "Vitamin K"
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "A baby has been admitted to the neonatal intensive care unit with a diagnosis of postmaturity. The nurse expects to find which of the following during the initial newborn assessment?",
@@ -2415,20 +2162,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (First term)", "Mid-term 2024 (Second term)", "Mid-term 2023 (Second term)", "Midterm Exam Pediatric 2025-2026", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "The nurse is caring for a 7-week-old scheduled for a pyloromyotomy in 24 hours. Which would the nurse expect to find in the plan of care?",
-            options: ["Keep infant NPO; begin intravenous fluids at maintenance", "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction", "Obtain serum electrolytes; keep infant NPO; don't attempt to pass NGT due to obstruction", "Offer infant small frequent feedings; keep NPO 6 to 8 hours before surgery"],
-            answer: "Keep infant NPO; begin intravenous fluids maintenance, place nasogastric tube (NGT) to low wall suction",
-            repeatCount: 3,
-            repeatedIn: ["Quizzes", "Mid-term 2023 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "The secondary survey of the child should include",
-            options: ["Breath and heart sounds", "Glasgow Coma Scale Score", "Palpation of the abdomen", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
             question: "In most preterm infants, the skin barrier properties resemble those of the term infant by",
             options: ["Immediate after birth", "2 to 4 weeks' postnatal age", "Prenatal", "3 to 5 weeks' postnatal age"],
             answer: "2 to 4 weeks' postnatal age",
@@ -2450,20 +2183,6 @@ const questionBank = {
             repeatedIn: ["Mid-term 2022 (First term)", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Five-year-old child is brought to the ER with a temperature of 37.5°C, a barky cough, stridor, and hoarseness. Which nursing intervention should the nurse prepare for?",
             options: ["Immediate IV placement", "A tracheostomy set at the bedside", "Informing the child's parents about a tonsillectomy", "Respiratory treatment of racemic epinephrine (adrenalin)"],
             answer: "Respiratory treatment of racemic epinephrine (adrenalin)"
@@ -2474,52 +2193,9 @@ const questionBank = {
             answer: "Inspiratory & expiratory"
         },
         {
-            question: "The child with hypovolemic shock is in need of clotting factors. Which type of fluid would best benefit this child?",
-            options: ["Platelets", "Albumin", "Fresh Frozen Plasma", "Packed Red Blood Cells"],
-            answer: "Fresh Frozen Plasma",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "In pathophysiological changes that occur after major trauma, blood loss and fall in BP lead to stimulation of:",
-            options: ["Chemoreceptors", "Baroreceptors"],
-            answer: "Baroreceptors"
-        },
-        {
-            question: "In case of anaphylactic shock, ...........is immediately given SC. or I.V in dose 0.01 mg/kg and can be repeated after 5-10min if response is inadequate or can be given in ET in dose.",
-            options: ["Hydrocortisone", "Adrenalin", "Anti-allergic", "Antihistamine"],
-            answer: "Adrenalin",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "Early septic shock, anaphylactic shock and neurogenic shock are the classic three examples of",
-            options: ["Hypovolemic", "Obstructive", "Cardiogenic", "Distributive"],
-            answer: "Distributive",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "Shock not responding to fluid resuscitation and without an obvious external blood loss, rapidly expanding abdominal circumference and aspirated blood from the NG are all indicator for",
-            options: ["Intracranial hemorrhage", "Intraabdominal hemorrhage", "Hypovolemic shock", "Distributive"],
-            answer: "Intraabdominal hemorrhage"
-        },
-        {
             question: "Assessment of a child reveals tension pneumothorax. The nurse would prepare the child for which of the following?",
             options: ["Needle thoracotomy", "Suctioning", "Intubation", "Defibrillation"],
             answer: "Needle thoracotomy"
-        },
-        {
-            question: "Which medication is used for symptomatic bradycardia unresponsive to ventilation and oxygenation?",
-            options: ["Atropine", "Sodium bicarbonate", "Naloxone", "Calcium carbonate"],
-            answer: "Atropine"
-        },
-        {
-            question: "The secondary survey of the child should include",
-            options: ["Breath and heart sounds", "Glasgow Coma Scale Score", "Palpation of the abdomen", "All of the above"],
-            answer: "All of the above",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Midterm Exam of Pediatric 2023"]
         },
         {
             question: "A nurse assesses that a 3-day-old neonate who was born at 34 weeks' gestation has abdominal distention & vomiting. These assessment findings are most likely related to:",
@@ -2553,11 +2229,6 @@ const questionBank = {
             answer: "3 seconds or less"
         },
         {
-            question: "What clinical characteristic often distinguishes cardiogenic shock from hypovolemic shock?",
-            options: ["Increased respiratory effort", "Narrow pulse pressure", "Tachycardia", "Polyuria"],
-            answer: "Narrow pulse pressure"
-        },
-        {
             question: "Acute otitis media usually presents with:",
             options: ["Sudden onset of severe pain in the ear (earache)", "Pain when the pinna (external ear) is pulled.", "Green discharge from the nose", "Deafness"],
             answer: "Sudden onset of severe pain in the ear (earache)"
@@ -2576,26 +2247,6 @@ const questionBank = {
             question: "A Veronica's parents were told that their daughter needs ribavirin (Virazole). This drug is used to treat which of the following?",
             options: ["Cystic fibrosis", "Respiratory syncytial virus (RSV)", "Otitis media", "Bronchitis"],
             answer: "Respiratory syncytial virus (RSV)"
-        },
-        {
-            question: "Which pain scale would be the most appropriate for a patient who is unable to communicate their pain or in an unconscious state?",
-            options: ["Flacc", "Numerical", "Faces", "Verbal"],
-            answer: "Flacc"
-        },
-        {
-            question: "Which pain scale is the most sensitive to gender and ethnic differences?",
-            options: ["Flacc", "Numerical", "Faces", "Verbal"],
-            answer: "Numerical"
-        },
-        {
-            question: "Which pain scale is the most used in preterm neonates",
-            options: ["Faces", "PIPP", "Flacc", "Numerical"],
-            answer: "PIPP"
-        },
-        {
-            question: "A newborn with suspected Tracheoesophageal Fistula /Esophageal Atresia is admitted to the neonatal intensive care unit (NICU). What is PRIORITY nursing intervention?",
-            options: ["Initiate oral feeding", "Maintain a patent airway", "Administer routine vaccinations", "Obtain a detailed family history"],
-            answer: "Maintain a patent airway"
         },
         {
             question: "A Pediatric client presents with tachycardia, edema, dyspnea, and crackles A nurse performs a physical assessment on the client and notifies the physician immediately of which condition the nurse most likely suspect",
@@ -2694,13 +2345,6 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
-            question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
-            options: ["To provide nutrition", "To administer medications", "To give gavage feeding", "To suction or evacuate esophageal pouch"],
-            answer: "To suction or evacuate esophageal pouch",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Normal newborn temperature range (axillary) is:",
             options: ["35.0-36.0 °C", "37.5-38.5 °C", "36.5-37.5 °C", "34.0-35.0 °C"],
             answer: "36.5-37.5 °C",
@@ -2715,32 +2359,11 @@ const questionBank = {
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds", "Decreased heart rate and blood pressure", "Intermittent abdominal pain and \"current jelly stools\""],
-            answer: "Intermittent abdominal pain and \"current jelly stools\"",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention & failure to thrive. What is PRIMARY underlying cause of these symptoms",
-            options: ["Increased peristalsis", "Overgrowth of gut bacteria", "Excessive fluid intake", "Lack of ganglion cells in the distal colon"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
             options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
             answer: "Swaddle baby in blanket for warming",
             repeatCount: 3,
             repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the preterm babies by doing the following",
@@ -2778,13 +2401,6 @@ const questionBank = {
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "When the nurse performing a physical assessment for a 3-days old newborn, which of the following signs suggesting Hirschsprung Disease",
-            options: ["Ominous sign", "Ribbon like, foul-smelling stools", "Failure to thrive", "Delayed passage of meconium"],
-            answer: "Delayed passage of meconium",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The nurse is assessing the reflexes of a newborn. The nurse assesses which of the following reflexes by placing a finger in the newborn's mouth?",
             options: ["Moro reflex", "Sucking reflex", "Babinski reflex", "Rooting reflex"],
             answer: "Sucking reflex",
@@ -2809,20 +2425,6 @@ const questionBank = {
             question: "A child with leukemia is expected to find with anemia, thrombocytopenia, and leukopenia. which is called......",
             options: ["Fanconi anemia", "Pancytopenia", "Pernicious anemia", "Hemarthrosis"],
             answer: "Pancytopenia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "When the presence of leukemic cells is observed in the bone marrow, C.N.S. or other sites, the child has relapsed. Therapy for the child who has relapsed includes...",
-            options: ["Maintenance therapy", "Consolidation therapy", "Re-induction therapy", "Remission induction therapy"],
-            answer: "Re-induction therapy",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "The most common form of leukemia in children that generally recognized is:",
-            options: ["Acute lymphoid leukemia", "Chronic lymphoid leukemia", "Acute myeloid leukemia", "Chronic myeloid leukemia"],
-            answer: "Acute lymphoid leukemia",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
         },
@@ -2891,13 +2493,6 @@ const questionBank = {
             question: "Why is it important to monitor that preterm?",
             options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
             answer: "To detect problems",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following is called a vital sign?",
-            options: ["Birth weight", "Heart rate", "Jaundice", "Oedema"],
-            answer: "Heart rate",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
@@ -3085,41 +2680,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Type of shock that occurs due to either obstruction of venous return as pneumothorax & cardiac tamponade or obstruction of arterial flow as critical aortic stenosis & critical coarctation.",
-            options: ["Septic shock", "Obstructive shock", "Cardiogenic shock", "Hypovolemic shock"],
-            answer: "Obstructive shock",
-            repeatCount: 2,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)"]
-        },
-        {
-            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
-            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
-            answer: "Offering a pacifier",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
@@ -3139,27 +2699,6 @@ const questionBank = {
             answer: "Vernix Caseosa",
             repeatCount: 3,
             repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The child with hypovolemic shock is in need of clotting factors. Which type of fluid would best benefit this child?",
-            options: ["Platelets", "Albumin", "Fresh Frozen Plasma", "Packed Red Blood Cells"],
-            answer: "Fresh Frozen Plasma",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "In case of anaphylactic shock, ...........is immediately given SC. or I.V in dose 0.01 mg/kg and can be repeated after 5-10min if response is inadequate or can be given in ET in dose.",
-            options: ["Hydrocortisone", "Adrenalin", "Anti-allergic", "Antihistamine"],
-            answer: "Adrenalin",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "Early septic shock, anaphylactic shock and neurogenic shock are the classic three examples of",
-            options: ["Hypovolemic", "Obstructive", "Cardiogenic", "Distributive"],
-            answer: "Distributive",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)"]
         },
         {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
@@ -3232,27 +2771,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
         },
         {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect which of the following?",
-            options: ["Pallor and dehydration", "Skin rash and joint pain", "Cough and dyspnea", "Bruising, fever, and weakness"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, which of the following findings should the nurse expect?",
-            options: ["Cyanosis and cough", "Bruising, fever, and weakness", "Weight gain and edema", "Joint stiffness and rash"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
-            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
@@ -3274,27 +2792,6 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds and passing gas", "Intermittent abdominal pain and \"currant jelly\" stools", "Decreased heart rate and blood pressure"],
-            answer: "Intermittent abdominal pain and \"currant jelly\" stools",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention, and failure to thrive. What is the PRIMARY underlying cause of these symptoms?",
-            options: ["Increased peristalsis", "Lack of ganglion cells in the distal colon", "Overgrowth of gut bacteria", "Excessive fluid intake"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
             options: ["Warming the crib pad", "Closing the doors of the room", "Drying the baby with a warm blanket", "Turning on the overhead radiant warmer"],
             answer: "Drying the baby with a warm blanket",
@@ -3307,13 +2804,6 @@ const questionBank = {
             answer: "Rubella",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)"]
-        },
-        {
-            question: "A child with leukemia is expected to find with anemia, thrombocytopenia & leukopenia, which is called........................",
-            options: ["Fanconi anemia", "Pancytopenia", "Hemarthrosis", "Pernicious anemia"],
-            answer: "Pancytopenia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
         },
         {
             question: "Small, irregular red spots with a minute bluish-white center first seen on the buccal mucosa opposite the molars 2 days before rash are called:",
@@ -3391,20 +2881,6 @@ const questionBank = {
             answer: "2 to 4 weeks' postnatal age",
             repeatCount: 5,
             repeatedIn: ["Quizzes", "Mid-Term 2024 (Second term) - absentees", "Mid-term 2024 (Second term)", "Final 2024 (Summer)", "Midterm Exam of Pediatric 2023"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
@@ -3511,16 +2987,6 @@ const questionBank = {
             answer: "Obtain a set of a baseline vital sign"
         },
         {
-            question: "Stage of separation in which the child becomes more interested in the surroundings, plays with others, and seems to form new relationships",
-            options: ["Protest", "Detachment or denial", "Stranger phobia", "Denial"],
-            answer: "Detachment or denial"
-        },
-        {
-            question: "For caring for a hospitalized child, the length of the session of preparation process should be essentially tailored to the child's",
-            options: ["Level of activity", "Coping abilities", "Attention span", "Family existence"],
-            answer: "Attention span"
-        },
-        {
             question: "The nurse teaches parents how to help their pre-school children learn impulse control and social behaviors. This would occur during which of the stages of development defined by Erikson?",
             options: ["Trust versus mistrust", "Industry versus inferiority", "Initiative versus guilt", "Autonomy vs. Shame and doubt"],
             answer: "Initiative versus guilt"
@@ -3548,37 +3014,11 @@ const questionBank = {
             repeatedIn: ["Final 2025 (First term)", "Final 2025 (Second term)"]
         },
         {
-            question: "A newborn with gastroschisis is being prepared for surgical repair. What is the MOST appropriate method for maintaining fluid and electrolyte balance prior to and immediately after the surgery?",
-            options: ["IV boluses of normal saline as needed", "Oral feedings with frequent small amounts", "Peripheral Hyper alimentation", "Continuous nasogastric (NG) feeds Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."],
-            answer: "Peripheral Hyper alimentation"
-        },
-        {
             question: "A newborn has severe coarctation of the aorta. What signs and symptoms would you find in this patient?",
             options: ["Machine-like murmur only on systole", "Absent/diminished pulses in the upper extremities", "Warm legs and feet", "Absent/diminished femoral pulses"],
             answer: "Absent/diminished femoral pulses",
             repeatCount: 3,
             repeatedIn: ["Quizzes", "Final 2025 (First term)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds and passing gas", "Intermittent abdominal pain and \"currant jelly\" stools", "Decreased heart rate and blood pressure"],
-            answer: "Intermittent abdominal pain and \"currant jelly\" stools",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention, and failure to thrive. What is the PRIMARY underlying cause of these symptoms?",
-            options: ["Increased peristalsis", "Lack of ganglion cells in the distal colon", "Overgrowth of gut bacteria", "Excessive fluid intake"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
@@ -3834,13 +3274,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2025 (First term)", "Final 2025 (Second term)"]
         },
         {
-            question: "Which intervention helps a hospitalized toddler feel a sense of control?",
-            options: ["Require parents to stay with the child", "Put cover over child's crib", "Assign the same nurses to care for the child", "Follow the child's routines for feeding and bedtime"],
-            answer: "Follow the child's routines for feeding and bedtime",
-            repeatCount: 3,
-            repeatedIn: ["Mid-Term 2025 (First term)", "Final 2025 (First term)", "Midterm Exam Pediatric 2025-2026"]
-        },
-        {
             question: "A child with congenital heart disease is at risk for infective endocarditis. What is the nurse's priority teaching for the parents?",
             options: ["Administering anticoagulant therapy at home", "Encouraging a diet high in iron", "Need for prophylactic antibiotics before dental procedures", "Importance of regular exercise"],
             answer: "Need for prophylactic antibiotics before dental procedures",
@@ -3862,20 +3295,6 @@ const questionBank = {
             repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2025 (First term)"]
         },
         {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "What is the most important nursing intervention to be included in a treatment plan for a child in vaso-occlusive crisis?",
             options: ["Immobilizing the affected part", "Managing pain", "Restricting fluid", "Providing a cool environment"],
             answer: "Managing pain",
@@ -3883,32 +3302,11 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2025 (First term)"]
         },
         {
-            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
-            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
-            answer: "Offering a pacifier",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A sick infant should be handled as little as possible because:",
             options: ["Handling may cause bruising", "Excessive handling may cause apnea", "Handling slows an infant's weight gain", "Handling increases the risk of bacterial infection"],
             answer: "Excessive handling may cause apnea",
             repeatCount: 3,
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)"]
-        },
-        {
-            question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
-            options: ["To provide nutrition", "To administer medications", "To give gavage feeding", "To suction or evacuate esophageal pouch"],
-            answer: "To suction or evacuate esophageal pouch",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Normal newborn temperature range (axillary) is:",
@@ -3942,13 +3340,6 @@ const questionBank = {
             question: "Which of the following is considered an abnormal finding in neonates?",
             options: ["Mongolian spots on the buttocks", "Milia on the nose", "Persistent central cyanosis after 10 minutes of birth", "Presence of vernix caseosa"],
             answer: "Persistent central cyanosis after 10 minutes of birth",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When the nurse performing a physical assessment for a 3-days old newborn, which of the following signs suggesting Hirschsprung Disease",
-            options: ["Ominous sign", "Ribbon like, foul-smelling stools", "Failure to thrive", "Delayed passage of meconium"],
-            answer: "Delayed passage of meconium",
             repeatCount: 3,
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
@@ -4051,13 +3442,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2025 (First term)", "Final 2025 (Second term)"]
         },
         {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
-            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Phototherapy", "Feeding neonate every 2 to 3 hours", "Assess red blood cell count", "Switch from breastfeeding to bottle feeding"],
             answer: "Feeding neonate every 2 to 3 hours",
@@ -4070,27 +3454,6 @@ const questionBank = {
             answer: "Continuous positive airway pressure (CPAP)",
             repeatCount: 7,
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds", "Decreased heart rate and blood pressure", "Intermittent abdominal pain and \"current jelly stools\""],
-            answer: "Intermittent abdominal pain and \"current jelly stools\"",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention & failure to thrive. What is PRIMARY underlying cause of these symptoms",
-            options: ["Increased peristalsis", "Overgrowth of gut bacteria", "Excessive fluid intake", "Lack of ganglion cells in the distal colon"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the preterm babies by doing the following",
@@ -4205,20 +3568,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
             options: ["Feeding neonate every 2 to 3 hours", "Phototherapy", "Switch from breastfeeding to bottle feeding", "Assess red blood cell count"],
             answer: "Feeding neonate every 2 to 3 hours",
@@ -4289,33 +3638,6 @@ const questionBank = {
             question: "The nurse should recognize as an important nursing objective when caring for the child with B-thalassemia, which include:",
             options: ["Promote physical therapy to prevent bone changes", "Foster the family's adjustment to the acute illness", "Promote compliance with transfusion and chelation therapy", "Teach family to prevent tissue deoxygenation"],
             answer: "Promote compliance with transfusion and chelation therapy"
-        },
-        {
-            question: "A child diagnosed with leukemia when admitted to the hospital, the nurse should expect for which of the following complains:",
-            options: ["Elevation of the thrombocytes", "Elevation of the leukocytes (neutrophils)", "Bruising easily, fever, and weakness", "Recent weight gain"],
-            answer: "Bruising easily, fever, and weakness"
-        },
-        {
-            question: "A child with leukemia is expected to find with anemia, thrombocytopenia & leukopenia, which is called........................",
-            options: ["Fanconi anemia", "Pancytopenia", "Hemarthrosis", "Pernicious anemia"],
-            answer: "Pancytopenia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "Delivers radiation either inside a body cavity or within body tissue is called:",
-            options: ["Brachytherapy radiation", "Beam radiation", "Systemic radiation", "External radiation"],
-            answer: "Brachytherapy radiation"
-        },
-        {
-            question: "Classic manifestations of leukemia include all EXCEPT:",
-            options: ["Pallor and fatigue", "Easy bruising and bleeding", "Hepatomegaly and splenomegaly", "Hyperpigmentation of the skin"],
-            answer: "Hyperpigmentation of the skin"
-        },
-        {
-            question: "Induction therapy in leukemia aims to:",
-            options: ["Maintain remission", "Eradicate leukemic cells", "Reduce side effects", "Support nutrition"],
-            answer: "Eradicate leukemic cells"
         },
         {
             question: "Children with sickle cell anemia are exposed to many crises, one of them characterized by a decrease or absence of production of RBCs due to suppression of bone marrow.",
@@ -4606,20 +3928,6 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
-            question: "When the presence of leukemic cells is observed in the bone marrow, C.N.S. or other sites, the child has relapsed. Therapy for the child who has relapsed includes...",
-            options: ["Maintenance therapy", "Consolidation therapy", "Re-induction therapy", "Remission induction therapy"],
-            answer: "Re-induction therapy",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
-        },
-        {
-            question: "The most common form of leukemia in children that generally recognized is:",
-            options: ["Acute lymphoid leukemia", "Chronic lymphoid leukemia", "Acute myeloid leukemia", "Chronic myeloid leukemia"],
-            answer: "Acute lymphoid leukemia",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (Second term)"]
-        },
-        {
             question: "Prodromal stage absent in children, present in adults and adolescents in",
             options: ["Chicken pox", "Measles", "Rubella", "Rubeola"],
             answer: "Rubeola",
@@ -4823,13 +4131,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Communicable Disease", "Final Summer Pediatric 2025"]
         },
         {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administrating oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have?",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Rash fade on pressure and disappears in same order as it began and is usually gone by third day more common in:",
             options: ["Chicken pox", "Rubella", "Measles", "Rubeola"],
             answer: "Rubella"
@@ -4948,27 +4249,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is caring for an infant following a cleft lip repair. While comforting the infant, the nurse should avoid:",
-            options: ["Holding the infant", "Restraints hands", "Offering a pacifier", "Rinsing suture line with sterile water"],
-            answer: "Offering a pacifier",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
             options: ["Vitamin K will protect your newborn from being jaundiced", "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel", "Newborn needs vitamin K to develop immunity", "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"],
             answer: "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
@@ -4997,13 +4277,6 @@ const questionBank = {
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
         },
         {
-            question: "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
-            options: ["To provide nutrition", "To administer medications", "To give gavage feeding", "To suction or evacuate esophageal pouch"],
-            answer: "To suction or evacuate esophageal pouch",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Normal newborn temperature range (axillary) is:",
             options: ["35.0-36.0 °C", "37.5-38.5 °C", "36.5-37.5 °C", "34.0-35.0 °C"],
             answer: "36.5-37.5 °C",
@@ -5018,32 +4291,11 @@ const questionBank = {
             repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "Following a successful hydrostatic reduction for intussusception, which of following assessment findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds", "Decreased heart rate and blood pressure", "Intermittent abdominal pain and \"current jelly stools\""],
-            answer: "Intermittent abdominal pain and \"current jelly stools\"",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention & failure to thrive. What is PRIMARY underlying cause of these symptoms",
-            options: ["Increased peristalsis", "Overgrowth of gut bacteria", "Excessive fluid intake", "Lack of ganglion cells in the distal colon"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "A nurse notes that a 6-hour-old neonate has cyanotic hands and feet. Which of the following action by the nurse is appropriate?",
             options: ["Place baby in isolate", "Apply pulse oximeter", "Administer oxygen", "Swaddle baby in blanket for warming"],
             answer: "Swaddle baby in blanket for warming",
             repeatCount: 3,
             repeatedIn: ["Final 2024 (Summer)", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who has cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the preterm babies by doing the following",
@@ -5079,13 +4331,6 @@ const questionBank = {
             answer: "Smooth, pink, with possible acrocyanosis",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "When the nurse performing a physical assessment for a 3-days old newborn, which of the following signs suggesting Hirschsprung Disease",
-            options: ["Ominous sign", "Ribbon like, foul-smelling stools", "Failure to thrive", "Delayed passage of meconium"],
-            answer: "Delayed passage of meconium",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "The nurse is assessing the reflexes of a newborn. The nurse assesses which of the following reflexes by placing a finger in the newborn's mouth?",
@@ -5154,13 +4399,6 @@ const questionBank = {
             question: "Why is it important to monitor that preterm?",
             options: ["To obtain hospital records", "To reassure the parents", "To detect problems", "To treat the infant"],
             answer: "To detect problems",
-            repeatCount: 2,
-            repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Which of the following is called a vital sign?",
-            options: ["Birth weight", "Heart rate", "Jaundice", "Oedema"],
-            answer: "Heart rate",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
@@ -5270,20 +4508,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2024 (Summer)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough and become cyanotic. Which of the following condition the newborn should have",
-            options: ["Tracheoesophageal fistula", "Anorectal malformation", "Cleft lip and palate", "Cardiac condition"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
-            options: ["Anorectal malformation", "Cleft lip and palate", "Cardiac condition", "Tracheoesophageal fistula"],
-            answer: "Tracheoesophageal fistula",
-            repeatCount: 4,
-            repeatedIn: ["Quizzes", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
             options: ["The vitamin K will protect your newborn from being jaundiced\".", "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".", "\"Your newborn needs vitamin K to develop immunity\".", "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""],
             answer: "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
@@ -5317,27 +4541,6 @@ const questionBank = {
             answer: "Continuous positive airway pressure",
             repeatCount: 7,
             repeatedIn: ["Final 2024 (First term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Following a successful hydrostatic reduction for intussusception, which of the following findings would indicate a RECURRENCE of the signs of the condition?",
-            options: ["Increased appetite and weight gain", "Return of bowel sounds and passing gas", "Intermittent abdominal pain and \"currant jelly\" stools", "Decreased heart rate and blood pressure"],
-            answer: "Intermittent abdominal pain and \"currant jelly\" stools",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "An infant with Hirschsprung disease presents chronic constipation, abdominal distention, and failure to thrive. What is the PRIMARY underlying cause of these symptoms?",
-            options: ["Increased peristalsis", "Lack of ganglion cells in the distal colon", "Overgrowth of gut bacteria", "Excessive fluid intake"],
-            answer: "Lack of ganglion cells in the distal colon",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
-            options: ["Preventing joint contractures", "Promote bowel regularity", "Promote adequate speech", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
         },
         {
             question: "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
@@ -5410,13 +4613,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Final 2024 (Summer)", "High Risk Neonate", "Midterm Summer Pediatric 2025", "Final Summer Pediatric 2025"]
         },
         {
-            question: "The nurse is doing discharge planning and establishing long-term goals for an infant who had a cleft palate repair.",
-            options: ["Prevent joint contractures", "Promote adequate speech", "Promote bowel regularity", "Prevent infection of surgical incision"],
-            answer: "Promote adequate speech",
-            repeatCount: 4,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Midterm Exam of Pediatric 2023", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
             options: ["Incubation period", "Communicability period", "Latent period", "None"],
             answer: "Incubation period",
@@ -5466,25 +4662,6 @@ const questionBank = {
             repeatedIn: ["Quizzes", "Important questions in lecture 2024 (Second term)", "Final 2024 (First term)", "Final 2025 (Second term)"]
         },
         {
-            question: "The nurse is caring for a 5-month-old infant with a diagnosis of intussusception; Vital signs are stable. The physician elects to give an enema. The parents ask the purpose of the enema. Select the nurse's most appropriate response.",
-            options: ["The enema will confirm the diagnosis. If the test result is positive, your child will need to have surgery to correct the intussusception.", "The enema will confirm the diagnosis and the enema may also help fix the intussusception, but it is not recommended", "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception", "The enema will help confirm the diagnosis and may temporarily fix the intussusception"],
-            answer: "The enema will help confirm the diagnosis and has a good chance of fixing the intussusception",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised?",
-            options: ["Sucking ability", "Respiratory status", "Locomotion", "GI function"],
-            answer: "Sucking ability",
-            repeatCount: 4,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Constipation is usually one of the first signs due to some disease except:",
-            options: ["Anal fissure", "Imperforate anus", "Pyloric stenosis", "Hirschsprung's disease"],
-            answer: "Pyloric stenosis"
-        },
-        {
             question: "The clinical manifestation of Chlamydia Trachomatis includes all of the following except:",
             options: ["Edema and congestion of conjunctiva", "Minimal discharge developing 1-2 week after birth & lasting several weeks of recurrences", "Fever"],
             answer: "Fever"
@@ -5515,13 +4692,6 @@ const questionBank = {
             answer: "Group B beta-hemolytic streptococci",
             repeatCount: 2,
             repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)"]
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect which of the following?",
-            options: ["Pallor and dehydration", "Skin rash and joint pain", "Cough and dyspnea", "Bruising, fever, and weakness"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
         },
         {
             question: "What is the bleeding tendency of a child with a severe degree of hemophilia?",
@@ -5589,16 +4759,6 @@ const questionBank = {
             answer: "Chelation therapy (Deferoxamine)"
         },
         {
-            question: "Most common leukemia in children is:",
-            options: ["Chronic myeloid leukemia", "Acute lymphoid leukemia", "Hodgkin lymphoma", "Acute myeloid leukemia"],
-            answer: "Acute lymphoid leukemia"
-        },
-        {
-            question: "The most common type of anemia in children with leukemia is:",
-            options: ["Iron deficiency anemia", "Aplastic anemia", "Pancytopenia anemia", "Hemolytic anemia"],
-            answer: "Pancytopenia anemia"
-        },
-        {
             question: "A child with blue extremities, the nursing intervention is:",
             options: ["Start antibiotics", "Call the doctor immediately", "Work with him in servo and cover him with blanket", "Give oxygen"],
             answer: "Work with him in servo and cover him with blanket"
@@ -5622,13 +4782,6 @@ const questionBank = {
             question: "What is the recommended incubator temperature (in °C) for a newborn weighing 1000 grams who is 6 hours old?",
             options: ["35.5", "35.0", "36.5", "36.0"],
             answer: "35.5"
-        },
-        {
-            question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, which of the following findings should the nurse expect?",
-            options: ["Cyanosis and cough", "Bruising, fever, and weakness", "Weight gain and edema", "Joint stiffness and rash"],
-            answer: "Bruising, fever, and weakness",
-            repeatCount: 3,
-            repeatedIn: ["Important questions in lecture 2024 (Second term)", "Mid-term 2024 (Second term)", "Final 2024 (Summer)"]
         },
         {
             question: "After a child with a potential diagnosis of leukemia is admitted to the hospital, the nurse should expect for which of the following?",
@@ -6093,7 +5246,7 @@ const questionBank = {
         {
             question: "A newborn is delivered at 35 weeks of gestation. This infant is:",
             options: ["Full-term infant", "Preterm infant", "Late-preterm infant", "Post-term infant"],
-            answer: "Preterm infant"
+            answer: "Late-preterm infant"
         },
         {
             question: "A baby is born at 33 weeks of gestation. This baby is classified as:",
@@ -6118,7 +5271,7 @@ const questionBank = {
         {
             question: "A baby is born at 36 weeks of gestation. This infant is:",
             options: ["Full-term infant", "Preterm infant", "Late-preterm infant", "Post-term infant"],
-            answer: "Late-preterm infant"
+            answer: "Preterm infant"
         },
         {
             question: "An infant delivered at 27 weeks of gestation is:",
@@ -6163,7 +5316,7 @@ const questionBank = {
         {
             question: "An infant delivered at 34 weeks and 6 days is:",
             options: ["Full-term infant", "Preterm infant", "Late-preterm infant", "Post-term infant"],
-            answer: "Preterm infant"
+            answer: "Late-preterm infant"
         },
         {
             question: "A neonate born at 28 weeks is considered:",
@@ -6488,17 +5641,17 @@ const questionBank = {
         {
             question: "A neonate with gestational age 35-37 weeks typically weighs:",
             options: ["500-600 g", "900-1000 g", "1900-2400 g", "2500-3100 g"],
-            answer: "2500-3100 g"
+            answer: "1900-2400 g"
         },
         {
             question: "The ET tube depth for a 2500-3100 g newborn is:",
             options: ["7.5 cm", "8.0 cm", "8.5 cm", "9.0 cm"],
-            answer: "8.0 cm"
+            answer: "8.5 cm"
         },
         {
             question: "A baby with GA 38-40 weeks usually requires ET tube depth:",
             options: ["8.5 cm", "9.0 cm", "7.0 cm", "6.5 cm"],
-            answer: "9.0 cm"
+            answer: "8.5 cm"
         },
         {
             question: "What do we call a baby whose gestational characteristics indicate 25 weeks while their actual age is 36 weeks?",
@@ -7564,7 +6717,7 @@ const questionBank = {
         {
             question: "Mongolian spots usually disappear during which period?",
             options: ["Infancy year", "Toddler year", "Preschool year", "School age year"],
-            answer: "Toddler year"
+            answer: "Preschool year"
         },
         {
             question: "Physiological jaundice in newborns usually appears:",
@@ -7599,7 +6752,7 @@ const questionBank = {
         {
             question: "How many bones compose the human skull?",
             options: ["4", "6", "8", "10"],
-            answer: "8"
+            answer: "6"
         },
         {
             question: "What are the bands of connective tissue between the junctions of the skull bones called?",
@@ -7654,7 +6807,7 @@ const questionBank = {
         {
             question: "The Tonic Neck Reflex disappears by:",
             options: ["3-4 months", "6-7 months", "1 year", "Permanent"],
-            answer: "3-4 months"
+            answer: "6-7 months"
         },
         {
             question: "The Babinski Reflex disappears by:",
@@ -7674,7 +6827,7 @@ const questionBank = {
         {
             question: "The Plantar Grasp Reflex disappears by:",
             options: ["1 month", "3-4 months", "6 months", "1 year"],
-            answer: "6 months"
+            answer: "3-4 months"
         },
         {
             question: "The Rooting Reflex disappears by:",
@@ -7694,7 +6847,7 @@ const questionBank = {
         {
             question: "The Moro Reflex (sudden loss of support) disappears in about:",
             options: ["1-2 months", "3-4 months", "4-6 months", "Permanent"],
-            answer: "3-4 months"
+            answer: "4-6 months"
         },
         {
             question: "How many days long is the neonatal period starting from day 1?",
@@ -8384,28 +7537,6 @@ const questionBank = {
             answer: "Severe atrial septal defect"
         },
         {
-            question: "The nurse is teaching the mother of a newborn who has a cleft lip and palate to feed the infant. Which is least appropriate?",
-            options: ["Place syringe tip at front of mouth", "Rinse the mouth with saline after feeding", "Feed infant upright and burp frequently", "Apply lanolin to lips"],
-            answer: "Place syringe tip at front of mouth",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
-        },
-        {
-            question: "A 3-month-old infant with Hirschsprung's disease. What is most important to monitor?",
-            options: ["Daily weight", "Abdominal girth every four hours", "Intake and output", "Serum electrolytes"],
-            answer: "Abdominal girth every four hours"
-        },
-        {
-            question: "Which finding is expected in pyloric stenosis?",
-            options: ["Abdominal rigidity", "Visible peristaltic waves", "Red currant jelly stools", "Rectal prolapse"],
-            answer: "Visible peristaltic waves"
-        },
-        {
-            question: "Which finding suggests esophageal atresia?",
-            options: ["Projectile vomiting", "Slow sucking", "Choking after a few sucks", "Fatigue during feeding"],
-            answer: "Choking after a few sucks"
-        },
-        {
             question: "Which neonate is at greatest risk for respiratory distress syndrome?",
             options: ["IUGR neonate", "Born before 35 weeks", "Prolonged rupture of membranes", "Born at 38 weeks"],
             answer: "Born before 35 weeks"
@@ -8441,13 +7572,6 @@ const questionBank = {
             question: "Disease transmitted from reservoir to susceptible host is:",
             options: ["Contagious disease", "Communicable disease", "Chronic disease", "Iatrogenic disease"],
             answer: "Communicable disease"
-        },
-        {
-            question: "The nurse is teaching the mother of a newborn who has a cleft lip and palate to feed the infant. Which would be least appropriate to include?",
-            options: ["Place the tip of the syringe at the front of the baby's mouth so that the baby can suck", "Rinse the mouth with saline after each feeding to minimize infections", "Feed the baby in an upright position and bubble frequently to reduce air in the stomach", "Apply lanolin to lips to reduce dryness associated with mouth breathing"],
-            answer: "Place the tip of the syringe at the front of the baby's mouth so that the baby can suck",
-            repeatCount: 2,
-            repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
         }
         ],
         tf: [
@@ -8480,13 +7604,6 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
-            question: "A child with cleft lip must not be feed milk immediately postoperatively",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "In spina bifida occulta, there is protrusion of interspinal contents and the spinal cord.",
             options: ["True", "False"],
             answer: "False",
@@ -8499,13 +7616,6 @@ const questionBank = {
             answer: "False",
             repeatCount: 2,
             repeatedIn: ["Mid-term 2022 (Second term)", "Questions from Previous Exams"]
-        },
-        {
-            question: "A child with cleft lip must not be feed milk immediately postoperatively",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Posterior fontanel is diamond shaped.",
@@ -8536,32 +7646,11 @@ const questionBank = {
             repeatedIn: ["Mid-Term 2025 (Second term)", "Final 2025 (First term)", "Final 2025 (Second term)", "Mid-Term 2026 (First term)", "High Risk Neonate"]
         },
         {
-            question: "Intussusception is an acquired type of intestinal obstruction",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Congenital anomalies are also known as birth defects",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Surgical intervention is always the first-line treatment for intussusception",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The classical symptom of pyloric stenosis is projectile non-bilious vomiting",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "Bronchiolitis is a chronic inflammatory disorder of the airway characterized by T hypersensitivity of bronchi after exposure to a stimulus",
@@ -8620,13 +7709,6 @@ const questionBank = {
             answer: "False"
         },
         {
-            question: "A child with cleft lip must not be feed milk immediately postoperatively",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia. > Case > : (Final Summer Pediatric 2025)",
             options: ["True", "False"],
             answer: "True",
@@ -8673,27 +7755,6 @@ const questionBank = {
             question: "Juvenile Idiopathic Arthritis is a collagen vascular disease characterized by autoantibodies directed against self-antigens, immune complex formation, and immune dysregulation.",
             options: ["True", "False"],
             answer: "False"
-        },
-        {
-            question: "Intussusception is an acquired type of intestinal obstruction",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Surgical intervention is always the first-line treatment for intussusception",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The classical symptom of pyloric stenosis is projectile non-bilious vomiting",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
@@ -8895,39 +7956,11 @@ const questionBank = {
             answer: "True"
         },
         {
-            question: "A child with cleft lip must not be feed milk immediately postoperatively",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 4,
-            repeatedIn: ["Mid-term 2023 (Second term)", "Mid-term 2022 (Second term)", "Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Intussusception is an acquired type of intestinal obstruction",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
             question: "Congenital anomalies are also known as birth defects",
             options: ["True", "False"],
             answer: "True",
             repeatCount: 2,
             repeatedIn: ["Final 2024 (Summer)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "Surgical intervention is always the first-line treatment for intussusception",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
-        },
-        {
-            question: "The classical symptom of pyloric stenosis is projectile non-bilious vomiting",
-            options: ["True", "False"],
-            answer: "True",
-            repeatCount: 3,
-            repeatedIn: ["Final 2024 (Summer)", "Final 2025 (First term)", "Final Summer Pediatric 2025"]
         },
         {
             question: "One of the most important nursing interventions to be included in a treatment plan for a child in vaso-occlusive crisis is managing pain.",
@@ -9623,13 +8656,6 @@ const questionBank = {
             repeatedIn: ["Final 2025 (Second term)", "High Risk Neonate"]
         },
         {
-            question: "A child with cleft lip must not be fed milk postoperatively.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["High Risk Neonate", "Questions from Previous Exams"]
-        },
-        {
             question: "If the newborn does not start breathing spontaneously, resuscitation may be required.",
             options: ["True", "False"],
             answer: "True"
@@ -9732,7 +8758,7 @@ const questionBank = {
         {
             question: "Physiological jaundice does not increase for a few days.",
             options: ["True", "False"],
-            answer: "False"
+            answer: "True"
         },
         {
             question: "Milia does not appear on the nose and chin.",
@@ -9823,11 +8849,6 @@ const questionBank = {
             question: "Checking a newborn's sucking ability or feeding response is best done by inserting a bare, ungloved adult finger into the baby's mouth. Correction: Never insert an ungloved adult finger into a newborn's mouth; use a clean/gloved finger or observe feeding/sucking appropriately with infection control precautions.",
             options: ["True", "False"],
             answer: "False"
-        },
-        {
-            question: "Tracheoesophageal fistula (TEF) involves an abnormal connection between the trachea and esophagus, which can cause choking, coughing, or regurgitation during feeding and requires careful airway and feeding management.",
-            options: ["True", "False"],
-            answer: "True"
         },
         {
             question: "Systemic lupus erythematosus (SLE) is more common in males than females.",
@@ -9975,13 +8996,6 @@ const questionBank = {
             answer: "True"
         },
         {
-            question: "A child with cleft lip must not be fed milk postoperatively.",
-            options: ["True", "False"],
-            answer: "False",
-            repeatCount: 2,
-            repeatedIn: ["High Risk Neonate", "Questions from Previous Exams"]
-        },
-        {
             question: "Appropriate for gestational age is between the 10th and 90th percentile.",
             options: ["True", "False"],
             answer: "True"
@@ -9995,11 +9009,6 @@ const questionBank = {
         },
         {
             question: "Phototherapy may cause loose stool.",
-            options: ["True", "False"],
-            answer: "True"
-        },
-        {
-            question: "In cleft lip and palate, lip repair is done first.",
             options: ["True", "False"],
             answer: "True"
         },
@@ -17480,6 +16489,36 @@ const questionBank = {
             answer: "Effects of forceps delivery",
             repeatCount: 4,
             repeatedIn: ["Textbook Questions", "Previous Years Compilation", "Midterm Retake 26", "Midterm 26"]
+        },
+        {
+            question: "Legal blind is defined as:",
+            options: ["20/70", "20/200", "20/400", "20/20"],
+            answer: "20/200"
+        },
+        {
+            question: "Total blind means:",
+            options: ["Complete no vision", "20/70", "20/200", "20/400"],
+            answer: "20/400"
+        },
+        {
+            question: "A person who cannot see close objects clearly has:",
+            options: ["Myopia", "Hyperopia", "Astigmatism", "Presbyopia"],
+            answer: "Hyperopia"
+        },
+        {
+            question: "A person who cannot see distant objects clearly has:",
+            options: ["Hyperopia", "Myopia", "Presbyopia", "Legal blind"],
+            answer: "Myopia"
+        },
+        {
+            question: "Moderate vision usually ranges between:",
+            options: ["20/20 – 20/70", "20/70 – 20/400", "20/400 – 20/1000", "20/200 – 20/400"],
+            answer: "20/70 – 20/400"
+        },
+        {
+            question: "The most common test to measure visual acuity is:",
+            options: ["Ishihara chart", "Snellen chart", "Tonometry", "Ophthalmoscope"],
+            answer: "Snellen chart"
         }
         ],
         tf: [
@@ -17719,6 +16758,31 @@ const questionBank = {
             answer: "False",
             repeatCount: 2,
             repeatedIn: ["Textbook Questions", "Previous Years Compilation"]
+        },
+        {
+            question: "Hyperopia makes distant objects appear blurry.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Myopia allows a person to see close objects clearly.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Legal blind = vision less than 20/200.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Total blind = vision less than 20/400 or complete vision loss.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Snellen chart is used to measure intraocular pressure.",
+            options: ["True", "False"],
+            answer: "False"
         }
         ]
     },
@@ -18335,6 +17399,56 @@ const questionBank = {
             question: "Death of spouse, divorce, job or academic failure, considered as",
             options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "stress management"],
             answer: "Situational crisis"
+        },
+        {
+            question: "Which factors improve coping?",
+            options: ["Social support", "Optimism", "Perceived control", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "Getting married, becoming a parent or grandparent, and retiring are considered as:",
+            options: ["Situational crisis", "Disasters crisis", "Maturational crisis", "Stress management"],
+            answer: "Maturational crisis"
+        },
+        {
+            question: "Terrorism, natural disasters, fire, war, and bombings are considered as:",
+            options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "Stress management"],
+            answer: "Disasters crisis"
+        },
+        {
+            question: "The client is pacing and his response is vague and not focused on the question. Client's level of anxiety is:",
+            options: ["Mild", "Moderate", "Severe", "Panic"],
+            answer: "Severe"
+        },
+        {
+            question: "Repression is best defined as:",
+            options: ["Conscious avoidance of unpleasant thoughts", "Voluntary forgetting of anxiety-producing events", "Involuntary storage of unacceptable ideas in the unconscious", "Replacement of one goal with another"],
+            answer: "Involuntary storage of unacceptable ideas in the unconscious"
+        },
+        {
+            question: "A toilet-trained child who becomes incontinent during parental hospitalization demonstrates:",
+            options: ["Projection", "Conversion", "Regression", "Suppression"],
+            answer: "Regression"
+        },
+        {
+            question: "Assigning one's own unacceptable feelings to others is known as:",
+            options: ["Displacement", "Projection", "Identification", "Compensation"],
+            answer: "Projection"
+        },
+        {
+            question: "A person with poor academic ability excelling in sports to maintain self-esteem is using:",
+            options: ["Compensation", "Rationalization", "Identification", "Substitution"],
+            answer: "Compensation"
+        },
+        {
+            question: "Replacing an unattainable goal with a more acceptable one is called:",
+            options: ["Sublimation", "Substitution", "Suppression", "Conversion"],
+            answer: "Substitution"
+        },
+        {
+            question: "Common internally caused sources of distress include fears:",
+            options: ["Repetitive thought patterns", "Worrying about future events", "Unrealistic perfectionist expectations", "All of the above"],
+            answer: "All of the above"
         }
         ],
         tf: [
@@ -18515,6 +17629,81 @@ const questionBank = {
         },
         {
             question: "Paying attention and taking control of your own health can be the first step to decrease burnout",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Exercise regularly, eat a healthy diet, reduce caffeine and chocolate are ways of stress coping.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Presence of social and family support increases the effect of stress on a person.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Music and music therapy can help counteract or prevent the damaging effects of stress.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Perception of threat or stress tolerance differs from one person to another.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Negative stress motivates and focuses energy in short-term.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Negative personal stressors can include the death of a partner.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Feelings of anger, shame, anxiety, guilt, and helplessness occur during crisis.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Natural disasters, fire, war, and bombings are examples of adventitious crisis.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "During crisis intervention, avoid giving false reassurance.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "During crisis intervention, use adaptive coping such as recognizing that changing thoughts will change feelings and use positive self-talk.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Mild anxiety is associated with fear and terror.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Emotional consequences of anxiety include feelings of fear and unhappiness.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Alarm stage provides a burst of energy.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Resistance stage: the energy is depleted.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Exhaustion stage: the energy is depleted.",
             options: ["True", "False"],
             answer: "True"
         }
@@ -19851,33 +19040,33 @@ const questionBank = {
 
 const questionSections = {
     pediatricNursing: [
-        { key: "quizzes", name: "Quizzes", mcq: [0, 93], tf: [0, 1] },
-        { key: "mid-term-2025-second-term", name: "Mid-Term 2025 (Second term)", mcq: [93, 142], tf: [1, 4] },
-        { key: "mid-term-2025-first-term", name: "Mid-Term 2025 (First term)", mcq: [142, 160], tf: [4, 4] },
-        { key: "mid-term-2024-summer", name: "Mid-Term 2024 (Summer)", mcq: [160, 187], tf: [4, 4] },
-        { key: "mid-term-2024-second-term-absentees", name: "Mid-Term 2024 (Second term) - absentees", mcq: [187, 204], tf: [4, 4] },
-        { key: "mid-term-2024-second-term", name: "Mid-term 2024 (Second term)", mcq: [204, 237], tf: [4, 4] },
-        { key: "mid-term-2023-second-term", name: "Mid-term 2023 (Second term)", mcq: [237, 253], tf: [4, 6] },
-        { key: "mid-term-2023-first-term", name: "Mid-term 2023 (First term)", mcq: [253, 263], tf: [6, 6] },
-        { key: "mid-term-2022-first-term", name: "Mid-term 2022 (First term)", mcq: [263, 273], tf: [6, 6] },
-        { key: "mid-term-2022-second-term", name: "Mid-term 2022 (Second term)", mcq: [273, 284], tf: [6, 10] },
-        { key: "mid-term-2026-first-term", name: "Mid-Term 2026 (First term)", mcq: [284, 337], tf: [10, 12] },
-        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [337, 357], tf: [12, 12] },
-        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [357, 375], tf: [12, 12] },
-        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [375, 399], tf: [12, 12] },
-        { key: "final-2024-first-term", name: "Final 2024 (First term)", mcq: [399, 437], tf: [12, 12] },
-        { key: "final-2024-summer", name: "Final 2024 (Summer)", mcq: [437, 548], tf: [12, 28] },
-        { key: "final-2025-first-term", name: "Final 2025 (First term)", mcq: [548, 664], tf: [28, 40] },
-        { key: "final-2025-second-term", name: "Final 2025 (Second term)", mcq: [664, 758], tf: [40, 65] },
-        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [758, 847], tf: [65, 75] },
-        { key: "important-questions-in-lecture-2024-second-term", name: "Important questions in lecture 2024 (Second term)", mcq: [847, 886], tf: [75, 75] },
-        { key: "growth-and-development", name: "Growth and Development", mcq: [886, 954], tf: [75, 92] },
-        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [954, 1228], tf: [92, 200] },
-        { key: "normal-newborn", name: "Normal Newborn", mcq: [1228, 1312], tf: [200, 240] },
-        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1312, 1343], tf: [240, 247] },
-        { key: "blood-disorder", name: "Blood Disorder", mcq: [1343, 1390], tf: [247, 249] },
-        { key: "communicable-disease", name: "Communicable Disease", mcq: [1390, 1410], tf: [249, 264] },
-        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1410, 1423], tf: [264, 278] }
+        { key: "quizzes", name: "Quizzes", mcq: [0, 82], tf: [0, 1] },
+        { key: "mid-term-2025-second-term", name: "Mid-Term 2025 (Second term)", mcq: [82, 131], tf: [1, 4] },
+        { key: "mid-term-2025-first-term", name: "Mid-Term 2025 (First term)", mcq: [131, 145], tf: [4, 4] },
+        { key: "mid-term-2024-summer", name: "Mid-Term 2024 (Summer)", mcq: [145, 171], tf: [4, 4] },
+        { key: "mid-term-2024-second-term-absentees", name: "Mid-Term 2024 (Second term) - absentees", mcq: [171, 188], tf: [4, 4] },
+        { key: "mid-term-2024-second-term", name: "Mid-term 2024 (Second term)", mcq: [188, 216], tf: [4, 4] },
+        { key: "mid-term-2023-second-term", name: "Mid-term 2023 (Second term)", mcq: [216, 229], tf: [4, 5] },
+        { key: "mid-term-2023-first-term", name: "Mid-term 2023 (First term)", mcq: [229, 236], tf: [5, 5] },
+        { key: "mid-term-2022-first-term", name: "Mid-term 2022 (First term)", mcq: [236, 244], tf: [5, 5] },
+        { key: "mid-term-2022-second-term", name: "Mid-term 2022 (Second term)", mcq: [244, 250], tf: [5, 8] },
+        { key: "mid-term-2026-first-term", name: "Mid-Term 2026 (First term)", mcq: [250, 303], tf: [8, 10] },
+        { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [303, 322], tf: [10, 10] },
+        { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [322, 336], tf: [10, 10] },
+        { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [336, 354], tf: [10, 10] },
+        { key: "final-2024-first-term", name: "Final 2024 (First term)", mcq: [354, 380], tf: [10, 10] },
+        { key: "final-2024-summer", name: "Final 2024 (Summer)", mcq: [380, 466], tf: [10, 22] },
+        { key: "final-2025-first-term", name: "Final 2025 (First term)", mcq: [466, 563], tf: [22, 31] },
+        { key: "final-2025-second-term", name: "Final 2025 (Second term)", mcq: [563, 650], tf: [31, 56] },
+        { key: "final-summer-pediatric-2025", name: "Final Summer Pediatric 2025", mcq: [650, 723], tf: [56, 62] },
+        { key: "important-questions-in-lecture-2024-second-term", name: "Important questions in lecture 2024 (Second term)", mcq: [723, 755], tf: [62, 62] },
+        { key: "growth-and-development", name: "Growth and Development", mcq: [755, 823], tf: [62, 79] },
+        { key: "high-risk-neonate", name: "High Risk Neonate", mcq: [823, 1097], tf: [79, 186] },
+        { key: "normal-newborn", name: "Normal Newborn", mcq: [1097, 1181], tf: [186, 225] },
+        { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1181, 1212], tf: [225, 232] },
+        { key: "blood-disorder", name: "Blood Disorder", mcq: [1212, 1259], tf: [232, 234] },
+        { key: "communicable-disease", name: "Communicable Disease", mcq: [1259, 1279], tf: [234, 249] },
+        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1279, 1287], tf: [249, 261] }
     ],
     pediatricMedicine: [
         { key: "lecture-1-diarrhea-gastroenteritis-and-dysentery", name: "Lecture 1 - Diarrhea, Gastroenteritis and Dysentery", mcq: [0, 26], tf: [0, 12] },
@@ -19919,13 +19108,13 @@ const questionSections = {
         { key: "midterm-retake-26", name: "Midterm Retake 26", mcq: [5, 16], tf: [0, 0] },
         { key: "midterm-26", name: "Midterm 26", mcq: [16, 30], tf: [0, 1] },
         { key: "textbook-questions", name: "Textbook Questions", mcq: [30, 63], tf: [1, 18] },
-        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [63, 94], tf: [18, 35] }
+        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [63, 100], tf: [18, 40] },
     ],
     stressAndCoping: [
         { key: "quizzes", name: "Quizzes", mcq: [0, 11], tf: [0, 0] },
         { key: "midterm-26", name: "Midterm 26", mcq: [11, 45], tf: [0, 0] },
         { key: "midterm-26-make-up-exam", name: "Midterm 26 Make-up Exam", mcq: [45, 59], tf: [0, 0] },
-        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [59, 108], tf: [0, 36] }
+        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [59, 118], tf: [0, 51] }
     ],
     sportsCulture: [
         { key: "midterm-exam-quiz-questions", name: "أسئلة الميدتيرم والكويزات", mcq: [0, 28], tf: [0, 15] },
