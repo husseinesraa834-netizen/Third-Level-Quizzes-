@@ -30,7 +30,8 @@ const departments = {
             { key: "evidenceBasedPractice", name: "Evidence-Based Practice" },
             { key: "pediatricSpecialNeeds", name: "Pediatric with Special Needs" },
             { key: "stressAndCoping", name: "Stress and Coping" },
-            { key: "sportsCulture", name: "Sports Culture" }
+            { key: "sportsCulture", name: "Sports Culture" },
+            { key: "englishForNursing", name: "English for Nursing" }
         ]
     }
 };
