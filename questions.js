@@ -19035,6 +19035,1492 @@ const questionBank = {
             answer: "خطأ"
         }
         ]
+    },
+    englishForNursing: {
+        mcq: [
+        {
+            question: "The word lifestyle can best be described as",
+            options: ["way of life", "good or bad", "alive or dead", "what style or fashion of food or clothes you like"],
+            answer: "way of life"
+        },
+        {
+            question: "The term consumer can best be described as",
+            options: ["when your nose is plugged", "a customer, client, or patient", "a person who purchases, uses, or eats a product", "both (B) and (C)"],
+            answer: "both (B) and (C)"
+        },
+        {
+            question: "The word issues can best be described as meaning",
+            options: ["the main topics, results, or points of interest in a subject", "things you sneeze into", "giving", "none of the above"],
+            answer: "the main topics, results, or points of interest in a subject"
+        },
+        {
+            question: "Needs can best be described as meaning",
+            options: ["something you want", "something you require", "lack of food and water", "desire"],
+            answer: "something you require"
+        },
+        {
+            question: "The term passive receiver can best be described as",
+            options: ["outspoken", "submissive and acted upon", "disinterested and apathetic", "unconscious"],
+            answer: "submissive and acted upon"
+        },
+        {
+            question: "The term health promotion can best be understood as meaning",
+            options: ["an activity that only doctors do", "teaching and providing information about healthy living", "a TV advertisement campaign", "when you are healthy"],
+            answer: "teaching and providing information about healthy living"
+        },
+        {
+            question: "Prevention can best be described as",
+            options: ["gathering knowledge about a subject", "inoculation", "taking positive action to avoid a terrible illness or situation from occurring", "taking political action by blockading or marching"],
+            answer: "taking positive action to avoid a terrible illness or situation from occurring"
+        },
+        {
+            question: "The word disease can best be described as",
+            options: ["pathological change in organs or tissues revealed by particular signs and symptoms", "an illness that lasts only 3 days", "something only children and old people get", "a condition that is always curable"],
+            answer: "pathological change in organs or tissues revealed by particular signs and symptoms"
+        },
+        {
+            question: "The noun cure can best be described as",
+            options: ["treating the symptoms of a disease", "a particular method of treatment designed to restore health", "remission", "none of the above"],
+            answer: "a particular method of treatment designed to restore health"
+        },
+        {
+            question: "The word collaborate can best be described as",
+            options: ["being efficient", "being responsible", "taking turns", "working together and planning together"],
+            answer: "working together and planning together"
+        },
+        {
+            question: "Health can best be described as",
+            options: ["physical well-being", "spiritual well-being", "not being disabled or ill", "a positive state of mind and body", "all of the above"],
+            answer: "all of the above"
+        },
+        {
+            question: "The patient with diabetes says he is in good health. This means",
+            options: ["he feels well and his diabetes is under control", "he is foolish", "he is disabled and doesn't know it", "he needs to get a doctor's opinion"],
+            answer: "he feels well and his diabetes is under control"
+        },
+        {
+            question: "The elderly patient is very, very thin. She has not eaten a proper meal in one week. She is in poor health. Poor health is best described as",
+            options: ["too lazy to buy groceries", "improper nutrition and health care", "being in the hospital", "she's okay; it is alright to be very thin"],
+            answer: "improper nutrition and health care"
+        },
+        {
+            question: "Mrs. Anderson is in failing health. She is 94, has cancer, and now has pneumonia. Failing health can best be described as",
+            options: ["no family visits her", "lack of nutrition and exercise", "in deteriorating condition and may die", "needs to see a doctor"],
+            answer: "in deteriorating condition and may die"
+        },
+        {
+            question: "The word wound can best be described as meaning",
+            options: ["wrapped", "uterus", "tissue trauma", "none of the above"],
+            answer: "tissue trauma"
+        },
+        {
+            question: "The verb puncture can best be described as meaning",
+            options: ["to hit", "to injure", "to make a hole", "to scrape"],
+            answer: "to make a hole"
+        },
+        {
+            question: "The word compromised in a medical context can best be described as meaning",
+            options: ["having a positive potential", "jeopardized", "having a risk potential", "potentially unmet"],
+            answer: "jeopardized"
+        },
+        {
+            question: "The term internal injuries can best be described as meaning",
+            options: ["extreme injuries", "intestinal injuries", "intracranial injuries", "injuries occurring within the body, not always visible on the outside"],
+            answer: "injuries occurring within the body, not always visible on the outside"
+        },
+        {
+            question: "The expression life threatening can best be described as meaning",
+            options: ["dangerous, having the potential to cause loss of life", "danger and risk", "promoting death", "not likely to survive"],
+            answer: "dangerous, having the potential to cause loss of life"
+        },
+        {
+            question: "The word decubitus can best be described as meaning",
+            options: ["stretching out", "lying down", "sitting up in bed", "lying uncovered in bed"],
+            answer: "lying down"
+        },
+        {
+            question: "A gun shot is considered a ______ type of wound.",
+            options: ["tetanus", "crush", "artery", "cleanse", "puncture", "bedsore", "myocardial"],
+            answer: "puncture"
+        },
+        {
+            question: "Stepping on an old rusty nail may lead to ______.",
+            options: ["tetanus", "crush", "artery", "cleanse", "puncture", "bedsore", "myocardial"],
+            answer: "tetanus"
+        },
+        {
+            question: "If a(n) ______ is punctured, it will spurt blood.",
+            options: ["tetanus", "crush", "artery", "cleanse", "puncture", "bedsore", "myocardial"],
+            answer: "artery"
+        },
+        {
+            question: "Before you put a bandage on a wound, you must ______ it.",
+            options: ["tetanus", "crush", "artery", "cleanse", "puncture", "bedsore", "myocardial"],
+            answer: "cleanse"
+        },
+        {
+            question: "A wound you might receive while staying in the hospital is a ______.",
+            options: ["tetanus", "crush", "artery", "cleanse", "puncture", "bedsore", "myocardial"],
+            answer: "bedsore"
+        },
+        {
+            question: "A ______ is a doctor who treats children.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "pediatrician"
+        },
+        {
+            question: "A ______ is a medical professional who attends births and delivers babies.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "midwife"
+        },
+        {
+            question: "A ______ is a doctor who specializes in illnesses of the heart and blood vessels.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "cardiologist"
+        },
+        {
+            question: "A ______ is a staff who moves patients, equipment, furniture, etc. around the hospital.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "porter"
+        },
+        {
+            question: "A ______ is a medical professional who takes x-rays and other images.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "radiologist"
+        },
+        {
+            question: "A ______ is a nurse who supports surgeons in the operating room.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "scrub nurse"
+        },
+        {
+            question: "A ______ is a nurse who prepares medicines to give to medical staff or patients.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "pharmacist"
+        },
+        {
+            question: "A ______ is a medical professional who responds to emergencies and gives first aid.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "paramedic"
+        },
+        {
+            question: "A ______ is a doctor who performs surgical operations.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "surgeon"
+        },
+        {
+            question: "A ______ is a medical professional who examines samples and tissues under a microscope.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "lab technician"
+        },
+        {
+            question: "A ______ is a nurse who supervises staff nurses in a ward.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "charge nurse"
+        },
+        {
+            question: "A ______ is a staff who assists people with appointments and directions.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "receptionist"
+        },
+        {
+            question: "A ______ is a nurse who administers drugs to patients to prevent pain during surgery.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "anesthetist"
+        },
+        {
+            question: "A ______ is a doctor who gives expert opinion to other doctors and surgeons.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "consultant"
+        },
+        {
+            question: "A ______ is a medical professional who helps patients with physical difficulties resulting from illness, injury or disability.",
+            options: ["porter", "receptionist", "paramedic", "scrub nurse", "pharmacist", "radiologist", "lab technician", "charge nurse", "cardiologist", "midwife", "pediatrician", "consultant", "physiotherapist", "anesthetist", "surgeon"],
+            answer: "physiotherapist"
+        },
+        {
+            question: "Take a seat in the ______.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "waiting room"
+        },
+        {
+            question: "The first nurse you meet will be a specialist called ______.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "a triage nurse"
+        },
+        {
+            question: "This nurse will make ______ of your problem.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "an initial assessment"
+        },
+        {
+            question: "This helps decide who is ______.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "a priority"
+        },
+        {
+            question: "A patient with a ______ condition will see a doctor immediately.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "life-threatening"
+        },
+        {
+            question: "A nurse will get personal details from you and fill in a hospital ______ form.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "registration"
+        },
+        {
+            question: "When there is a free ______, a doctor will see you.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "cubicle"
+        },
+        {
+            question: "The doctor will decide on the ______.",
+            options: ["a triage nurse", "treatment", "an initial assessment", "cubicle", "life-threatening", "a priority", "waiting room", "registration"],
+            answer: "treatment"
+        },
+        {
+            question: "Check that",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "the patient is breathing."
+        },
+        {
+            question: "What do",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "have to apply the pads?"
+        },
+        {
+            question: "Don't let",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "the patient try to stand up"
+        },
+        {
+            question: "Should I",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "I count up to between breaths?"
+        },
+        {
+            question: "Shall I bandage",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "the wound now?"
+        },
+        {
+            question: "Don't",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "tie the bandage too tight!"
+        },
+        {
+            question: "What dosage shall",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "I give her?"
+        },
+        {
+            question: "Take",
+            options: ["I count up to between breaths?", "I give her?", "have to apply the pads?", "the patient is breathing.", "the patient try to stand up", "put the burnt area under running water", "the patient's pulse", "tie the bandage too tight!", "the wound now?", "use a sterile needle"],
+            answer: "the patient's pulse"
+        },
+        {
+            question: "“I've forgotten your name.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "I'm sorry, I can't remember"
+        },
+        {
+            question: "“Give me your letter of referral.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "can you let me have"
+        },
+        {
+            question: "“Confirm one or two things.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "I'd like to check"
+        },
+        {
+            question: "“Are you on any medications?”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "could you tell me if you take"
+        },
+        {
+            question: "“What for?”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "may I ask why"
+        },
+        {
+            question: "“Tell me about your lifestyle.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "it's important to know about"
+        },
+        {
+            question: "“Report any alcohol or drug problems you have.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "I need to know if you have"
+        },
+        {
+            question: "“Tell me if you have any contact with HIV in the past six months.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "I have to ask"
+        },
+        {
+            question: "“Who's paying for your treatment?”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "can you tell me how you are"
+        },
+        {
+            question: "“You must take off your make up and rings.”",
+            options: ["would you mind if I ask you to", "it's important to know about", "can you tell me how you are", "could you tell me if you take", "I'm sorry, I can't remember", "I need to know if you have", "can you let me have", "I'd like to check", "may I ask why", "I have to ask"],
+            answer: "would you mind if I ask you to"
+        },
+        {
+            question: "An outpatient's appointment after an operation",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "follow-up"
+        },
+        {
+            question: "When two people are given the same appointment time",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "double-booked"
+        },
+        {
+            question: "When a patient tells you they will definitely keep their appointment",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "confirmed"
+        },
+        {
+            question: "An appointment for eight o'clock in the evening",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "out-of-hours"
+        },
+        {
+            question: "When the consultant is running late",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "delayed"
+        },
+        {
+            question: "The first appointment",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "initial"
+        },
+        {
+            question: "An appointment made for Monday, but changed to Wednesday",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "postponed"
+        },
+        {
+            question: "When a patient doesn't turn up",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "missed"
+        },
+        {
+            question: "An appointment slot that is available",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "vacant"
+        },
+        {
+            question: "A regular appointment",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "routine"
+        },
+        {
+            question: "Not this appointment, but the one before",
+            options: ["cancelled", "missed", "double-booked", "initial", "routine", "postponed", "vacant", "delayed", "out-of-hours", "confirmed", "follow-up", "previous"],
+            answer: "previous"
+        },
+        {
+            question: "an irregular pulse",
+            options: ["Sign", "Symptom"],
+            answer: "Sign"
+        },
+        {
+            question: "stomach ache",
+            options: ["Sign", "Symptom"],
+            answer: "Symptom"
+        },
+        {
+            question: "thirst",
+            options: ["Sign", "Symptom"],
+            answer: "Symptom"
+        },
+        {
+            question: "hunger",
+            options: ["Sign", "Symptom"],
+            answer: "Symptom"
+        },
+        {
+            question: "extreme weight loss",
+            options: ["Sign", "Symptom"],
+            answer: "Sign"
+        },
+        {
+            question: "shallow respirations",
+            options: ["Sign", "Symptom"],
+            answer: "Sign"
+        },
+        {
+            question: "dyspnea",
+            options: ["Sign", "Symptom"],
+            answer: "Symptom"
+        },
+        {
+            question: "pallor",
+            options: ["Sign", "Symptom"],
+            answer: "Sign"
+        },
+        {
+            question: "lacerations",
+            options: ["Sign", "Symptom"],
+            answer: "Sign"
+        },
+        {
+            question: "headache",
+            options: ["Sign", "Symptom"],
+            answer: "Symptom"
+        },
+        {
+            question: "OK,",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "are you?"
+        },
+        {
+            question: "What",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "happened to you?"
+        },
+        {
+            question: "Where does",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "it hurt?"
+        },
+        {
+            question: "What about",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "your shoulder?"
+        },
+        {
+            question: "Let's have a look — swollen",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "isn't it?"
+        },
+        {
+            question: "You've had an x-ray",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "haven't you?"
+        },
+        {
+            question: "Anything",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "broken?"
+        },
+        {
+            question: "You aren't on any other medication,",
+            options: ["it hurt?", "Mrs. Hales?", "are you?", "broken?", "happened to you?", "haven't you?", "your shoulder?", "isn't it?"],
+            answer: "Mrs. Hales?"
+        },
+        {
+            question: "Mrs. Ramone ______ to hospital for an operation.",
+            options: ["admitted", "was admitted"],
+            answer: "was admitted"
+        },
+        {
+            question: "She ______ food for eight hours.",
+            options: ["didn't give", "wasn't given"],
+            answer: "wasn't given"
+        },
+        {
+            question: "She ______ to theatre at sixteen hundred hours.",
+            options: ["brought", "was brought"],
+            answer: "was brought"
+        },
+        {
+            question: "She ______ for theatre.",
+            options: ["was prepared", "prepared"],
+            answer: "was prepared"
+        },
+        {
+            question: "The nurse ______ the area which was going to be cut.",
+            options: ["was shaved", "shaved"],
+            answer: "shaved"
+        },
+        {
+            question: "The area which was going to ______.",
+            options: ["cut", "be cut"],
+            answer: "be cut"
+        },
+        {
+            question: "Mrs. Ramone ______ a theatre gown.",
+            options: ["put on", "was put on"],
+            answer: "put on"
+        },
+        {
+            question: "Her dentures ______.",
+            options: ["removed", "were removed"],
+            answer: "were removed"
+        },
+        {
+            question: "______ kills bacteria and other germs.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "an antibiotic"
+        },
+        {
+            question: "______ protects you against infectious diseases.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "an inoculation"
+        },
+        {
+            question: "______ relieves pain.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "a painkiller"
+        },
+        {
+            question: "______ reduces swelling.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "an anti-inflammatory"
+        },
+        {
+            question: "______ encourages bowel movement.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "a laxative"
+        },
+        {
+            question: "______ provides a substance that the body lacks.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "a supplement"
+        },
+        {
+            question: "______ treats allergies.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "an antihistamine"
+        },
+        {
+            question: "______ increases activity in the body.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "a stimulant"
+        },
+        {
+            question: "______ reduces feelings of extreme sadness.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "an antidepressant"
+        },
+        {
+            question: "______ makes you relaxed and sleepy.",
+            options: ["a painkiller", "a sedative", "an anti-inflammatory", "an inoculation", "an antibiotic", "an antihistamine", "a stimulant", "an antidepressant", "a laxative", "a supplement"],
+            answer: "a sedative"
+        },
+        {
+            question: "posture",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "a way of standing or sitting"
+        },
+        {
+            question: "unemotional",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "not showing your feelings"
+        },
+        {
+            question: "hallucinations",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "occasions when you imagine you see things that are not really there"
+        },
+        {
+            question: "maniac",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "behaving in an abnormally excited way"
+        },
+        {
+            question: "paranoia",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "the false belief that somebody is trying to harm you, or that they are somebody very important"
+        },
+        {
+            question: "disoriented",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "not sure where you are"
+        },
+        {
+            question: "uncommunicative",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "not wanting to talk to people"
+        },
+        {
+            question: "delusions",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "strange and false ideas that somebody believes are true"
+        },
+        {
+            question: "irrational",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "not logical, not making sense"
+        },
+        {
+            question: "depression",
+            options: ["not sure where you are", "not wanting to talk to people", "not logical, not making sense", "behaving in an abnormally excited way", "not showing your feelings", "a way of standing or sitting", "feelings of extreme uncontrollable sadness", "strange and false ideas that somebody believes are true", "occasions when you imagine you see things that are not really there", "the false belief that somebody is trying to harm you, or that they are somebody very important"],
+            answer: "feelings of extreme uncontrollable sadness"
+        },
+        {
+            question: "Eye response: eyes opening ______ (with no command and no pain).",
+            options: ["appropriately", "bent", "coherently", "deeply", "incomprehensible", "random", "spontaneously", "verbal"],
+            answer: "spontaneously"
+        },
+        {
+            question: "Verbal response: inappropriate words (______ speech, but no conversational exchange).",
+            options: ["appropriately", "bent", "coherently", "deeply", "incomprehensible", "random", "spontaneously", "verbal"],
+            answer: "random"
+        },
+        {
+            question: "Verbal response: ______ sounds (moaning, but no words).",
+            options: ["appropriately", "bent", "coherently", "deeply", "incomprehensible", "random", "spontaneously", "verbal"],
+            answer: "incomprehensible"
+        },
+        {
+            question: "Motor response: flexion (arms ______ up to chin) to pain.",
+            options: ["appropriately", "bent", "coherently", "deeply", "incomprehensible", "random", "spontaneously", "verbal"],
+            answer: "bent"
+        },
+        {
+            question: "Verbal response: oriented (the patient responds ______ to simple questions).",
+            options: ["appropriately", "bent", "coherently", "deeply", "incomprehensible", "random", "spontaneously", "verbal"],
+            answer: "appropriately"
+        },
+        {
+            question: "Vitamin C is needed to help the ______ repair itself when it is cut or damaged.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "skin"
+        },
+        {
+            question: "The B-vitamins keep the ______ healthy and help reduce stress.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "nervous system"
+        },
+        {
+            question: "Vitamin A keeps the ______ healthy and is important for good vision.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "eyes"
+        },
+        {
+            question: "Vitamin D is needed for healthy bones and ______ because it helps the body absorb calcium.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "teeth"
+        },
+        {
+            question: "Our body makes Vitamin D when our ______ is exposed to sunlight.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "skin"
+        },
+        {
+            question: "Calcium is needed for children's ______ and teeth to grow.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "bones"
+        },
+        {
+            question: "Iron helps your ______ carry oxygen.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "blood"
+        },
+        {
+            question: "Zinc makes your ______ stronger so that you can fight colds and infections.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "immune system"
+        },
+        {
+            question: "Omega-3 is an essential fatty acid which helps your ______ function well.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "brain"
+        },
+        {
+            question: "Unsaturated fats are believed to protect the ______.",
+            options: ["teeth", "brain", "blood", "organs", "eyes", "muscles", "enzymes", "skin", "bones", "nervous system", "cells", "immune system", "cardiovascular system"],
+            answer: "cardiovascular system"
+        },
+        {
+            question: "Every time I look in a mirror I ______, but that just makes me eat more.",
+            options: ["addicted to", "bad for you", "cut down", "cut out", "skip meals", "feel depressed", "fills my stomach", "get cravings", "losing weight"],
+            answer: "feel depressed"
+        },
+        {
+            question: "I suppose I must be ______ fast foods.",
+            options: ["addicted to", "bad for you", "cut down", "cut out", "skip meals", "feel depressed", "fills my stomach", "get cravings", "losing weight"],
+            answer: "addicted to"
+        },
+        {
+            question: "Nothing ______ in the same way.",
+            options: ["addicted to", "bad for you", "cut down", "cut out", "skip meals", "feel depressed", "fills my stomach", "get cravings", "losing weight"],
+            answer: "fills my stomach"
+        },
+        {
+            question: "Sometimes I ______, but it doesn't work.",
+            options: ["addicted to", "bad for you", "cut down", "cut out", "skip meals", "feel depressed", "fills my stomach", "get cravings", "losing weight"],
+            answer: "skip meals"
+        },
+        {
+            question: "An ______ will kill microorganisms.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "antimicrobial agent"
+        },
+        {
+            question: "Use a sterile ______ to get a sample from the back of the throat.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "swab"
+        },
+        {
+            question: "Our bodies have ways to kill ______ such as viruses and bacteria.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "pathogens"
+        },
+        {
+            question: "The old, the young, and the very ill are most ______ to hospital infection.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "susceptible"
+        },
+        {
+            question: "Staphylococcus is ______ to most antibiotics.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "resistant"
+        },
+        {
+            question: "There is a risk of ______ from urine and blood.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "contamination"
+        },
+        {
+            question: "Wash floors and door handles with ______.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "disinfectant"
+        },
+        {
+            question: "A home doesn't have to be ______, but it does have to be clean.",
+            options: ["contamination", "antimicrobial agent", "pathogens", "swab", "disinfectant", "susceptible", "resistant", "spotless"],
+            answer: "spotless"
+        },
+        {
+            question: "What is MRSA?",
+            options: ["a virus", "a bacterium", "an antibiotic"],
+            answer: "a bacterium"
+        },
+        {
+            question: "How do you catch MRSA?",
+            options: ["from dirty plates", "poor hospital hygiene", "drinking bad water"],
+            answer: "poor hospital hygiene"
+        },
+        {
+            question: "Which is not associated with bacteria?",
+            options: ["wine making", "yoghurt", "common cold"],
+            answer: "common cold"
+        },
+        {
+            question: "Where do staph bacteria live?",
+            options: ["in noses", "in soil", "in toilets"],
+            answer: "in noses"
+        },
+        {
+            question: "Put the blood into ______.",
+            options: ["slide", "drop", "microscope", "vein", "test tube", "pipette", "syringe"],
+            answer: "test tube"
+        },
+        {
+            question: "Examine it under a ______.",
+            options: ["slide", "drop", "microscope", "vein", "test tube", "pipette", "syringe"],
+            answer: "microscope"
+        },
+        {
+            question: "The CBC also measures the amount of ______, a protein in the cells that carries oxygen.",
+            options: ["infection", "oxygen", "platelets", "red blood cells", "hemoglobin", "white blood cells", "clot"],
+            answer: "hemoglobin"
+        },
+        {
+            question: "The heart is an efficient ______ that can get blood to the furthest cell in your body within sixty seconds.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "pump"
+        },
+        {
+            question: "On its circular journey around the body, blood ______ the heart twice, once with oxygen and once without oxygen.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "leaves"
+        },
+        {
+            question: "Blood without oxygen comes into the right side of the heart. It ______ the right atrium.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "enters"
+        },
+        {
+            question: "Then the tricuspid valve ______ and the blood goes into the right ventricle.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "opens"
+        },
+        {
+            question: "The left ______ fills, the mitral valve opens and the blood goes into the left ventricle.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "atrium"
+        },
+        {
+            question: "The aortic valve opens and the blood leaves through the ______.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "aorta"
+        },
+        {
+            question: "When you listen to a heart ______ you hear ‘lub dub, lub dub’.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "beat"
+        },
+        {
+            question: "This is the sound of the valves ______.",
+            options: ["pump", "atrium", "leaves", "fills", "valve", "aorta", "enters", "opens", "artery", "closing", "flows", "beat"],
+            answer: "closing"
+        },
+        {
+            question: "a throbbing pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "comes and goes rhythmically"
+        },
+        {
+            question: "a sharp pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "is strong and sudden"
+        },
+        {
+            question: "a burning pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "feels like fire"
+        },
+        {
+            question: "a stabbing pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "feels like something sharp is stuck into you"
+        },
+        {
+            question: "a shooting pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "travels fast along part of your body"
+        },
+        {
+            question: "a dull ache",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "is steady and not too painful"
+        },
+        {
+            question: "a gnawing pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "feels like it is eating you"
+        },
+        {
+            question: "a cramping pain",
+            options: ["feels like it is eating you", "travels fast along part of your body", "is steady and not too painful", "feels like a muscle is being squeezed", "feels like something sharp is stuck into you", "comes and goes rhythmically", "feels like fire", "is strong and sudden"],
+            answer: "feels like a muscle is being squeezed"
+        },
+        {
+            question: "bring on",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "cause, induce"
+        },
+        {
+            question: "bring up",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "expectorate, vomit"
+        },
+        {
+            question: "carry on",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "continue"
+        },
+        {
+            question: "come on",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "commence, start"
+        },
+        {
+            question: "give up",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "stop"
+        },
+        {
+            question: "put on",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "gain"
+        },
+        {
+            question: "turn out",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "happen in the end"
+        },
+        {
+            question: "turn up",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "appear unexpectedly"
+        },
+        {
+            question: "cut down",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "lessen, reduce"
+        },
+        {
+            question: "carry out",
+            options: ["lessen, reduce", "happen in the end", "gain", "commence, start", "expectorate, vomit", "cause, induce", "continue", "stop", "appear unexpectedly", "to complete a task"],
+            answer: "to complete a task"
+        },
+        {
+            question: "terminal",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "(of an illness) that cannot be cured, and causes death"
+        },
+        {
+            question: "fatal",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "(of an accident or illness) that causes death"
+        },
+        {
+            question: "go downhill",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "to become more and more weak or ill"
+        },
+        {
+            question: "coma",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "an unconscious state that a person cannot wake from"
+        },
+        {
+            question: "life-support",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "the use of machines to keep a person alive"
+        },
+        {
+            question: "pass away",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "a polite word meaning ‘to die’"
+        },
+        {
+            question: "mortuary",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "a room in a hospital where dead bodies are taken and stored"
+        },
+        {
+            question: "post-mortem",
+            options: ["(of an accident or illness) that causes death", "to become more and more weak or ill", "an examination of a body to find out how the person died", "the use of machines to keep a person alive", "(of an illness) that cannot be cured, and causes death", "a room in a hospital where dead bodies are taken and stored", "an unconscious state that a person cannot wake from", "a polite word meaning ‘to die’"],
+            answer: "an examination of a body to find out how the person died"
+        },
+        {
+            question: "Brain activity ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "ceases"
+        },
+        {
+            question: "The skin ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "cools"
+        },
+        {
+            question: "The pulse ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "stops"
+        },
+        {
+            question: "The jaw relaxes and opens ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "slightly"
+        },
+        {
+            question: "______ stops.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "breathing"
+        },
+        {
+            question: "The heart stops ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "beating"
+        },
+        {
+            question: "The bowel and bladder ______ their contents.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "release"
+        },
+        {
+            question: "The limbs become ______.",
+            options: ["beating", "breathing", "slightly", "cools", "stops", "rigid", "release", "ceases", "open", "enlarge"],
+            answer: "rigid"
+        },
+        {
+            question: "Paragraph A",
+            options: ["Saying goodbye", "Using the senses", "A home from home", "Personal care", "Helping the family"],
+            answer: "A home from home"
+        },
+        {
+            question: "Paragraph B",
+            options: ["Saying goodbye", "Using the senses", "A home from home", "Personal care", "Helping the family"],
+            answer: "Helping the family"
+        },
+        {
+            question: "Paragraph C",
+            options: ["Saying goodbye", "Using the senses", "A home from home", "Personal care", "Helping the family"],
+            answer: "Personal care"
+        },
+        {
+            question: "Paragraph D",
+            options: ["Saying goodbye", "Using the senses", "A home from home", "Personal care", "Helping the family"],
+            answer: "Using the senses"
+        },
+        {
+            question: "Paragraph E",
+            options: ["Saying goodbye", "Using the senses", "A home from home", "Personal care", "Helping the family"],
+            answer: "Saying goodbye"
+        },
+        {
+            question: "a tool with a sharp blade for cutting",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "scalpel"
+        },
+        {
+            question: "a scissor-like tool for gripping tissue",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "forceps"
+        },
+        {
+            question: "tubes attached to a pump for removing blood or other fluids from the surgical site",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "suction"
+        },
+        {
+            question: "a device or artificial part that is inserted into the body, to replace or assist a defective part",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "an implant"
+        },
+        {
+            question: "stitches that are inserted to close a wound",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "sutures"
+        },
+        {
+            question: "sterile covers for the parts of the patient's body not involved in the operation",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "drapes"
+        },
+        {
+            question: "small pieces of wire that are pushed with a machine into each side of a wound to close it",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "staples"
+        },
+        {
+            question: "tools that hold organs out of the way to allow access to the surgical site",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "retractors"
+        },
+        {
+            question: "a loose sterile piece of clothing worn by people in the operating theatre",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "gown"
+        },
+        {
+            question: "a piece of material, such as cotton, that is used to absorb blood during surgery",
+            options: ["drapes", "scalpel", "forceps", "suction", "an implant", "sutures", "a swab", "gown", "retractors", "staples"],
+            answer: "a swab"
+        },
+        {
+            question: "treated by antibiotics",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "post-operative wound infection"
+        },
+        {
+            question: "(fever) a symptom of infection either at the surgical site, in the lungs or in the urinary tract",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "pyrexia"
+        },
+        {
+            question: "the standard treatment is by intramuscular opioid (usually morphine)",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "post-operative pain"
+        },
+        {
+            question: "after surgery patients tend to retain fluid, and urinary output is a measure of the performance of the liver and the kidneys",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "low urine output"
+        },
+        {
+            question: "a blood clot develops, usually in the lower leg, and can cause a fatal pulmonary embolism; heparin is commonly used as a prophylactic",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "deep-vein thrombosis"
+        },
+        {
+            question: "(collapsed lung) caused by blocked air passages; mechanical ventilation is provided",
+            options: ["atelectasis", "deep-vein thrombosis", "low urine output", "post-operative pain", "post-operative wound infection", "pyrexia"],
+            answer: "atelectasis"
+        },
+        {
+            question: "thoracocentesis, amniocentesis, arthrocentesis",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "making a puncture in order to drain off fluid or air"
+        },
+        {
+            question: "endoscopy, gastroscopy, colonoscopy",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "optical examination"
+        },
+        {
+            question: "hysterectomy, vasectomy, tonsillectomy",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "surgical removal"
+        },
+        {
+            question: "tracheostomy, colostomy, esophagostomy",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "making a passage from an organ to the skin"
+        },
+        {
+            question: "laparotomy, gastrotomy, nephrotomy",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "cutting into"
+        },
+        {
+            question: "dermatoplasty, tympanoplasty, abdominoplasty",
+            options: ["cutting into", "making a puncture in order to drain off fluid or air", "making a passage from an organ to the skin", "optical examination", "surgical removal", "surgically changing the shape"],
+            answer: "surgically changing the shape"
+        },
+        {
+            question: "forgetting names",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Thought"
+        },
+        {
+            question: "complete loss of memory",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Thought"
+        },
+        {
+            question: "inability to recognize people, objects or places",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Thought"
+        },
+        {
+            question: "repetition",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Thought"
+        },
+        {
+            question: "getting easily upset or aggressive",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Behaviour"
+        },
+        {
+            question: "loss of interest in other people",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Behaviour"
+        },
+        {
+            question: "unusual behaviour",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Behaviour"
+        },
+        {
+            question: "wandering",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Movement"
+        },
+        {
+            question: "shuffling gait",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Movement"
+        },
+        {
+            question: "confinement to bed or a wheelchair",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Movement"
+        },
+        {
+            question: "difficulty in swallowing",
+            options: ["Movement", "Thought", "Behaviour"],
+            answer: "Movement"
+        },
+        {
+            question: "The new hospital ______ in 2010.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "will open"
+        },
+        {
+            question: "I don't think you ______ tonight if you have a nap now.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "’ll sleep"
+        },
+        {
+            question: "______ go out tonight? Er … no, I think I'll stay at home.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "Shall I"
+        },
+        {
+            question: "You ______ to go home a week after your operation.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "’ll be able"
+        },
+        {
+            question: "I ______ chicken curry with rice, please.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "’ll have"
+        },
+        {
+            question: "I'm working tonight, so I ______ be tired tomorrow.",
+            options: ["’ll be able", "’ll have", "’ll probably", "’ll sleep", "Shall I", "will open"],
+            answer: "’ll probably"
+        },
+        {
+            question: "cannot leave her bed",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "bedridden"
+        },
+        {
+            question: "often wets himself",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "incontinent"
+        },
+        {
+            question: "breaks a bone easily",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "frail"
+        },
+        {
+            question: "can't hear very well",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "deaf"
+        },
+        {
+            question: "cannot move around freely",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "immobile"
+        },
+        {
+            question: "often can't remember things",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "forgetful"
+        },
+        {
+            question: "wears his pyjamas in the street",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "confused"
+        },
+        {
+            question: "can't see very well",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "shortsighted"
+        },
+        {
+            question: "likes to be free",
+            options: ["frail", "immobile", "bedridden", "confused", "independent", "forgetful", "incontinent", "shortsighted", "deaf"],
+            answer: "independent"
+        },
+        {
+            question: "The term consumer can best be described as",
+            options: ["a customer, client, patient", "both of the other options are correct", "a person who buys or uses a product or a service"],
+            answer: "both of the other options are correct"
+        },
+        {
+            question: "Mrs. Anderson is in failing health. She is 94, has cancer, and now has pneumonia. Failing health can best be described as",
+            options: ["needs food", "in deteriorating condition and may die", "needs exercise"],
+            answer: "in deteriorating condition and may die"
+        },
+        {
+            question: "My father faces the health challenge of diabetes. In this context, health challenge can best be described as",
+            options: ["He has a chronic illness that he must treat and be aware of as he goes about his life", "He is sick and should be in the hospital", "He is sick and should be in the hospital"],
+            answer: "He has a chronic illness that he must treat and be aware of as he goes about his life"
+        },
+        {
+            question: "The patient is very thin. She has not eaten a proper meal in a week. She is in poor health. Poor health is best described as",
+            options: ["improper nutrition and health care", "in the operations room", "stays in the hospital"],
+            answer: "improper nutrition and health care"
+        },
+        {
+            question: "The patient with diabetes says he is in good health. This means",
+            options: ["he feels well and his diabetes is under control", "he feels so bad", "he lost his memory"],
+            answer: "he feels well and his diabetes is under control"
+        },
+        {
+            question: "The word issues can best be described as meaning",
+            options: ["taking", "the main topics, results, or points of interest in a subject", "giving"],
+            answer: "the main topics, results, or points of interest in a subject"
+        },
+        {
+            question: "Prevention can best be described as",
+            options: ["gathering knowledge about a subject", "getting information", "taking positive action to avoid a terrible illness or situation from occurring"],
+            answer: "taking positive action to avoid a terrible illness or situation from occurring"
+        },
+        {
+            question: "Health can best be described as",
+            options: ["spiritual well-being", "physical, spiritual, and mental well-being", "physical well-being"],
+            answer: "physical, spiritual, and mental well-being"
+        },
+        {
+            question: "The word issues can best be described as meaning",
+            options: ["the main topics, results, or points of interest in a subject", "taking", "giving"],
+            answer: "the main topics, results, or points of interest in a subject"
+        }
+        ],
+        tf: [
+        {
+            question: "There are 1.5 million sufferers of schizophrenia.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "A psychotic episode is a symptom of schizophrenia.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "People with schizophrenia are usually not violent and dangerous.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Suicide is not connected with schizophrenia.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "We understand what causes schizophrenia.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "a fractured skull",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "a broken arm",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "chest injuries",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "a broken leg",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "internal injuries",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Blood from a cut artery drips out.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Blood pattern analysis looks at the shape of drops of blood.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Luminol tells you the blood type.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Male blood is different from female blood.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Graham Backhouse's neighbour shot himself.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "the shoulder blades",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the sacrum",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the back of the knees",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the elbows",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the chest",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "the belly",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "the heels",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the thighs",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "the buttocks",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the outer ankles",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "the neck",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "the hands",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Patients at risk of getting pressure sores have a high score on the Norton Scale.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "All patients in hospital are at risk of getting pressure sores.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Patients who are incontinent of both urine and faeces are at high risk.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "The first sign of a pressure area is a small red area or an abrasion over a bony surface.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Fat people are not at risk because they have ‘protective padding’.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Pressure areas can be prevented by keeping the skin clean and dry and by encouraging the patient to move and change his position, or by turning unconscious or paralysed patients every 2 hours.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Ring pads, cushions and pillows can be used to keep the affected area off the surface of the bed.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Ripple mattresses are connected to a motor which circulates air inside the mattress and increases the blood circulation.",
+            options: ["True", "False"],
+            answer: "True"
+        }
+        ]
     }
 };
 
@@ -19121,6 +20607,10 @@ const questionSections = {
         { key: "chapter-1-concepts-of-culture-education-and-sport", name: "الفصل الأول - مفاهيم الثقافة والتربية والرياضة", mcq: [28, 58], tf: [15, 46] },
         { key: "chapter-2-sports-organizations-institutions-and-policy", name: "الفصل الثاني - المنظمات والمؤسسات والسياسة الرياضية", mcq: [58, 113], tf: [46, 65] },
         { key: "chapter-3-health-and-sport", name: "الفصل الثالث - الصحة والرياضة", mcq: [113, 139], tf: [65, 94] }
+    ],
+    englishForNursing: [
+        { key: "book", name: "Book Questions", mcq: [0, 252], tf: [0, 35] },
+        { key: "midterm", name: "Midterm 2026", mcq: [252, 261], tf: [35, 35] }
     ]
 };
 
