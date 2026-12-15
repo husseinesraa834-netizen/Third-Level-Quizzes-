@@ -17449,6 +17449,756 @@ const questionBank = {
             question: "Common internally caused sources of distress include fears:",
             options: ["Repetitive thought patterns", "Worrying about future events", "Unrealistic perfectionist expectations", "All of the above"],
             answer: "All of the above"
+        },
+        {
+            question: "Stress management is best defined as:",
+            options: ["Avoiding all responsibilities at work", "Removing all stressors from a person's life", "The use of behavioral strategies to reduce stress and improve coping skills", "Prescribing benzodiazepines for every stressed patient"],
+            answer: "The use of behavioral strategies to reduce stress and improve coping skills"
+        },
+        {
+            question: "Which statement best differentiates stress from burnout?",
+            options: ["Stress is characterized by over-engagement; burnout by disengagement", "Both are characterized by over-engagement", "Stress is characterized by disengagement; burnout by over-engagement", "Burnout is simply having one bad day at work"],
+            answer: "Stress is characterized by over-engagement; burnout by disengagement"
+        },
+        {
+            question: "In progressive muscle relaxation, the standard pattern is to:",
+            options: ["Relax only the muscles of the face and neck", "Begin with the head and work down to the feet", "Tense all muscle groups at the same time", "Begin with the feet and work up the body, tensing each group for a count of 10 then releasing"],
+            answer: "Begin with the feet and work up the body, tensing each group for a count of 10 then releasing"
+        },
+        {
+            question: "The term “burnout” was first coined in 1974 by:",
+            options: ["Herbert Freudenberger", "Hans Selye", "Sigmund Freud", "Harry Stack Sullivan"],
+            answer: "Herbert Freudenberger"
+        },
+        {
+            question: "Individuals are disturbed not by things but by the views they take of them. This statement describes which factor predisposing a person to stress?",
+            options: ["Routine hassles", "Social support", "Nature of the stressor", "Individual perception"],
+            answer: "Individual perception"
+        },
+        {
+            question: "Which is a characteristic of positive stress?",
+            options: ["It is usually long-term", "It is perceived as within one's coping abilities", "It decreases performance", "It is perceived as outside one's coping abilities"],
+            answer: "It is perceived as within one's coping abilities"
+        },
+        {
+            question: "Raising the temperature of a finger to relieve migraine headaches is an example of:",
+            options: ["Therapeutic touch", "Hydrotherapy", "EMG biofeedback", "Thermal biofeedback"],
+            answer: "Thermal biofeedback"
+        },
+        {
+            question: "A normal physiological and psychological response to situations that threaten or challenge the individual and require some kind of adjustment is called:",
+            options: ["Stressor", "Conflict", "Stress", "Frustration"],
+            answer: "Stress"
+        },
+        {
+            question: "To achieve the benefits of aerobic exercise for stress, it should be performed:",
+            options: ["Only during a stressful episode", "Once a month for 2 hours", "Daily for 5 minutes", "At least 30 minutes, three times per week"],
+            answer: "At least 30 minutes, three times per week"
+        },
+        {
+            question: "A student who failed an exam says: “At least I now know which topics I need to study.” Which cognitive strategy is the student using?",
+            options: ["Meditation", "Reframing", "Thought stopping", "Visualization"],
+            answer: "Reframing"
+        },
+        {
+            question: "Which statement about ego defense mechanisms is correct?",
+            options: ["They are used only by psychiatric patients", "They always improve personal relationships", "They are the first line of psychic defense and are successful with mild to moderate anxiety", "They operate mainly on the conscious level"],
+            answer: "They are the first line of psychic defense and are successful with mild to moderate anxiety"
+        },
+        {
+            question: "The main purpose of keeping a stress awareness log is to:",
+            options: ["Record medications taken for stress", "Measure blood pressure and heart rate", "Replace negative thoughts with positive ones", "Identify stressors so they can be omitted, avoided or accepted"],
+            answer: "Identify stressors so they can be omitted, avoided or accepted"
+        },
+        {
+            question: "A student before an exam is alert, sees and hears more than usual, and studies productively. This reflects which level of anxiety?",
+            options: ["Mild anxiety", "Moderate anxiety", "Severe anxiety", "Panic"],
+            answer: "Mild anxiety"
+        },
+        {
+            question: "A nurse who is already overloaded learns to refuse additional responsibilities when she is close to her limits. Which strategy is she using?",
+            options: ["Hydrotherapy", "Controlling the environment", "Being assertive", "Avoiding stressful people"],
+            answer: "Being assertive"
+        },
+        {
+            question: "The three main dimensions of burnout are:",
+            options: ["Anxiety, depression and insomnia", "Fear, guilt and anger", "Over-engagement, urgency and hyperactivity", "Exhaustion, cynicism and reduced professional ability"],
+            answer: "Exhaustion, cynicism and reduced professional ability"
+        },
+        {
+            question: "The difference between stress and a stressor is that a stressor is:",
+            options: ["The physiological response to a threat", "A coping strategy used to reduce stress", "The feeling a person has when under pressure", "The agent or stimulus that causes stress"],
+            answer: "The agent or stimulus that causes stress"
+        },
+        {
+            question: "Which statement correctly distinguishes fear from anxiety?",
+            options: ["Fear is a reaction to a specific objective danger at the conscious level; anxiety is a response to an internal danger at the unconscious level", "Fear is a response to internal danger; anxiety is a response to external danger", "Both are experienced only at the unconscious level", "Fear attacks the central core of the personality more deeply than anxiety"],
+            answer: "Fear is a reaction to a specific objective danger at the conscious level; anxiety is a response to an internal danger at the unconscious level"
+        },
+        {
+            question: "Which of the following is a major cause of burnout among nurses?",
+            options: ["Strong support from the nurse manager", "Working short, flexible shifts", "Daily exposure to sick and dying patients with little time to grieve", "Having clear role expectations"],
+            answer: "Daily exposure to sick and dying patients with little time to grieve"
+        },
+        {
+            question: "The nurse asks an anxious client to imagine a remembered peaceful beach, to “see” the cliffs and sand and “hear” the waves on the rocks. Which mind-body strategy is the nurse using?",
+            options: ["Music therapy", "Biofeedback training", "Meditation", "Visualization"],
+            answer: "Visualization"
+        },
+        {
+            question: "Which of the following is a behavioral effect of stress?",
+            options: ["Cold hands", "Poor concentration", "Social withdrawal", "Muscle tension"],
+            answer: "Social withdrawal"
+        },
+        {
+            question: "A patient focuses on one specific detail, cannot think about anything else, all behavior is aimed at relieving anxiety, and much direction is needed to shift focus. The level of anxiety is:",
+            options: ["Moderate", "Severe", "Mild", "Panic"],
+            answer: "Severe"
+        },
+        {
+            question: "Rapid growth of adolescence, menopause, illness and sleep disturbances are examples of which source of stress?",
+            options: ["Social", "Environmental", "Physiological", "Thoughts"],
+            answer: "Physiological"
+        },
+        {
+            question: "Concentrating on an unwanted thought for a short time, then suddenly stopping and emptying the mind, describes:",
+            options: ["Biofeedback training", "Progressive muscle relaxation", "Reframing", "Thought stopping"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "The statement “People are disturbed not by things, but by the views they take of them” best illustrates which factor predisposing to stress?",
+            options: ["Social support", "Duration of the stressor", "Individual perception of the stressor", "Nature of the stressor"],
+            answer: "Individual perception of the stressor"
+        },
+        {
+            question: "A nurse working repeated 12-hour shifts feels drained, numb and indifferent to her patients. Which plan is most likely to help her recover from burnout?",
+            options: ["A single one-week vacation, then returning to the same routine", "Accepting extra overtime to keep busy", "Denying that anything is wrong", "Regularly scheduled breaks, daily self-care (sleep, diet, exercise) and seeking peer support or supervision"],
+            answer: "Regularly scheduled breaks, daily self-care (sleep, diet, exercise) and seeking peer support or supervision"
+        },
+        {
+            question: "Which of the following is an example of a positive stressor?",
+            options: ["Death of a loved one", "Divorce", "Academic failure", "Starting a new job"],
+            answer: "Starting a new job"
+        },
+        {
+            question: "Anxiety is a feeling of apprehension, uneasiness or dread resulting from a real or perceived threat whose actual source is:",
+            options: ["Always a physical illness", "Unknown or unrecognized", "A specific, clearly recognized external object", "Shared and recognized by others"],
+            answer: "Unknown or unrecognized"
+        },
+        {
+            question: "A client is helped to see “the glass as half full rather than half empty” and to ask what she learned from a stressful situation. This cognitive strategy is:",
+            options: ["Thought stopping", "Reframing", "Stress awareness log", "Visualization"],
+            answer: "Reframing"
+        },
+        {
+            question: "Which of the following is NOT measured during biofeedback training?",
+            options: ["Muscle tension", "Blood glucose", "Brain waves", "Skin temperature"],
+            answer: "Blood glucose"
+        },
+        {
+            question: "A nurse is offered a promotion with a large pay increase but must move to a city she dislikes. This is an example of:",
+            options: ["Frustration", "Avoidance-avoidance conflict", "Approach-avoidance conflict", "Double approach conflict"],
+            answer: "Approach-avoidance conflict"
+        },
+        {
+            question: "A family loses their home in a flood. What type of crisis is this?",
+            options: ["Developmental crisis", "Adventitious crisis", "Maturational crisis", "Situational crisis"],
+            answer: "Adventitious crisis"
+        },
+        {
+            question: "A patient who was just told she has advanced cancer says: “There must be a mistake in the lab results.” The nurse recognizes this as:",
+            options: ["Denial", "Compensation", "Intellectualization", "Suppression"],
+            answer: "Denial"
+        },
+        {
+            question: "A person with strong aggressive feelings becomes a successful boxer. Which defense mechanism, considered the most mature and healthy, is being used?",
+            options: ["Projection", "Undoing", "Sublimation", "Displacement"],
+            answer: "Sublimation"
+        },
+        {
+            question: "A student who failed an exam says: “The questions were unfair, and nobody could have passed anyway.” This is an example of:",
+            options: ["Reaction formation", "Repression", "Identification", "Rationalization"],
+            answer: "Rationalization"
+        },
+        {
+            question: "A student who feels stressed about an upcoming exam makes a study schedule and joins a study group. Which coping strategy is this?",
+            options: ["Avoidant coping", "Problem-focused coping", "Defense-oriented coping", "emotion-focused coping"],
+            answer: "Problem-focused coping"
+        },
+        {
+            question: "After being criticized by his manager, a nurse comes home and shouts at his children. Which defense mechanism is he using?",
+            options: ["Regression", "Sublimation", "Displacement", "Projection"],
+            answer: "Displacement"
+        },
+        {
+            question: "During crisis intervention, what is the nurse's first priority?",
+            options: ["Referring the client for long-term psychotherapy", "Teaching long-term stress management techniques", "Assessing the client's safety, including suicide and violence risk", "Exploring childhood experiences linked to the crisis"],
+            answer: "Assessing the client's safety, including suicide and violence risk"
+        },
+        {
+            question: "What is the usual duration of an acute crisis?",
+            options: ["1-2 weeks", "4-6 weeks", "3-6 months", "24-48 hours"],
+            answer: "4-6 weeks"
+        },
+        {
+            question: "Which of the following is an example of emotion-focused coping?",
+            options: ["Asking a supervisor to clarify job duties", "Seeking information about a new diagnosis", "Making a list of possible solutions to a problem", "Practicing relaxation techniques after receiving bad news"],
+            answer: "Practicing relaxation techniques after receiving bad news"
+        },
+        {
+            question: "Which statement about ego defense mechanisms is correct?",
+            options: ["They are always pathological and should be stopped", "They operate mainly at an unconscious level to protect the ego from anxiety", "They directly solve the source of stress", "They are used only by people with psychiatric disorders"],
+            answer: "They operate mainly at an unconscious level to protect the ego from anxiety"
+        },
+        {
+            question: "Death of spouse, divorce, job or academic failure are examples of:",
+            options: ["Coping", "Maturational crisis", "Situational crisis", "Adventitious crises"],
+            answer: "Situational crisis"
+        },
+        {
+            question: "A diffuse, vague feelings of fear and apprehension is considered:",
+            options: ["Conflict", "Stress", "Anxiety", "Fear"],
+            answer: "Anxiety"
+        },
+        {
+            question: "It involve concentration on unwanted thoughts, stopping and emptying ones mind, and after a short time, suddenly...",
+            options: ["Meditation", "Reframing", "Thought stopping", "Stress awareness log"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "One common use of imagery in relaxation is to imagine a scene, place or event that you remember as safe, peaceful, restful, beautiful and happy:",
+            options: ["Breathing exercises", "Yoga", "Meditation", "Visualization"],
+            answer: "Visualization"
+        },
+        {
+            question: "The person focuses only on immediate concerns in which anxiety level:",
+            options: ["Panic anxiety", "Mild anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Moderate anxiety"
+        },
+        {
+            question: "The person focuses only on immediate concerns in which anxiety level:",
+            options: ["Mild anxiety", "Panic anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Moderate anxiety"
+        },
+        {
+            question: "Cognitive strategies for stress management include:",
+            options: ["Meditation", "Thought stopping", "Stress awareness log", "Taking vacations"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person and brings about the stress reaction is a:",
+            options: ["Burnout", "Stressors", "Stress", "Anxiety"],
+            answer: "Stressors"
+        },
+        {
+            question: "_____ is the use of instrumentation to become aware of processes in your body that you usually do not notice and to help bring them under voluntary control:",
+            options: ["Meditation", "Energy therapy", "Visualization", "Biofeedback training"],
+            answer: "Biofeedback training"
+        },
+        {
+            question: "_____ is a normal physiological and psychological response to situations that threaten:",
+            options: ["Stress", "Exhaustion", "Stressors", "Anxiety"],
+            answer: "Stress"
+        },
+        {
+            question: "Is associated with awe & terror, Complete loss of control, inability to communicate or function:",
+            options: ["Mild anxiety", "Panic anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Panic anxiety"
+        },
+        {
+            question: "It help people to identify how particular stressful events result in particular physical and emotional symptoms:",
+            options: ["Reframing", "Meditation", "Thought stopping", "Stress awareness log"],
+            answer: "Stress awareness log"
+        },
+        {
+            question: "It provides the energy needed to carry out the tasks involved in living:",
+            options: ["Normal anxiety", "Stress", "Abnormal anxiety", "Fear"],
+            answer: "Normal anxiety"
+        },
+        {
+            question: "Behavior strategies for stress management include:",
+            options: ["Thought stopping", "Meditation", "Stress awareness log", "Taking vacations"],
+            answer: "Taking vacations"
+        },
+        {
+            question: "Use of strategies to reduce stress and improve coping skills is:",
+            options: ["Stress appraisal", "Stress reaction", "Stress coping", "Stress management"],
+            answer: "Stress management"
+        },
+        {
+            question: "_____ is a normal physiological and psychological response to situations that threaten:",
+            options: ["Exhaustion", "Stress", "Crisis", "Stressors"],
+            answer: "Stress"
+        },
+        {
+            question: "Burnout is a reaction to prolonged or chronic job stress and is characterized by three main dimensions:",
+            options: ["Resistance, exhaustion and feedback", "Alarm, resistance and exhaustion", "Exhaustion, cynicism and reduced professional ability", "Alarm, exhaustion and cynicism"],
+            answer: "Exhaustion, cynicism and reduced professional ability"
+        },
+        {
+            question: "_____ is the inability to realistically assess stressors and use available resources to cope with your stress:",
+            options: ["Ineffective coping", "Anxiety", "Effective coping", "Stress"],
+            answer: "Ineffective coping"
+        },
+        {
+            question: "It is a relaxation process that makes you consciously relax your body and focus your mind on one specific thought for an extended period of time:",
+            options: ["Yoga", "Meditation", "Breathing exercises", "Visualization"],
+            answer: "Meditation"
+        },
+        {
+            question: "Is a short term strategic therapy with action-oriented interventions that focus on solving the immediate problem:",
+            options: ["Crisis intervention", "Anxiety", "Stress", "Shock"],
+            answer: "Crisis intervention"
+        },
+        {
+            question: "It is a relaxation process that makes you consciously relax your body and focus your mind on one specific thought for an extended period of time:",
+            options: ["Meditation", "Yoga", "Breathing exercises", "Visualization"],
+            answer: "Meditation"
+        },
+        {
+            question: "Physical symptoms of stress include:",
+            options: ["Social withdrawal", "Breathing changing", "Appetite varies", "Serious appearance"],
+            answer: "Breathing changing"
+        },
+        {
+            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances considered as:",
+            options: ["Physiologic stressors", "Personal stressors", "Environmental stressors", "Social stressors"],
+            answer: "Physiologic stressors"
+        },
+        {
+            question: "Marked by a severe reduction in the perceptual field, the person focuses on a specific detail & doesn't think about anything else:",
+            options: ["Mild anxiety", "Panic anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Severe anxiety"
+        },
+        {
+            question: "Associated with: The person sees, hears & grasps more than before, Motivates learning & produces growth & creativity:",
+            options: ["Mild anxiety", "Panic anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Mild anxiety"
+        },
+        {
+            question: "Emotional and mental symptoms of stress include:",
+            options: ["Breathing changing", "Social withdrawal", "Nightmares", "Serious appearance"],
+            answer: "Nightmares"
+        },
+        {
+            question: "Crying, sleeping, eating, and laughing are considered as:",
+            options: ["Coping mechanisms", "Ineffective coping", "Stress management", "Defense mechanism"],
+            answer: "Coping mechanisms"
+        },
+        {
+            question: "Disagreements, demands for your time and attention, loss of a loved one, divorce considered as:",
+            options: ["Personal stressors", "Physiologic stressors", "Environmental stressors", "Social stressors"],
+            answer: "Social stressors"
+        },
+        {
+            question: "_____ is reaction to specific danger, objective threats (external danger) which the person and other recognize:",
+            options: ["Anxiety", "Coping", "Fear", "Stress"],
+            answer: "Fear"
+        },
+        {
+            question: "Cognitive strategies for stress management include:",
+            options: ["Taking vacations", "Meditation", "Thought stopping", "Stress awareness log"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "Demands to adjust as weather, noise, crowding considered as:",
+            options: ["Environmental stressors", "Personal stressors", "Social stressors", "Physiologic stressors"],
+            answer: "Environmental stressors"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person and brings about the stress reaction is a:",
+            options: ["Burnout", "Stressors", "Anxiety", "Stress"],
+            answer: "Stressors"
+        },
+        {
+            question: "A good way to prevent stress is:",
+            options: ["Increase anxiety sources", "Getting enough sleep and a proper diet", "Sleeping for long hours", "Drinking beverages high in caffeine"],
+            answer: "Getting enough sleep and a proper diet"
+        },
+        {
+            question: "The following are the characteristics of Positive Stress:",
+            options: ["It causes anxiety", "It feels unpleasant", "It improves performance", "Prevents growth and development"],
+            answer: "It improves performance"
+        },
+        {
+            question: "______ is a normal physiological and psychological response to situations that threaten:",
+            options: ["Stress", "Stressors", "Anxiety", "Exhaustion"],
+            answer: "Stress"
+        },
+        {
+            question: "Use of behavioral strategies to reduce stress and improve coping skills is:",
+            options: ["Stress appraisal", "Stress management", "Stress coping", "Stress reaction"],
+            answer: "Stress management"
+        },
+        {
+            question: "Demands to adjust such as weather, noise, and crowding are considered:",
+            options: ["Environmental stressors", "Physiologic stressors", "Social stressors", "Personal stressors"],
+            answer: "Environmental stressors"
+        },
+        {
+            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances are considered:",
+            options: ["Environmental stressors", "Personal stressors", "Social stressors", "Physiologic stressors"],
+            answer: "Physiologic stressors"
+        },
+        {
+            question: "Cognitive strategies for stress management include:",
+            options: ["Thought stopping", "Taking vacations", "Stress awareness log", "Meditation"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "Mind-body based strategies for stress management include:",
+            options: ["Thought stopping", "Stress awareness log", "Meditation", "Taking vacations"],
+            answer: "Meditation"
+        },
+        {
+            question: "A good way to prevent stress is:",
+            options: ["Getting enough sleep and a proper diet", "Sleeping for long hours", "Drinking beverages high in caffeine", "Increasing anxiety sources"],
+            answer: "Getting enough sleep and a proper diet"
+        },
+        {
+            question: "Risk factors of burnout include:",
+            options: ["Self-criticism, idealism, work and life imbalance", "Decreases duties", "Improve self-wellbeing", "Decrease exhaustion"],
+            answer: "Self-criticism, idealism, work and life imbalance"
+        },
+        {
+            question: "Effects of burnout include:",
+            options: ["Easily agitated, increased irritability, insensitivity", "Increase productivity", "High self-esteem", "Positive coping strategies"],
+            answer: "Easily agitated, increased irritability, insensitivity"
+        },
+        {
+            question: "Negative effects of higher levels of anxiety include:",
+            options: ["Negative coping mechanisms", "Low anxiety levels", "Positive coping mechanisms", "Job satisfaction"],
+            answer: "Negative coping mechanisms"
+        },
+        {
+            question: "Death of spouse, divorce, job or academic failure are considered:",
+            options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "Stress management"],
+            answer: "Situational crisis"
+        },
+        {
+            question: "Anxiety is a:",
+            options: ["Normal physiological response to situations", "Events that produce physical and psychological demands on a person", "Feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat", "Reaction to specific danger, objective threats"],
+            answer: "Feeling of apprehension, uneasiness, or dread resulting from a real or perceived threat"
+        },
+        {
+            question: "A relaxation process that makes you consciously relax your body and focus your mind on one specific thought for an extended period of time is called:",
+            options: ["Visualization", "Meditation", "Biofeedback", "Breathing exercise"],
+            answer: "Meditation"
+        },
+        {
+            question: "Panic anxiety is associated with:",
+            options: ["Complete loss of control, inability to communicate or function", "Person focuses on a specific detail", "The person sees, hears and grasps more than before", "Motivates learning and produces growth and creativity"],
+            answer: "Complete loss of control, inability to communicate or function"
+        },
+        {
+            question: "Associated with: The person sees, hears and grasps more than before, motivates learning and produces growth and creativity:",
+            options: ["Mild anxiety", "Moderate anxiety", "Severe anxiety", "Panic anxiety"],
+            answer: "Mild anxiety"
+        },
+        {
+            question: "Cognitive strategy of managing stress that involves concentrating on unwanted thoughts, then suddenly stopping and emptying one's mind:",
+            options: ["Visualization", "Thought stopping", "Stress awareness log", "Meditation"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "Which factors improve coping?",
+            options: ["Social support", "Optimism", "Perceived control", "All of the above"],
+            answer: "All of the above"
+        },
+        {
+            question: "Crying, sleeping, eating, and laughing are considered as:",
+            options: ["Coping mechanisms", "Stressors", "Developmental crisis", "Ineffective coping"],
+            answer: "Coping mechanisms"
+        },
+        {
+            question: "Getting married, becoming a parent or grandparent, and retiring are considered as:",
+            options: ["Situational crisis", "Disasters crisis", "Maturational crisis", "Stress management"],
+            answer: "Maturational crisis"
+        },
+        {
+            question: "Terrorism, natural disasters, fire, war, and bombings are considered as:",
+            options: ["Situational crisis", "Maturational crisis", "Disasters crisis", "Stress management"],
+            answer: "Disasters crisis"
+        },
+        {
+            question: "The client is pacing and his response is vague and not focused on the question. Client's level of anxiety is:",
+            options: ["Mild", "Moderate", "Severe", "Panic"],
+            answer: "Severe"
+        },
+        {
+            question: "Repression is best defined as:",
+            options: ["Conscious avoidance of unpleasant thoughts", "Voluntary forgetting of anxiety-producing events", "Involuntary storage of unacceptable ideas in the unconscious", "Replacement of one goal with another"],
+            answer: "Involuntary storage of unacceptable ideas in the unconscious"
+        },
+        {
+            question: "A student who fails an exam and says, “The questions were unfair anyway” is using which defense mechanism?",
+            options: ["Rationalization", "Denial", "Projection", "Displacement"],
+            answer: "Rationalization"
+        },
+        {
+            question: "Transferring anger from a supervisor to a family member represents:",
+            options: ["Projection", "Displacement", "Compensation", "Sublimation"],
+            answer: "Displacement"
+        },
+        {
+            question: "Channeling aggressive impulses into sports activities is an example of:",
+            options: ["Reaction formation", "Sublimation", "Regression", "Symbolization"],
+            answer: "Sublimation"
+        },
+        {
+            question: "A toilet-trained child who becomes incontinent during parental hospitalization demonstrates:",
+            options: ["Projection", "Conversion", "Regression", "Suppression"],
+            answer: "Regression"
+        },
+        {
+            question: "Assigning one's own unacceptable feelings to others is known as:",
+            options: ["Displacement", "Projection", "Identification", "Compensation"],
+            answer: "Projection"
+        },
+        {
+            question: "A person with poor academic ability excelling in sports to maintain self-esteem is using:",
+            options: ["Compensation", "Rationalization", "Identification", "Substitution"],
+            answer: "Compensation"
+        },
+        {
+            question: "Replacing an unattainable goal with a more acceptable one is called:",
+            options: ["Sublimation", "Substitution", "Suppression", "Conversion"],
+            answer: "Substitution"
+        },
+        {
+            question: "Which of the following relaxation techniques involves tensing and releasing muscles systematically?",
+            options: ["Meditation", "Deep breathing", "Progressive muscle relaxation", "Guided imagery"],
+            answer: "Progressive muscle relaxation"
+        },
+        {
+            question: "Which of the following is an example of time management to reduce stress?",
+            options: ["Taking on more tasks than you can handle", "Ignoring deadlines and commitments", "Delaying tasks until the last minute", "Prioritizing tasks and creating a schedule"],
+            answer: "Prioritizing tasks and creating a schedule"
+        },
+        {
+            question: "What is the role of social support in managing stress?",
+            options: ["Avoiding discussions about stress", "Sharing concerns and receiving emotional help", "Isolating oneself from others", "Ignoring advice from others"],
+            answer: "Sharing concerns and receiving emotional help"
+        },
+        {
+            question: "Chronic stress can contribute to all of the following EXCEPT:",
+            options: ["Improved immune response", "Depression", "Heart disease", "Digestive problems"],
+            answer: "Improved immune response"
+        },
+        {
+            question: "Which of the following is an effective stress management technique?",
+            options: ["Substance abuse", "Avoiding responsibilities", "Overeating", "Regular exercise"],
+            answer: "Regular exercise"
+        },
+        {
+            question: "Deep breathing exercises help reduce stress by:",
+            options: ["Increasing heart rate", "Suppressing emotions", "Activating the body's relaxation response", "Decreasing oxygen levels in the body"],
+            answer: "Activating the body's relaxation response"
+        },
+        {
+            question: "Which of the following statements about coping is true?",
+            options: ["Coping is only necessary for severe stress", "Coping strategies can vary depending on the situation and individual preferences", "Everyone uses the same coping strategies effectively", "Avoiding stress is the best way to cope"],
+            answer: "Coping strategies can vary depending on the situation and individual preferences"
+        },
+        {
+            question: "Avoiding caffeine and alcohol can help manage stress by:",
+            options: ["Reducing the body's natural stress response", "Enhancing relaxation and promoting better sleep", "Increasing blood pressure", "Suppressing appetite"],
+            answer: "Enhancing relaxation and promoting better sleep"
+        },
+        {
+            question: "Stress management is:",
+            options: ["Learning techniques to cope with and reduce stress", "Ignoring stress and focusing on work", "Avoiding all stressful situations", "Eliminating emotions altogether"],
+            answer: "Learning techniques to cope with and reduce stress"
+        },
+        {
+            question: "Which type of stressor is considered the most difficult to cope with?",
+            options: ["Physical stressors", "Anticipated stressors", "Chronic stressors", "Mild stressor"],
+            answer: "Chronic stressors"
+        },
+        {
+            question: "What is a key characteristic of healthy coping mechanisms?",
+            options: ["They provide immediate relief with no long-term benefits", "They involve avoidance of the stressor entirely", "They increase stress levels temporarily to build tolerance", "They help an individual effectively manage stress and adapt positively"],
+            answer: "They help an individual effectively manage stress and adapt positively"
+        },
+        {
+            question: "A common physical symptom of stress:",
+            options: ["Muscle tension", "Improved sleep quality", "Increased energy levels", "Decreased heart rate"],
+            answer: "Muscle tension"
+        },
+        {
+            question: "The primary goal of stress management techniques:",
+            options: ["To prevent exposure to stressors entirely", "To reduce the impact of stressors on well-being", "To eliminate all stress", "To suppress emotional responses"],
+            answer: "To reduce the impact of stressors on well-being"
+        },
+        {
+            question: "Which of the following is an example of adaptive coping?",
+            options: ["Overworking to avoid thinking about the problem", "Diary writing to express emotions and gain clarity", "Turning to unhealthy habits like smoking or drinking", "Ignoring the issue and hoping it goes away"],
+            answer: "Diary writing to express emotions and gain clarity"
+        },
+        {
+            question: "Which of the following is a cognitive approach to managing stress?",
+            options: ["Maintaining a healthy diet", "Changing negative thought patterns to positive ones", "Engaging in regular exercise", "Deep breathing exercises"],
+            answer: "Changing negative thought patterns to positive ones"
+        },
+        {
+            question: "Risk factors of burnout include:",
+            options: ["Decrease exhaustion", "Improve self wellbeing", "Decreases duties", "Self-criticism, idealism, work and life imbalance"],
+            answer: "Self-criticism, idealism, work and life imbalance"
+        },
+        {
+            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances considered as:",
+            options: ["Physiologic stressors", "Personal stressors", "Environmental stressors", "Social stressors"],
+            answer: "Physiologic stressors"
+        },
+        {
+            question: "Use of behavioral strategies to reduce stress and improve coping skills is:",
+            options: ["Stress coping", "Stress appraisal", "Stress reaction", "Stress management"],
+            answer: "Stress management"
+        },
+        {
+            question: "Effect of burnout include:",
+            options: ["Easily agitated, increased irritability, insensitivity", "High self esteem", "Increase productivity", "Positive coping strategies"],
+            answer: "Easily agitated, increased irritability, insensitivity"
+        },
+        {
+            question: "Demands to adjust as weather, noise, crowding considered as:",
+            options: ["Social stressors", "Environmental stressors", "Personal stressors", "Physiologic stressors"],
+            answer: "Environmental stressors"
+        },
+        {
+            question: "Mind-body based strategies for stress management include:",
+            options: ["Stress awareness log", "Meditation", "Taking vacations", "Thought stopping"],
+            answer: "Meditation"
+        },
+        {
+            question: "_____ is a normal physiological and psychological response to situations that threaten:",
+            options: ["Anxiety", "Stress", "Exhaustion", "Stressors"],
+            answer: "Stress"
+        },
+        {
+            question: "A good way to prevent stress is:",
+            options: ["Drinking beverages high in caffeine", "Working for long hours", "Getting enough sleep, a proper diet", "Increase anxiety sources"],
+            answer: "Getting enough sleep, a proper diet"
+        },
+        {
+            question: "Effect of burnout include:",
+            options: ["Easily agitated, increased irritability, insensitivity", "High self esteem", "Positive coping strategies", "Increase productivity"],
+            answer: "Easily agitated, increased irritability, insensitivity"
+        },
+        {
+            question: "Menopause, illness, aging, giving birth, accidents, lack of exercise, poor nutrition, and sleep disturbances considered as:",
+            options: ["Physiologic stressors", "Personal stressors", "Environmental stressors", "Social stressors"],
+            answer: "Physiologic stressors"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person and bring about the stress reaction are:",
+            options: ["Anxiety", "Burnout", "Stressors", "Stress"],
+            answer: "Stressors"
+        },
+        {
+            question: "Is a reaction to specific danger and objective threats (external danger) which the person and others recognize.",
+            options: ["Stress", "Fear"],
+            answer: "Fear"
+        },
+        {
+            question: "Cognitive strategies for stress management include:",
+            options: ["Taking vacations", "Thought stopping", "Meditation", "Stress awareness log"],
+            answer: "Thought stopping"
+        },
+        {
+            question: "Is associated with awe and terror, complete loss of control, inability to communicate or function.",
+            options: ["Panic anxiety", "Severe anxiety", "Mild anxiety", "Moderate anxiety"],
+            answer: "Panic anxiety"
+        },
+        {
+            question: "A good way to prevent stress is:",
+            options: ["Sleeping for long hours", "Drinking beverages high in caffeine", "Increase anxiety sources", "Getting enough sleep and a proper diet"],
+            answer: "Getting enough sleep and a proper diet"
+        },
+        {
+            question: "It provides the energy needed to carry out the tasks involved in living.",
+            options: ["Normal anxiety", "Abnormal anxiety", "Stress", "Fear"],
+            answer: "Normal anxiety"
+        },
+        {
+            question: "Mind-body based strategies for stress management include:",
+            options: ["Stress awareness log", "Taking vacations", "Meditation", "Thought stopping"],
+            answer: "Meditation"
+        },
+        {
+            question: "Death of spouse, divorce, job or academic failure are examples of:",
+            options: ["Situational crisis", "Maturational crisis", "Adventitious crises"],
+            answer: "Situational crisis"
+        },
+        {
+            question: "Is a short-term strategic therapy with action-oriented interventions that focus on solving the immediate problem.",
+            options: ["Shock", "Stress", "Crisis intervention"],
+            answer: "Crisis intervention"
+        },
+        {
+            question: "Use of strategies to reduce stress and improve coping skills is:",
+            options: ["Stress appraisal", "Stress management", "Stress reaction", "Stress coping"],
+            answer: "Stress management"
+        },
+        {
+            question: "Events that produce physical and psychological demands on a person are:",
+            options: ["Stressor", "Stress"],
+            answer: "Stressor"
+        },
+        {
+            question: "Imagine that you're offered a career promotion that will mean a large increase in pay, but you will have to move to a city that you hate.",
+            options: ["A conflict with approach-avoidance movements", "Avoidance-avoidance conflict"],
+            answer: "A conflict with approach-avoidance movements"
+        },
+        {
+            question: "It involves choosing between two or more desirable goals.",
+            options: ["Double approach conflict", "Avoidance-avoidance conflict"],
+            answer: "Double approach conflict"
+        },
+        {
+            question: "The first stage of Selye's stress adaptation theory is:",
+            options: ["Exhaustion", "Alarm reaction", "Resistance stage"],
+            answer: "Alarm reaction"
+        },
+        {
+            question: "Evaluation of the extent to which a stressful event is called:",
+            options: ["Alarm", "Appraisal", "Harm or threats", "Challenge"],
+            answer: "Appraisal"
+        },
+        {
+            question: "Anticipation of loss that has not yet occurred during stress is:",
+            options: ["Challenge", "Appraisal", "Challenge", "Threats"],
+            answer: "Threats"
+        },
+        {
+            question: "Use of behavioral strategies to reduce stress and improve coping skills is:",
+            options: ["Stress appraisal", "Stress management", "Stress coping", "Stress reaction"],
+            answer: "Stress management"
+        },
+        {
+            question: "A diffuse, vague feeling of fear and apprehension is:",
+            options: ["Stress", "Anxiety", "Fear", "Conflict"],
+            answer: "Anxiety"
+        },
+        {
+            question: "The person focuses only on immediate concern and sees, hears, and grasps less in:",
+            options: ["Mild anxiety", "Moderate anxiety", "Severe anxiety"],
+            answer: "Moderate anxiety"
+        },
+        {
+            question: "Crying, sleeping, eating, yawning, and laughing are considered:",
+            options: ["Coping mechanisms", "Stress management", "Defense mechanisms"],
+            answer: "Coping mechanisms"
+        },
+        {
+            question: "Changing goals, ways of operation, or sacrificing aspects of personal needs are:",
+            options: ["Compromise", "Coping", "Avoidance"],
+            answer: "Compromise"
+        },
+        {
+            question: "The person remains emotionally uninvolved by withdrawing from a situation is a form of:",
+            options: ["Defense mechanisms", "Coping mechanisms", "Stress management"],
+            answer: "Defense mechanisms"
         }
         ],
         tf: [
@@ -17704,6 +18454,351 @@ const questionBank = {
         },
         {
             question: "Exhaustion stage: the energy is depleted.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Burnout can be managed and you can learn strategies to prevent it from happening.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Impaired attention, poor concentration, forgetfulness, errors in judgment, reduced creativity, diminished productivity, confusion, fear of losing control, nightmares, is a physical symptoms of anxiety.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Anxiety is the most basic of emotions and is part of all emotions.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Receiving a promotion at work is a negative stress.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Impaired attention, poor concentration, forgetfulness, errors in judgment, reduced creativity, diminished productivity, confusion, fear of losing control, nightmares, is a physical symptoms of anxiety.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "During crisis, a person does not know what to do, usual methods of problem solving are ineffective or unavailable.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Burnout is a reaction to prolonged or chronic job stress.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "During crisis, a person does not know what to do, usual methods of problem solving are ineffective or unavailable.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Impaired attention, poor concentration, forgetfulness, errors in judgment, reduced creativity, diminished productivity, confusion, fear of losing control, nightmares, is a physical symptoms of anxiety.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Receiving a promotion at work is a negative stress.",
+            options: ["False", "True"],
+            answer: "False"
+        },
+        {
+            question: "Display acceptance and attempt to establish positive relationship are important for crisis intervention.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Burnout can be managed and you can learn strategies to prevent it from happening.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Burnout can be managed and you can learn strategies to prevent it from happening.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Negative stress can lead to mental and physical problems.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Deep breathing exercise is the use of imagery in relaxation is to imagine a scene, place or event that you remember as safe, peaceful, restful, beautiful and happy.",
+            options: ["False", "True"],
+            answer: "False"
+        },
+        {
+            question: "Stress requires some kind of adjustment.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Stress is simply the body's response to changes that create taxing demands.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Negative stress motivates and focuses energy in short-term.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Negative personal stressors include marriage.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Commuting and travel schedules are considered positive stress.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Normal anxiety prompts constructive behaviors, such as studying for examination and being on time for a job interview.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Abnormal anxiety can produce feelings of fear, unhappiness, and guilt as cognitive effects.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "All stress are negative situations.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Feelings of anger, shame, anxiety, guilt, and helplessness occur during crisis.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Negative personal stressors can include the death of a partner.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Emotional consequences of anxiety include feelings of fear and unhappiness.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Mild anxiety is associated with fear and terror.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Natural disasters, fire, war, and bombings are examples of adventitious crisis.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Individuals with burnout don't feel negative about tasks.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Yoga involves systematically contracting and relaxing different muscle groups.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Music and music therapy can help counteract or prevent the damaging effects of stress.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "During crisis intervention, avoid giving false reassurance.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Exercise regularly, eat a healthy diet, reduce caffeine and chocolate are ways of stress coping.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Presence of social and family support increases the effect of stress on a person.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "During crisis intervention, use adaptive coping such as recognizing that changing thoughts will change feelings and use positive self-talk.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Perception of threat or stress tolerance differs from one person to another.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Stress is always harmful to an individual's health.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Avoiding stressful situations is the most effective way to cope with stress.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Talking to a therapist is an example of an avoidant coping strategy.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Maladaptive coping strategies, such as substance abuse, can worsen stress over time.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Avoidant coping strategies often lead to long-term stress relief.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "All stress are negative situations.",
+            options: ["False", "True"],
+            answer: "False"
+        },
+        {
+            question: "Paying attention and taking control of your own health can be the first step to decrease burnout.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Burnout is a reaction to prolonged or chronic job stress.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Headaches and stomachaches or intestinal issues are examples of emotional exhaustion.",
+            options: ["False", "True"],
+            answer: "False"
+        },
+        {
+            question: "Feeling overwhelmed can decrease burnout.",
+            options: ["False", "True"],
+            answer: "False"
+        },
+        {
+            question: "Individuals with burnout don't feel negative about tasks.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Negative stress can lead to mental and physical problems.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "If stress is managed well, a high-stress job doesn't always lead to burnout.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Identifying the signs of burnout early is important to prevent burnout and its consequences.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Individuals with burnout don't feel negative about tasks.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Burnout can be managed and you can learn strategies to prevent it from happening.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "During crisis, a person does not know what to do; usual methods of problem solving are ineffective or unavailable.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Receiving a promotion at work is a negative stress.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Anxiety is the most basic of emotions and is part of all emotions.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Burnout is a reaction to prolonged or chronic job stress.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Deep breathing exercise is the use of imagery in relaxation to imagine a scene, place, or event that you remember as safe, peaceful, restful, beautiful, and happy.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Negative stress can lead to mental and physical problems.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Stress requires some kind of adjustment.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Impaired attention, poor concentration, forgetfulness, errors in judgment, reduced creativity, diminished productivity, confusion, fear of losing control, nightmares are physical symptoms of anxiety.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Display acceptance and attempt to establish a positive relationship are important for crisis intervention.",
+            options: ["False", "True"],
+            answer: "True"
+        },
+        {
+            question: "Defense mechanisms mostly occur at a conscious level, and people are generally unaware they are using them.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Positive stress motivates and focuses energy in the short term.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Negative personal stressors can include marriage.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Commuting and travel schedules are considered positive stress.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Anxiety is an objective experience.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "An important distinction between anxiety and fear is that fear attacks at a deeper level than anxiety.",
+            options: ["True", "False"],
+            answer: "False"
+        },
+        {
+            question: "Normal anxiety prompts constructive behaviors such as studying for examinations and being on time for job interviews.",
+            options: ["True", "False"],
+            answer: "True"
+        },
+        {
+            question: "Abnormal anxiety can produce feelings of fear, unhappiness, and guilt as cognitive effects.",
             options: ["True", "False"],
             answer: "True"
         }
@@ -20605,7 +21700,15 @@ const questionSections = {
         { key: "quizzes", name: "Quizzes", mcq: [0, 11], tf: [0, 0] },
         { key: "midterm-26", name: "Midterm 26", mcq: [11, 45], tf: [0, 0] },
         { key: "midterm-26-make-up-exam", name: "Midterm 26 Make-up Exam", mcq: [45, 59], tf: [0, 0] },
-        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [59, 118], tf: [0, 51] }
+        { key: "previous-years-compilation", name: "Previous Years Compilation", mcq: [59, 118], tf: [0, 51] },
+        { key: "midterm-2027", name: "Midterm 2027", mcq: [118, 148], tf: [51, 51] },
+        { key: "midterm-2-2027", name: "Midterm 2 2027", mcq: [148, 158], tf: [51, 51] },
+        { key: "final-2025", name: "Final 2025", mcq: [158, 191], tf: [51, 67] },
+        { key: "final-2026", name: "Final 2026", mcq: [191, 221], tf: [67, 87] },
+        { key: "mid-2026", name: "Mid 2026", mcq: [221, 236], tf: [87, 92] },
+        { key: "mid-term-2025", name: "Mid term 2025", mcq: [236, 246], tf: [92, 102] },
+        { key: "midterm-2024", name: "Midterm 2024", mcq: [246, 256], tf: [102, 112] },
+        { key: "midterm-2023", name: "Midterm 2023", mcq: [256, 268], tf: [112, 120] }
     ],
     sportsCulture: [
         { key: "midterm-exam-quiz-questions", name: "أسئلة الميدتيرم والكويزات", mcq: [0, 28], tf: [0, 15] },
