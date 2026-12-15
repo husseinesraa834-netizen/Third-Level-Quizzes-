@@ -20339,6 +20339,11 @@ const questionBank = {
             answer: "physical, spiritual, and mental well-being"
         },
         {
+            question: "Needs can best be described as meaning",
+            options: ["lack of food and water", "change in food and water quality", "increase in food and water"],
+            answer: "lack of food and water"
+        },
+        {
             question: "The word issues can best be described as meaning",
             options: ["the main topics, results, or points of interest in a subject", "taking", "giving"],
             answer: "the main topics, results, or points of interest in a subject"
@@ -20609,8 +20614,19 @@ const questionSections = {
         { key: "chapter-3-health-and-sport", name: "الفصل الثالث - الصحة والرياضة", mcq: [113, 139], tf: [65, 94] }
     ],
     englishForNursing: [
-        { key: "book", name: "Book Questions", mcq: [0, 252], tf: [0, 35] },
-        { key: "midterm", name: "Midterm 2026", mcq: [252, 261], tf: [35, 35] }
+        { key: "health-and-wellness", name: "Health and Wellness", mcq: [0, 14], tf: [0, 0] },
+        { key: "wounds-and-infections", name: "Wounds and Infections", mcq: [14, 25], tf: [0, 0] },
+        { key: "the-hospital-team", name: "The Hospital Team", mcq: [25, 40], tf: [0, 0] },
+        { key: "accidents-and-emergencies", name: "Accidents and Emergencies", mcq: [40, 77], tf: [0, 0] },
+        { key: "signs-and-symptoms", name: "Signs and Symptoms", mcq: [77, 113], tf: [0, 0] },
+        { key: "mental-health-nursing", name: "Mental Health Nursing", mcq: [113, 128], tf: [0, 10] },
+        { key: "nutrition-and-obesity", name: "Nutrition and Obesity", mcq: [128, 154], tf: [10, 10] },
+        { key: "blood", name: "Blood", mcq: [154, 165], tf: [10, 15] },
+        { key: "pain", name: "Pain", mcq: [165, 204], tf: [15, 15] },
+        { key: "activities-of-daily-living", name: "Activities of Daily Living", mcq: [204, 204], tf: [15, 35] },
+        { key: "surgery", name: "Surgery", mcq: [204, 226], tf: [35, 35] },
+        { key: "caring-for-the-elderly", name: "Caring for the Elderly", mcq: [226, 252], tf: [35, 35] },
+        { key: "midterm", name: "Midterm 2026", mcq: [252, 262], tf: [35, 35] }
     ]
 };
 
