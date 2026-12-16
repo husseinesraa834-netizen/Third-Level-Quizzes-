@@ -18459,6 +18459,166 @@ const questionBank = {
             question: "The person remains emotionally uninvolved by withdrawing from a situation is a form of:",
             options: ["Defense mechanisms", "Coping mechanisms", "Stress management"],
             answer: "Defense mechanisms"
+        },
+        {
+            question: "Which of the following is an example of emotion-focused coping?",
+            options: ["Practicing relaxation techniques after receiving bad news", "Making a list of possible solutions to a problem", "Asking a supervisor to clarify job duties", "Seeking information about a new diagnosis"],
+            answer: "Practicing relaxation techniques after receiving bad news"
+        },
+        {
+            question: "What is the usual duration of an acute crisis?",
+            options: ["4-6 weeks", "3-6 months", "24-48 hours", "1-2 weeks"],
+            answer: "4-6 weeks"
+        },
+        {
+            question: "A family loses their home in a flood. What type of crisis is this?",
+            options: ["Developmental crisis", "Adventitious crisis", "Situational crisis", "Maturational crisis"],
+            answer: "Adventitious crisis"
+        },
+        {
+            question: "A patient who was just told she has advanced cancer says: \"There must be a mistake in the lab results.\" The nurse recognizes this as:",
+            options: ["Compensation", "Suppression", "Denial", "Intellectualization"],
+            answer: "Denial"
+        },
+        {
+            question: "A student who failed an exam says: \"The questions were unfair, and nobody could have passed anyway.\" This is an example of:",
+            options: ["Reaction formation", "Identification", "Rationalization", "Repression"],
+            answer: "Rationalization"
+        },
+        {
+            question: "During crisis intervention, what is the nurse's first priority?",
+            options: ["Assessing the client's safety, including suicide and violence risk", "Teaching long-term stress management techniques", "Exploring childhood experiences linked to the crisis", "Referring the client for long-term psychotherapy"],
+            answer: "Assessing the client's safety, including suicide and violence risk"
+        },
+        {
+            question: "A person with strong aggressive feelings becomes a successful boxer. Which defense mechanism, considered the most mature and healthy, is being used?",
+            options: ["Sublimation", "Projection", "Displacement", "Undoing"],
+            answer: "Sublimation"
+        },
+        {
+            question: "Which of the following is a characteristic of normal anxiety?",
+            options: ["It prompts constructive behaviors, such as studying for an examination", "It causes complete loss of control", "It is persistent with no objective threat", "It leads to self-defeating behavior"],
+            answer: "It prompts constructive behaviors, such as studying for an examination"
+        },
+        {
+            question: "Which of the following is a behavioral effect of stress?",
+            options: ["Social withdrawal", "Poor concentration", "Muscle tension", "Cold hands"],
+            answer: "Social withdrawal"
+        },
+        {
+            question: "Which of the following is a cognitive response to anxiety?",
+            options: ["Guilt, shame and helplessness", "Palpitations and increased blood pressure", "Restlessness and hypervigilance", "Poor concentration, forgetfulness and errors in judgment"],
+            answer: "Poor concentration, forgetfulness and errors in judgment"
+        },
+        {
+            question: "Which of the following is a behavioral symptom of stress?",
+            options: ["Impaired memory and moodiness", "Tardiness and social withdrawal", "Dry mouth and sweaty palms", "Muscle tension and headache"],
+            answer: "Tardiness and social withdrawal"
+        },
+        {
+            question: "The nurse asks an anxious client to imagine a remembered peaceful beach, to \"see\" the cliffs and sand and \"hear\" the waves on the rocks. Which mind-body strategy is the nurse using?",
+            options: ["Visualization", "Biofeedback training", "Meditation", "Music therapy"],
+            answer: "Visualization"
+        },
+        {
+            question: "In meditation, a syllable, word or name repeated many times to free the mind of thoughts is called:",
+            options: ["Reframing", "A mantra", "Visualization", "An object for contemplation"],
+            answer: "A mantra"
+        },
+        {
+            question: "Which of the following is NOT measured during biofeedback training?",
+            options: ["Blood glucose", "Muscle tension", "Skin temperature", "Brain waves"],
+            answer: "Blood glucose"
+        },
+        {
+            question: "Which describes the correct technique of deep breathing exercise?",
+            options: ["Breathe slowly in through the nose so the abdomen rises, then exhale slowly through slightly pursed lips", "Hold the breath for as long as possible", "Breathe quickly through the mouth while keeping the abdomen still", "Breathe in through the mouth and out through the nose rapidly"],
+            answer: "Breathe slowly in through the nose so the abdomen rises, then exhale slowly through slightly pursed lips"
+        },
+        {
+            question: "Which statement about burnout is correct?",
+            options: ["Burnout is permanent once it develops", "Burnout is purely an individual problem, unrelated to the organization", "Burnout is reversible, and may require changes in the work environment", "One week of vacation is enough to beat burnout"],
+            answer: "Burnout is reversible, and may require changes in the work environment"
+        },
+        {
+            question: "When a situation cannot be resolved by attack or withdrawal, the person changes goals or sacrifices aspects of personal needs. This task-oriented reaction is:",
+            options: ["Compromise", "Repression", "Attack behavior", "Withdrawal behavior"],
+            answer: "Compromise"
+        },
+        {
+            question: "The main purpose of a stress awareness log is to:",
+            options: ["Record the medications taken for stress", "Identify how particular stressful events result in particular physical and emotional symptoms", "Schedule vacations throughout the year", "Replace negative thoughts with positive ones"],
+            answer: "Identify how particular stressful events result in particular physical and emotional symptoms"
+        },
+        {
+            question: "Anxiety is considered abnormal when it is:",
+            options: ["Felt before a job interview", "Persistent and coupled with no objective danger, leading to ineffective, self-defeating behavior", "Motivating the person to survive change", "Short-lived and linked to a real threat"],
+            answer: "Persistent and coupled with no objective danger, leading to ineffective, self-defeating behavior"
+        },
+        {
+            question: "Nursing burnout affects patients because it is linked to:",
+            options: ["Fewer medication errors", "Higher patient satisfaction", "Increased likelihood of infections in patients and lower patient satisfaction", "Shorter hospital stays"],
+            answer: "Increased likelihood of infections in patients and lower patient satisfaction"
+        },
+        {
+            question: "Electromyographic (EMG) biofeedback relays information about:",
+            options: ["Finger temperature", "Brain-wave activity during sleep", "Muscle tension in the forehead", "Blood glucose level"],
+            answer: "Muscle tension in the forehead"
+        },
+        {
+            question: "The first step of the problem-solving/decision-making model for coping with stress is to:",
+            options: ["Evaluate the outcome", "Implement the alternative selected", "Select an alternative", "Assess the facts of the situation"],
+            answer: "Assess the facts of the situation"
+        },
+        {
+            question: "Anhedonia, seen among the feelings of detachment in burnout, means:",
+            options: ["Excessive energy and enthusiasm", "Inability to sleep", "Fear of open spaces", "Loss of joy in one's life"],
+            answer: "Loss of joy in one's life"
+        },
+        {
+            question: "Which of the following is an example of a positive stressor?",
+            options: ["Death of a loved one", "Academic failure", "Starting a new job", "Divorce"],
+            answer: "Starting a new job"
+        },
+        {
+            question: "The statement \"People are disturbed not by things, but by the views they take of them\" best illustrates which factor predisposing to stress?",
+            options: ["Nature of the stressor", "Duration of the stressor", "Social support", "Individual perception of the stressor"],
+            answer: "Individual perception of the stressor"
+        },
+        {
+            question: "The main purpose of keeping a stress awareness log is to:",
+            options: ["Measure blood pressure and heart rate", "Record medications taken for stress", "Replace negative thoughts with positive ones", "Identify stressors so they can be omitted, avoided or accepted"],
+            answer: "Identify stressors so they can be omitted, avoided or accepted"
+        },
+        {
+            question: "Which of the following is NOT one of the five main causes of burnout reported by Gallup?",
+            options: ["Clear role expectations", "Unfair treatment", "Lack of communication and support from a manager", "Unreasonable time pressure"],
+            answer: "Clear role expectations"
+        },
+        {
+            question: "Which factor decreases the effect of stress on a person?",
+            options: ["Cumulative stressors", "Routine daily hassles", "Long duration of the stressor", "Social and family support"],
+            answer: "Social and family support"
+        },
+        {
+            question: "Frustration as a stressor occurs when:",
+            options: ["A person must choose between two desirable goals", "The pursuit of a goal is thwarted", "A person is forced to speed up and intensify effort", "A person experiences a positive life change such as marriage"],
+            answer: "The pursuit of a goal is thwarted"
+        },
+        {
+            question: "Which personal characteristic increases vulnerability to burnout?",
+            options: ["Strong support systems outside work", "Work-life balance", "Good sleep quality", "Perfectionism with unrealistic expectations of self and others"],
+            answer: "Perfectionism with unrealistic expectations of self and others"
+        },
+        {
+            question: "A patient with painful backaches must choose between surgery he dreads and continuing to live with the pain. This is an example of:",
+            options: ["Double approach conflict", "Avoidance-avoidance conflict", "Approach-avoidance conflict", "Pressure"],
+            answer: "Avoidance-avoidance conflict"
+        },
+        {
+            question: "A patient is terrified, cannot communicate, shows disorganized personality and distorted perception, and cannot do things even with direction. The nurse identifies this as:",
+            options: ["Panic anxiety", "Severe anxiety", "Moderate anxiety", "Mild anxiety"],
+            answer: "Panic anxiety"
         }
         ],
         tf: [
@@ -21969,7 +22129,8 @@ const questionSections = {
         { key: "mid-2026", name: "Mid 2026", mcq: [221, 236], tf: [87, 92] },
         { key: "mid-term-2025", name: "Mid term 2025", mcq: [236, 246], tf: [92, 102] },
         { key: "midterm-2024", name: "Midterm 2024", mcq: [246, 256], tf: [102, 112] },
-        { key: "midterm-2023", name: "Midterm 2023", mcq: [256, 268], tf: [112, 120] }
+        { key: "midterm-2023", name: "Midterm 2023", mcq: [256, 268], tf: [112, 120] },
+        { key: "nursing-core-previous-years", name: "Nursing Core - Previous Years", mcq: [268, 300], tf: [120, 120] }
     ],
     sportsCulture: [
         { key: "midterm-exam-quiz-questions", name: "أسئلة الميدتيرم والكويزات", mcq: [0, 28], tf: [0, 15] },
