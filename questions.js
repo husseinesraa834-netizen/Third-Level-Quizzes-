@@ -7572,6 +7572,106 @@ const questionBank = {
             question: "Disease transmitted from reservoir to susceptible host is:",
             options: ["Contagious disease", "Communicable disease", "Chronic disease", "Iatrogenic disease"],
             answer: "Communicable disease"
+        },
+        {
+            question: "Nursing care for hemophilia includes the following EXCEPT:",
+            options: ["Prophylactic factor replacement", "Avoiding intramuscular injections", "Encouraging contact sports", "Educating about bleeding control"],
+            answer: "Encouraging contact sports"
+        },
+        {
+            question: "Precipitating factor or trigger of sickle cell crises is:",
+            options: ["Alkalosis", "Hypertension", "Hypoxia", "Fluid overload"],
+            answer: "Hypoxia"
+        },
+        {
+            question: "A mother brings her 8-month-old child to the ER. She reports the baby has a fever and swelling in the hands and feet. The child is diagnosed with sickle cell disease. As the nurse, you know that the swelling in the hands and feet in the infant is termed:",
+            options: ["Erythromelalgia", "Dyshidrotia", "Dactylitis", "Phalitis"],
+            answer: "Dactylitis"
+        },
+        {
+            question: "Crises in sickle cell anemia has many forms, one of the most common ones is:",
+            options: ["Vaso-occlusive crisis", "Aplastic crisis", "Hyper-hemolytic crisis", "Splenic sequestration crisis"],
+            answer: "Vaso-occlusive crisis"
+        },
+        {
+            question: "A reduction in RBCs count and/or hemoglobin concentration compared with normal values for age and sex is called:",
+            options: ["Hemophilia", "Anemia", "Favism", "Purpura Fulminans"],
+            answer: "Anemia"
+        },
+        {
+            question: "Hematology nurse should educate the child with thalassemia about the following EXCEPT:",
+            options: ["Avoid exposure to infection", "Increase iron in diet", "Decrease iron in diet", "Avoid strenuous activity"],
+            answer: "Increase iron in diet"
+        },
+        {
+            question: "__________ is a painful episode that begins suddenly in sickle cell anemia.",
+            options: ["Neuralgia", "Crises", "Shingles", "Cluster headache"],
+            answer: "Crises"
+        },
+        {
+            question: "Small pinpoint white papules are often present on the nose and chin due to blockage of the sebaceous glands are called:",
+            options: ["Lanugo", "Milia", "Chicken box", "Vernix Caseosa"],
+            answer: "Milia"
+        },
+        {
+            question: "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin. Which correctly describes this finding?",
+            options: ["Lanugo", "Milia", "Chicken box", "Vernix Caseosa"],
+            answer: "Vernix Caseosa"
+        },
+        {
+            question: "The recommended method for drying the newborn is to:",
+            options: ["Quickly wipe and then leave wet to promote bonding", "Use pre-warmed towels and dry thoroughly, especially the head", "Use cool towels to stimulate breathing", "Only dry if the baby appears cold"],
+            answer: "Use pre-warmed towels and dry thoroughly, especially the head"
+        },
+        {
+            question: "11-month-old is in what stage of development according to Erikson's Stages of Development?",
+            options: ["Trust versus mistrust", "Industry versus inferiority", "Initiative versus guilt", "Autonomy vs. Shame and doubt"],
+            answer: "Trust versus mistrust"
+        },
+        {
+            question: "An infant weighed 2.5 kg at birth, should the infant weigh at 6 months?",
+            options: ["5 kg", "6.8 kg", "7 kg", "7.8 kg"],
+            answer: "5 kg"
+        },
+        {
+            question: "The nurse understands that the infant will gain control over center or midline of the body before periphery based on:",
+            options: ["Proximodistal development", "Gender", "Genetic principles", "Cephalocaudal growth"],
+            answer: "Proximodistal development"
+        },
+        {
+            question: "Before one year head circumference (HC) is __________ chest circumference (CC).",
+            options: ["More than", "Equal", "Less than", "No difference"],
+            answer: "More than"
+        },
+        {
+            question: "Children generally double their birth weight by 6 months of age. This is an example of:",
+            options: ["Heredity", "Development", "State of health", "Physical growth"],
+            answer: "Physical growth"
+        },
+        {
+            question: "Adequate hydration assists in the treatment of hyperbilirubinemia through:",
+            options: ["Decreasing excretion of bilirubin in the urine", "Increasing the reabsorption of bilirubin", "Promoting excretion of bilirubin in the urine", "Inhibiting the production of bilirubin"],
+            answer: "Promoting excretion of bilirubin in the urine"
+        },
+        {
+            question: "Commercial formulas contain 20 calories per 30 mL. A 1-day-old infant was fed 45 mL every 3 hours. What is the total amount of calories the infant received today?",
+            options: ["160 calories", "240 calories", "200 calories", "280 calories"],
+            answer: "240 calories"
+        },
+        {
+            question: "__________ has previously been associated with enteral feedings in acutely ill or distressed infants.",
+            options: ["TOF", "TTN", "NEC", "TEF"],
+            answer: "NEC"
+        },
+        {
+            question: "Adequate hydration assists in the treatment of hyperbilirubinemia through:",
+            options: ["Decreasing excretion of bilirubin in the urine", "Increasing the reabsorption of bilirubin", "Promoting excretion of bilirubin in the urine", "Inhibiting the production of bilirubin"],
+            answer: "Promoting excretion of bilirubin in the urine"
+        },
+        {
+            question: "Commercial formulas contain 20 calories per 30 mL. A 1-day-old infant was fed 45 mL every 3 hours. What is the total amount of calories the infant received today?",
+            options: ["160 calories", "240 calories", "200 calories", "280 calories"],
+            answer: "240 calories"
         }
         ],
         tf: [
@@ -21652,7 +21752,8 @@ const questionSections = {
         { key: "autoimmune-disorders", name: "Autoimmune Disorders", mcq: [1181, 1212], tf: [225, 232] },
         { key: "blood-disorder", name: "Blood Disorder", mcq: [1212, 1259], tf: [232, 234] },
         { key: "communicable-disease", name: "Communicable Disease", mcq: [1259, 1279], tf: [234, 249] },
-        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1279, 1287], tf: [249, 261] }
+        { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1279, 1287], tf: [249, 261] },
+        { key: "midterm-retake-2027", name: "Midterm Retake 2027", mcq: [1287, 1307], tf: [261, 261] }
     ],
     pediatricMedicine: [
         { key: "lecture-1-diarrhea-gastroenteritis-and-dysentery", name: "Lecture 1 - Diarrhea, Gastroenteritis and Dysentery", mcq: [0, 26], tf: [0, 12] },
