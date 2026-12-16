@@ -10767,6 +10767,161 @@ const questionBank = {
             question: "Which of the following is correct regarding hepatitis C?",
             options: ["No treatment", "There is no treatment or vaccine", "No vaccine", "There is treatment and vaccine"],
             answer: "No vaccine"
+        },
+        {
+            question: "Which of the following has not been implicated as a viral cause of gastroenteritis?",
+            options: ["Adenovirus","Rotavirus","Astrovirus","E-coli"],
+            answer: "E-coli"
+        },
+        {
+            question: "What type of dehydration which may lead to multiple small cerebral hemorrhages and convulsions?",
+            options: ["Isonatremic dehydration","Hyponatremic dehydration","Hypernatremic dehydration","Mild dehydration"],
+            answer: "Hypernatremic dehydration"
+        },
+        {
+            question: "What type of dehydration which is associated with shift of the water from extra to intracellular fluid compartments?",
+            options: ["Isonatremic dehydration","Hyponatremic dehydration","Hypernatremic dehydration","Mild dehydration"],
+            answer: "Hyponatremic dehydration"
+        },
+        {
+            question: "What type of dehydration which is associated with shift of the water into the extracellular fluid compartment?",
+            options: ["Isonatremic dehydration","Hyponatremic dehydration","Hypernatremic dehydration","Mild dehydration"],
+            answer: "Hypernatremic dehydration"
+        },
+        {
+            question: "Which of the following is not a clinical feature of dehydration in an infant?",
+            options: ["Increased skin turgor","Dry mucous membrane","Absent tears","Sunken fontanelle and eye"],
+            answer: "Increased skin turgor"
+        },
+        {
+            question: "The telescoping of proximal bowel into a distal segment occurs in:",
+            options: ["Appendicitis","Volvulus","Mesenteric adenitis","Intussusception"],
+            answer: "Intussusception"
+        },
+        {
+            question: "Abdominal distension in an infant with acute diarrhea may be suggestive of all the following EXCEPT:",
+            options: ["Hypokalemia","Paralytic ileus","Intussusception","Hyperkalemia"],
+            answer: "Hyperkalemia"
+        },
+        {
+            question: "Manifestations of severe dehydration do not include:",
+            options: ["Polyuria","Sunken eyes","Skin tenting","Tachycardia"],
+            answer: "Polyuria"
+        },
+        {
+            question: "Which of the following is most likely to be found on physical examination of an infant having hypernatremia dehydration?",
+            options: ["Bulging fontanelle","Doughy skin","Hypotension","Papilledema"],
+            answer: "Doughy skin"
+        },
+        {
+            question: "A serious complication of the rapid treatment of hypernatremic dehydration is:",
+            options: ["Cerebral thrombosis","Cerebral edema","Hyperchloremia","Hypoglycemia"],
+            answer: "Cerebral edema"
+        },
+        {
+            question: "Regarding hepatitis A, which of the following is true?",
+            options: ["It is complicated by liver cirrhosis in few cases","It is usually more severe in children than in adults","Chronicity is a common complication","Acute fulminant hepatitis is rare"],
+            answer: "Acute fulminant hepatitis is rare"
+        },
+        {
+            question: "A false statement regarding hepatitis-B surface antigen (HBs-Ag) is:",
+            options: ["A positive person should not donate his blood","It is the basis for screening blood donors for the carrier state","Once a patient becomes positive, he remains positive for life","In hepatitis-B, it becomes positive before appearance of jaundice"],
+            answer: "Once a patient becomes positive, he remains positive for life"
+        },
+        {
+            question: "The following are modes of transmission of hepatitis C EXCEPT:",
+            options: ["Intravenous drug use","Contaminated food and water","Occupational and sexual exposure","Blood transfusion"],
+            answer: "Contaminated food and water"
+        },
+        {
+            question: "Complications of hepatitis-B include all the following EXCEPT:",
+            options: ["Acute fulminant hepatitis","Aplastic anemia","Chronic hepatitis","Intestinal perforation"],
+            answer: "Intestinal perforation"
+        },
+        {
+            question: "Which of the following is not a cause of liver cirrhosis:",
+            options: ["Biliary cirrhosis","Galactosemia","Hepatitis-A","Hepatitis-B"],
+            answer: "Hepatitis-A"
+        },
+        {
+            question: "Neonates of HBs-Ag positive mother should receive:",
+            options: ["Hepatitis B vaccine","Hepatitis B immunoglobulin","Both hepatitis B vaccine and hepatitis B immunoglobulin","Nothing"],
+            answer: "Both hepatitis B vaccine and hepatitis B immunoglobulin"
+        },
+        {
+            question: "Important causes of wheezing in infancy include all of the following EXCEPT:",
+            options: ["Bronchiolitis","Asthma","Gastroesophageal reflux","Hypocalcemia"],
+            answer: "Hypocalcemia"
+        },
+        {
+            question: "Acute viral laryngitis include all of the following EXCEPT:",
+            options: ["Respiratory syncytial virus (RSV)","Parainfluenza virus","Adenovirus","Chlamydia pneumoniae"],
+            answer: "Chlamydia pneumoniae"
+        },
+        {
+            question: "Laryngomalacia is a disease due to:",
+            options: ["Voice abuse","Soft larynx","Vocal cord nodule","Acute laryngitis"],
+            answer: "Soft larynx"
+        },
+        {
+            question: "In bronchiolitis, all the following are true EXCEPT:",
+            options: ["Air trapping is common","Tachypnea is a feature","Corticosteroids is the therapy of choice","Wheezing and crepitations may be heard over the chest"],
+            answer: "Corticosteroids is the therapy of choice"
+        },
+        {
+            question: "A 3-years old boy was admitted to emergency room because of difficulty of breathing and croup. History revealed that he developed high grade fever and sore throat 24 hours prior to consult with associated difficulty of swallowing. Physical examination showed a very toxic-looking boy, highly febrile, with labored breathing and hyper-extended neck and drooling of the saliva. The most plausible diagnosis of the case is:",
+            options: ["Acute viral laryngitis","Acute epiglottitis","Acute laryngotracheobronchitis","Acute bacterial tracheitis"],
+            answer: "Acute epiglottitis"
+        },
+        {
+            question: "The absolute requirements for acute rheumatic fever to develop include:",
+            options: ["Group A beta hemolytic streptococcus","Hereditary susceptibility","Persistence of the organism in upper respiratory tract","Group A beta-hemolytic streptococcus and hereditary susceptibility"],
+            answer: "Group A beta-hemolytic streptococcus and hereditary susceptibility"
+        },
+        {
+            question: "The following are minor manifestations of Jones criteria of acute rheumatic fever EXCEPT:",
+            options: ["Arthralgia","Erythema marginatum","Fever","Prolonged P-R interval on ECG"],
+            answer: "Erythema marginatum"
+        },
+        {
+            question: "The following characteristics of rheumatic arthritis are true EXCEPT:",
+            options: ["It is migratory polyarthritis","Large joints are usually affected","It usually leaves deformity of joints","There is dramatic response to salicylate"],
+            answer: "It usually leaves deformity of joints"
+        },
+        {
+            question: "The following are manifestations of pulmonary venous congestion in CHF EXCEPT:",
+            options: ["Palpitation","Dyspnea","Cough","Tachypnea"],
+            answer: "Palpitation"
+        },
+        {
+            question: "What is the color of stool in hepatitis A?",
+            options: ["Dark","Brown","Pale","Red"],
+            answer: "Pale"
+        },
+        {
+            question: "What is the meaning of HBs Ag positive person?",
+            options: ["Patient","Healthy","Highly infective","Severe case"],
+            answer: "Highly infective"
+        },
+        {
+            question: "All of the following are signs of right sided heart failure EXCEPT:",
+            options: ["Hepatomegaly","Congested pulsating neck veins","Generalized edema","Dyspnea"],
+            answer: "Dyspnea"
+        },
+        {
+            question: "Sweating in heart failure is due to:",
+            options: ["Right sided heart failure","Left sided heart failure","Biventricular failure","Sympathetic overactivity"],
+            answer: "Sympathetic overactivity"
+        },
+        {
+            question: "All of the following are manifestations of heart failure EXCEPT:",
+            options: ["Tachypnea","Orthopnea","Enlarged tender liver","Stridor"],
+            answer: "Stridor"
+        },
+        {
+            question: "Bronchopneumonia is infection present in",
+            options: ["One segment of lobe","One lung","Both lungs","Interstitial tissue"],
+            answer: "Both lungs"
         }
         ],
         tf: [
@@ -11559,6 +11714,11 @@ const questionBank = {
             question: "Rheumatic fever is caused by staphylococcus.",
             options: ["True", "False"],
             answer: "False"
+        },
+        {
+            question: "Normal serum potassium is less than 5 mEq/L.",
+            options: ["True","False"],
+            answer: "True"
         }
         ]
     },
@@ -21764,7 +21924,7 @@ const questionSections = {
         { key: "lecture-6-allergy-pneumonia-and-emergency-drug-use", name: "Lecture 6 - Allergy, Pneumonia and Emergency Drug Use", mcq: [103, 112], tf: [57, 60] },
         { key: "lecture-7-anemia-and-iron-deficiency", name: "Lecture 7 - Anemia and Iron Deficiency", mcq: [112, 142], tf: [60, 79] },
         { key: "lecture-8-hemoglobinopathies-cardiac-disease-and-rheumatic-f", name: "Lecture 8 - Hemoglobinopathies, Cardiac Disease and Rheumatic Fever", mcq: [142, 179], tf: [79, 123] },
-        { key: "previous-years-papers", name: "Previous Years Papers", mcq: [179, 326], tf: [123, 158] }
+        { key: "previous-years-papers", name: "Previous Years Papers", mcq: [179, 357], tf: [123, 159] },
     ],
     pediatricSurgery: [
         { key: "midterm-26-final-review-questions", name: "Midterm 26 & Final Review Questions", mcq: [0, 27], tf: [0, 11] },
