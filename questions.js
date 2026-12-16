@@ -21740,6 +21740,7 @@ const questionSections = {
         { key: "midterm-summer-pediatric-2025", name: "Midterm Summer Pediatric 2025", mcq: [303, 322], tf: [10, 10] },
         { key: "midterm-exam-pediatric-2025-2026", name: "Midterm Exam Pediatric 2025-2026", mcq: [322, 336], tf: [10, 10] },
         { key: "midterm-exam-of-pediatric-2023", name: "Midterm Exam of Pediatric 2023", mcq: [336, 354], tf: [10, 10] },
+        { key: "midterm-retake-2027", name: "Midterm Retake 2027", mcq: [1287, 1307], tf: [261, 261] },
         { key: "final-2024-first-term", name: "Final 2024 (First term)", mcq: [354, 380], tf: [10, 10] },
         { key: "final-2024-summer", name: "Final 2024 (Summer)", mcq: [380, 466], tf: [10, 22] },
         { key: "final-2025-first-term", name: "Final 2025 (First term)", mcq: [466, 563], tf: [22, 31] },
@@ -21753,7 +21754,6 @@ const questionSections = {
         { key: "blood-disorder", name: "Blood Disorder", mcq: [1212, 1259], tf: [232, 234] },
         { key: "communicable-disease", name: "Communicable Disease", mcq: [1259, 1279], tf: [234, 249] },
         { key: "questions-from-previous-exams", name: "Questions from Previous Exams", mcq: [1279, 1287], tf: [249, 261] },
-        { key: "midterm-retake-2027", name: "Midterm Retake 2027", mcq: [1287, 1307], tf: [261, 261] }
     ],
     pediatricMedicine: [
         { key: "lecture-1-diarrhea-gastroenteritis-and-dysentery", name: "Lecture 1 - Diarrhea, Gastroenteritis and Dysentery", mcq: [0, 26], tf: [0, 12] },
