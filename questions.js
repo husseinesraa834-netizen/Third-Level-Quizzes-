@@ -11044,7 +11044,7 @@ const questionBank = {
                     "Height (cm) = Age (years) × 5 + 80",
                     "Height (cm) = Age (years) × 4 + 85"
                 ],
-                "answer": "Height (cm) = Age (years) × 6 + 77"
+                "answer": "Height (cm) = Age (years) × 5 + 80"
             },
             {
                 "question": "What age do most children achieve daytime control of bladder and bowel?",
@@ -11879,7 +11879,7 @@ const questionBank = {
                     "Late-preterm infant",
                     "Post-term infant"
                 ],
-                "answer": "Preterm infant"
+                "answer": "Late-preterm infant"
             },
             {
                 "question": "An infant delivered at 27 weeks of gestation is:",
@@ -11919,7 +11919,7 @@ const questionBank = {
                     "Full-term",
                     "Post-term"
                 ],
-                "answer": "Preterm"
+                "answer": "Late-preterm"
             },
             {
                 "question": "A baby is delivered at 37 weeks exactly. This infant is:",
@@ -12019,7 +12019,7 @@ const questionBank = {
                     "Post-term infant",
                     "Preterm infant"
                 ],
-                "answer": "Preterm infant"
+                "answer": "Late-preterm infant"
             },
             {
                 "question": "A mother delivered her baby at 36 weeks after experiencing premature rupture of membranes. The baby shows mild respiratory distress but stable vitals. The infant is classified as:",
@@ -12049,7 +12049,7 @@ const questionBank = {
                     "Full-term infant",
                     "Post-term infant"
                 ],
-                "answer": "Preterm infant"
+                "answer": "Late-preterm infant"
             },
             {
                 "question": "A newborn delivered at 43 weeks presents with dry, peeling skin and long nails. The gestational age places him as:",
@@ -12089,7 +12089,7 @@ const questionBank = {
                     "Post-term",
                     "Preterm"
                 ],
-                "answer": "Preterm"
+                "answer": "Late-preterm"
             },
             {
                 "question": "A newborn 34 weeks, 1800 g, moderately ill, expected to recover quickly, and not requiring subspecialty care.",
@@ -12099,7 +12099,7 @@ const questionBank = {
                     "Level IIB",
                     "Level III"
                 ],
-                "answer": "Level IIB"
+                "answer": "Level IIA"
             },
             {
                 "question": "A newborn 30 weeks, 1400 g, requiring CPAP and possibly mechanical ventilation for <24 hours.",
@@ -12109,7 +12109,7 @@ const questionBank = {
                     "Level IIB",
                     "Level IIIA"
                 ],
-                "answer": "Level IIIA"
+                "answer": "Level IIB"
             },
             {
                 "question": "A newborn 27 weeks, 900 g, requiring high-frequency ventilation.",
@@ -12117,9 +12117,9 @@ const questionBank = {
                     "Level IIA",
                     "Level IIB",
                     "Level IIIA",
-                    "Level IIIB"
+                    "Level IIIC"
                 ],
-                "answer": "Level IIIB"
+                "answer": "Level IIIC"
             },
             {
                 "question": "A term newborn, 3000 g, requiring only routine maternal-newborn care.",
@@ -12265,9 +12265,7 @@ const questionBank = {
                 "question": "Infant 2000-2500 g at Day 5 should be set at 33.0 °C. (T/F)",
                 "options": [
                     "True",
-                    "False",
-                    "Not applicable",
-                    "Unknown"
+                    "False"
                 ],
                 "answer": "True"
             },
@@ -12275,9 +12273,7 @@ const questionBank = {
                 "question": "Infant weighing 3000 g at Day 15 needs 32.0 °C. (T/F)",
                 "options": [
                     "True",
-                    "False",
-                    "Not applicable",
-                    "Unknown"
+                    "False"
                 ],
                 "answer": "False"
             },
@@ -12285,9 +12281,7 @@ const questionBank = {
                 "question": "Lower birth weight infants require higher incubator temperature. (T/F)",
                 "options": [
                     "True",
-                    "False",
-                    "Not applicable",
-                    "Unknown"
+                    "False"
                 ],
                 "answer": "True"
             },
@@ -12639,2045 +12633,7 @@ const questionBank = {
                     "7.0 cm",
                     "6.5 cm"
                 ],
-                "answer": "8.5 cm"
-            },
-            {
-                "question": "What do we call a baby whose gestational characteristics indicate 25 weeks while their actual age is 36 weeks?",
-                "options": [
-                    "Small for gestational age (SGA)",
-                    "Large for gestational age (LGA)",
-                    "Appropriate for gestational age (AGA)",
-                    "Preterm infant"
-                ],
-                "answer": "Small for gestational age (SGA)"
-            },
-            {
-                "question": "When the elbow crosses the midline during the scarf sign, does that decrease or increase the score?",
-                "options": [
-                    "Decreases the score",
-                    "Increases the score",
-                    "Has no effect on the score",
-                    "Makes the score invalid"
-                ],
-                "answer": "Decreases the score"
-            },
-            {
-                "question": "Which infants make up the majority of large for gestational age (LGA) cases?",
-                "options": [
-                    "Infants of diabetic mothers (IDM)",
-                    "Infants born with intrauterine growth restriction (IUGR)",
-                    "Late preterm infants",
-                    "Post-term infants"
-                ],
-                "answer": "Infants of diabetic mothers (IDM)"
-            },
-            {
-                "question": "What is the first manifestation or first cause of infant of diabetic mother (IDM) that we must think of right after birth?",
-                "options": [
-                    "Hypoglycemia in the newborn",
-                    "Hypercalcemia in the newborn",
-                    "Polycythemia in the newborn",
-                    "Hyperbilirubinemia in the newborn"
-                ],
-                "answer": "Hypoglycemia in the newborn"
-            },
-            {
-                "question": "What is the most important examination that should be done for an infant of a diabetic mother (IDM)?",
-                "options": [
-                    "Echocardiogram",
-                    "Brain ultrasound",
-                    "Abdominal ultrasound",
-                    "Complete blood count (CBC)"
-                ],
-                "answer": "Echocardiogram"
-            },
-            {
-                "question": "What is the classical example of small for gestational age (SGA)?",
-                "options": [
-                    "Intrauterine growth restriction (IUGR)",
-                    "Infant of diabetic mother (IDM)",
-                    "Post-term infant",
-                    "Late preterm infant"
-                ],
-                "answer": "Intrauterine growth restriction (IUGR)"
-            },
-            {
-                "question": "If a baby is born at 35 weeks of gestation, what is their classification?",
-                "options": [
-                    "Late preterm",
-                    "Full term",
-                    "Post-term",
-                    "Extreme preterm"
-                ],
-                "answer": "Late preterm"
-            },
-            {
-                "question": "What do we call a baby born after 42 weeks of gestation?",
-                "options": [
-                    "Post-term",
-                    "Preterm",
-                    "Term",
-                    "Late preterm"
-                ],
-                "answer": "Post-term"
-            },
-            {
-                "question": "What do we call a baby born alive, even if they die shortly after birth, such as after a few seconds or minutes?",
-                "options": [
-                    "Live birth",
-                    "Stillbirth",
-                    "Fetal death",
-                    "Abortion"
-                ],
-                "answer": "Live birth"
-            },
-            {
-                "question": "What do we call a fetus inside the uterus before birth, versus after birth?",
-                "options": [
-                    "Fetus inside the uterus, and newborn after birth",
-                    "Newborn inside the uterus, and infant after birth",
-                    "Infant inside the uterus, and fetus after birth",
-                    "Embryo inside the uterus, and toddler after birth"
-                ],
-                "answer": "Fetus inside the uterus, and newborn after birth"
-            },
-            {
-                "question": "What do we call a baby born before 20 weeks of gestation (before viability)?",
-                "options": [
-                    "Abortion",
-                    "Live birth",
-                    "Stillbirth",
-                    "Neonatal death"
-                ],
-                "answer": "Abortion"
-            },
-            {
-                "question": "What do we call a baby who is born alive and then dies at 10 seconds of age?",
-                "options": [
-                    "Live birth",
-                    "Stillbirth",
-                    "Fetal death",
-                    "Intrauterine death"
-                ],
-                "answer": "Live birth"
-            },
-            {
-                "question": "What is the calculation or meaning of perinatal mortality?",
-                "options": [
-                    "Total number of fetal deaths (after 20 weeks of gestation) and early neonatal deaths per live births",
-                    "Total number of abortions and late neonatal deaths per total births",
-                    "Total number of infant deaths under one year per live births",
-                    "Total number of maternal deaths per live births"
-                ],
-                "answer": "Total number of fetal deaths (after 20 weeks of gestation) and early neonatal deaths per live births"
-            },
-            {
-                "question": "What does \"manifest\" mean in this context?",
-                "options": [
-                    "To appear or show signs or symptoms",
-                    "To undergo surgical resuscitation",
-                    "To be transferred to another hospital",
-                    "To be discharged home immediately"
-                ],
-                "answer": "To appear or show signs or symptoms"
-            },
-            {
-                "question": "What does \"perinatal mortality\" mean?",
-                "options": [
-                    "Total number of fetal deaths and early neonatal deaths per 1,000 live births",
-                    "Total number of abortions before 20 weeks per 1,000 live births",
-                    "Total number of deaths after one year of age per 1,000 live births",
-                    "Total number of maternal deaths during pregnancy per 1,000 births"
-                ],
-                "answer": "Total number of fetal deaths and early neonatal deaths per 1,000 live births"
-            },
-            {
-                "question": "If we have 50 children at 18 weeks of gestational age, 100 children aged one month, 100 children aged 25 days, and 100 children at 27 weeks of gestation, calculate the percentage of perinatal mortality.",
-                "options": [
-                    "Cannot be calculated accurately because the required total number of live births is missing from the given data (and the 18-week group is below 20 weeks / abortion threshold, while the 1-month group is beyond the early/neonatal period)",
-                    "10%",
-                    "25%",
-                    "50%"
-                ],
-                "answer": "Cannot be calculated accurately because the required total number of live births is missing from the given data (and the 18-week group is below 20 weeks / abortion threshold, while the 1-month group is beyond the early/neonatal period)"
-            },
-            {
-                "question": "For a fetus or infant at 19 weeks of gestation, do we include them in the perinatal mortality calculation or exclude them?",
-                "options": [
-                    "Exclude them because before 20 weeks of gestation it is considered an abortion rather than a viable fetus/perinatal death",
-                    "Include them as early neonatal deaths",
-                    "Include them as late neonatal deaths",
-                    "Include them regardless of gestational age"
-                ],
-                "answer": "Exclude them because before 20 weeks of gestation it is considered an abortion rather than a viable fetus/perinatal death"
-            },
-            {
-                "question": "If we have 100 children who were born and died at 31 days of age, are they included in the perinatal mortality calculation?",
-                "options": [
-                    "No, because 31 days exceeds the 28-day neonatal period",
-                    "Yes, they are counted as early neonatal deaths",
-                    "Yes, they are counted as fetal deaths",
-                    "Yes, because any infant who dies after birth is counted"
-                ],
-                "answer": "No, because 31 days exceeds the 28-day neonatal period"
-            },
-            {
-                "question": "What is the neonatal period?",
-                "options": [
-                    "From birth up to 28 days of life",
-                    "From birth up to 7 days of life",
-                    "From 20 weeks of gestation up to birth",
-                    "From 1 month up to 1 year of life"
-                ],
-                "answer": "From birth up to 28 days of life"
-            },
-            {
-                "question": "If a child is 25 days old and dies, is that child included in the perinatal mortality calculation?",
-                "options": [
-                    "Yes, because 25 days is within the first 28 days (neonatal period)",
-                    "No, because only children over 28 days are included",
-                    "No, because perinatal mortality only counts deaths inside the uterus",
-                    "No, because 25 days is considered an abortion"
-                ],
-                "answer": "Yes, because 25 days is within the first 28 days (neonatal period)"
-            },
-            {
-                "question": "If a child is born at 23 weeks of gestation (viable / intrauterine), is that child included or not included?",
-                "options": [
-                    "Included because 23 weeks is past the 20-week threshold of viability",
-                    "Not included because anything under 28 weeks is an abortion",
-                    "Not included because only full-term babies are counted",
-                    "Not included because viability starts at 30 weeks"
-                ],
-                "answer": "Included because 23 weeks is past the 20-week threshold of viability"
-            },
-            {
-                "question": "A pregnant mother comes at 19 weeks of gestation and the fetus is found dead—is that counted as a perinatal death?",
-                "options": [
-                    "No, because under 20 weeks of gestation it is classified as an abortion",
-                    "Yes, because any dead fetus is counted as perinatal mortality",
-                    "Yes, because 19 weeks is considered a late neonatal death",
-                    "Yes, if the mother has no other children"
-                ],
-                "answer": "No, because under 20 weeks of gestation it is classified as an abortion"
-            },
-            {
-                "question": "If a baby is born at 28 weeks of gestation and is healthy, is that baby included in the perinatal mortality calculation?",
-                "options": [
-                    "No, because the baby is alive and healthy, not a fetal or neonatal death",
-                    "Yes, because 28 weeks is always counted as a death",
-                    "Yes, because any preterm baby is counted in mortality",
-                    "Yes, if the baby weighs more than 1,000 grams"
-                ],
-                "answer": "No, because the baby is alive and healthy, not a fetal or neonatal death"
-            },
-            {
-                "question": "What are the causes of preterm birth or high-risk neonates?",
-                "options": [
-                    "Maternal conditions such as diabetes, hypertension, family history, substance addiction, poor nutrition, cardiac problems, multiple gestation, or cesarean delivery",
-                    "Only exposure to cold weather after birth",
-                    "Drinking plain water during pregnancy",
-                    "Having a birth weight above 4,000 grams"
-                ],
-                "answer": "Maternal conditions such as diabetes, hypertension, family history, substance addiction, poor nutrition, cardiac problems, multiple gestation, or cesarean delivery"
-            },
-            {
-                "question": "What does \"guilt feeling\" mean?",
-                "options": [
-                    "Feeling of remorse or self-blame",
-                    "Feeling of extreme happiness",
-                    "Feeling of hunger after a shift",
-                    "Feeling of sleepiness during a lecture"
-                ],
-                "answer": "Feeling of remorse or self-blame"
-            },
-            {
-                "question": "How should we care for or assign infants in the unit according to level of care?",
-                "options": [
-                    "Assign critical infants one-to-one, less critical infants one-to-three or one-to-four depending on stability and care needs",
-                    "Assign all infants randomly regardless of condition",
-                    "Place all critical infants with a single nurse alongside ten healthy infants",
-                    "Never adjust nurse-to-infant ratios based on acuity"
-                ],
-                "answer": "Assign critical infants one-to-one, less critical infants one-to-three or one-to-four depending on stability and care needs"
-            },
-            {
-                "question": "If infants are on a ventilator or need intensive care, what is the appropriate nurse-to-infant ratio?",
-                "options": [
-                    "One-to-one (1:1)",
-                    "One-to-ten (1:10)",
-                    "One-to-eight (1:8)",
-                    "One-to-six (1:6)"
-                ],
-                "answer": "One-to-one (1:1)"
-            },
-            {
-                "question": "Which level of care facility applies to an infant weighing more than 1,500 grams, with gestational age over 32 weeks, and moderate illness/problems that resolve rapidly?",
-                "options": [
-                    "Level 2A",
-                    "Level 1 (Normal nursery)",
-                    "Level 3C",
-                    "Level 4"
-                ],
-                "answer": "Level 2A"
-            },
-            {
-                "question": "Which level of care facility applies to an infant weighing more than 1,500 grams and gestational age over 32 weeks who requires mechanical ventilation for 24 hours only?",
-                "options": [
-                    "Level 2B",
-                    "Level 1 (Normal nursery)",
-                    "Level 3C",
-                    "Outpatient clinic"
-                ],
-                "answer": "Level 2B"
-            },
-            {
-                "question": "Which infants can be placed on mechanical ventilation for 24 hours only?",
-                "options": [
-                    "Infants who need brief ventilatory support (such as for surfactant administration) and then improve rapidly",
-                    "Infants with complete organ failure who do not respond to treatment",
-                    "Healthy full-term babies with no respiratory issues",
-                    "Infants who are already discharged home"
-                ],
-                "answer": "Infants who need brief ventilatory support (such as for surfactant administration) and then improve rapidly"
-            },
-            {
-                "question": "Which level of care facility applies to an infant weighing more than 1,000 grams, gestational age over 28 weeks, and requiring mechanical ventilation for more than 24 hours?",
-                "options": [
-                    "Level 3A",
-                    "Level 1 (Normal nursery)",
-                    "Level 2A",
-                    "Well-baby clinic"
-                ],
-                "answer": "Level 3A"
-            },
-            {
-                "question": "What is the gestational age in Level 3B?",
-                "options": [
-                    "Around or less than 28 weeks (or extremely preterm / variable depending on local viability thresholds)",
-                    "Exactly 42 weeks",
-                    "Exactly 40 weeks",
-                    "Over 38 weeks"
-                ],
-                "answer": "Around or less than 28 weeks (or extremely preterm / variable depending on local viability thresholds)"
-            },
-            {
-                "question": "Which level of care facility applies to infants weighing less than 1,000 grams and less than 28 weeks of gestation who require ECMO (extracorporeal membrane oxygenation)?",
-                "options": [
-                    "Level 3C",
-                    "Level 1 (Normal nursery)",
-                    "Level 2A",
-                    "Postnatal ward"
-                ],
-                "answer": "Level 3C"
-            },
-            {
-                "question": "What are four handicaps or complications of prematurity?",
-                "options": [
-                    "Respiratory distress syndrome (RDS) due to immature lungs/surfactant deficiency, neonatal jaundice (hyperbilirubinemia) due to immature liver, hypothermia due to immature thermoregulation, and increased susceptibility to infection due to immature immune system",
-                    "High blood pressure in adulthood, baldness, dental cavities, and arthritis",
-                    "Sprained ankle, broken collarbone, myopia, and sunburn",
-                    "Increased muscle mass, early walking at two months, high hemoglobin, and immunity to all viruses"
-                ],
-                "answer": "Respiratory distress syndrome (RDS) due to immature lungs/surfactant deficiency, neonatal jaundice (hyperbilirubinemia) due to immature liver, hypothermia due to immature thermoregulation, and increased susceptibility to infection due to immature immune system"
-            },
-            {
-                "question": "What does \"RDS\" (Respiratory Distress Syndrome / HMD) stand for and specifically mean?",
-                "options": [
-                    "Respiratory distress syndrome / hyaline membrane disease, typically caused by surfactant deficiency in premature lungs",
-                    "Renal dialysis syndrome caused by kidney stones",
-                    "Retinal detachment syndrome caused by bright light",
-                    "Rheumatoid digestive syndrome caused by milk allergy"
-                ],
-                "answer": "Respiratory distress syndrome / hyaline membrane disease, typically caused by surfactant deficiency in premature lungs"
-            },
-            {
-                "question": "Why does a newborn with infection rapidly develop septicemia?",
-                "options": [
-                    "Because the newborn has an immature immune system and limited ability to localize infection",
-                    "Because the newborn drinks too much water",
-                    "Because the newborn sleeps too much",
-                    "Because the newborn has extra white blood cells"
-                ],
-                "answer": "Because the newborn has an immature immune system and limited ability to localize infection"
-            },
-            {
-                "question": "At what age does kidney (renal) filtration/function mature completely?",
-                "options": [
-                    "Around two years of age",
-                    "At one day of age",
-                    "At one week of age",
-                    "At ten years of age"
-                ],
-                "answer": "Around two years of age"
-            },
-            {
-                "question": "What is the most common cause of death in children under five years of age?",
-                "options": [
-                    "Respiratory infections / respiratory causes (such as pneumonia)",
-                    "Road traffic accidents only",
-                    "Heart disease in old age",
-                    "Sunstroke"
-                ],
-                "answer": "Respiratory infections / respiratory causes (such as pneumonia)"
-            },
-            {
-                "question": "What is the most common cause of death in neonates, especially preterm neonates?",
-                "options": [
-                    "Hypothermia (alongside prematurity complications and infection)",
-                    "High blood sugar",
-                    "Vitamin D toxicity",
-                    "Excess sleep"
-                ],
-                "answer": "Hypothermia (alongside prematurity complications and infection)"
-            },
-            {
-                "question": "Who is considered a high-risk neonate?",
-                "options": [
-                    "A full-term, healthy newborn with normal birth weight",
-                    "Any newborn with a higher-than-usual chance of morbidity or mortality due to prematurity, low birth weight, or perinatal/postnatal complications",
-                    "Only a newborn who requires surgical intervention immediately after birth",
-                    "Only a newborn delivered via cesarean section"
-                ],
-                "answer": "Any newborn with a higher-than-usual chance of morbidity or mortality due to prematurity, low birth weight, or perinatal/postnatal complications"
-            },
-            {
-                "question": "For what is the mortality rate being calculated in this context?",
-                "options": [
-                    "Maternal mortality rate",
-                    "Neonatal or perinatal mortality rate",
-                    "Adult hospital mortality rate",
-                    "Crude birth rate"
-                ],
-                "answer": "Neonatal or perinatal mortality rate"
-            },
-            {
-                "question": "What does classifying the neonate involve?",
-                "options": [
-                    "Categorizing newborns based on gestational age, birth weight, and clinical risk status",
-                    "Grouping newborns only by hospital room number",
-                    "Classifying infants only after six months of age",
-                    "Determining sex chromosomes only"
-                ],
-                "answer": "Categorizing newborns based on gestational age, birth weight, and clinical risk status"
-            },
-            {
-                "question": "What are the levels of care facilities for neonates?",
-                "options": [
-                    "Primary, secondary, and tertiary care levels",
-                    "Outpatient clinic and pharmacy only",
-                    "Emergency room and radiology unit only",
-                    "Home care and school health only"
-                ],
-                "answer": "Primary, secondary, and tertiary care levels"
-            },
-            {
-                "question": "For what condition or parameter is the rate being calculated?",
-                "options": [
-                    "Neonatal or perinatal mortality",
-                    "Blood glucose level",
-                    "Head circumference",
-                    "Oxygen saturation"
-                ],
-                "answer": "Neonatal or perinatal mortality"
-            },
-            {
-                "question": "If the timeframe is not specified, do you calculate based on early or late?",
-                "options": [
-                    "Early",
-                    "Late",
-                    "Neither early nor late",
-                    "Both equally at all times"
-                ],
-                "answer": "Early"
-            },
-            {
-                "question": "If it is left open/unspecified, what do you base the calculation on?",
-                "options": [
-                    "The standard or default definition/reference (such as worldwide or early period as defined)",
-                    "A random number chosen by the examiner",
-                    "Only surgical cases",
-                    "Only twin pregnancies"
-                ],
-                "answer": "The standard or default definition/reference (such as worldwide or early period as defined)"
-            },
-            {
-                "question": "If it is left unspecified, on a worldwide basis, how many weeks is viability defined at?",
-                "options": [
-                    "20 weeks",
-                    "28 weeks",
-                    "37 weeks",
-                    "40 weeks"
-                ],
-                "answer": "20 weeks"
-            },
-            {
-                "question": "When calculating a rate such as mortality or a proportion, how is it expressed relative to the total?",
-                "options": [
-                    "Number of affected/specific cases divided by the total number (and multiplied by 100 for percentage or 1,000 for rate per 1,000)",
-                    "Total number divided by the number of affected cases",
-                    "Number of affected cases added to the total number",
-                    "Subtracting the total from the affected cases"
-                ],
-                "answer": "Number of affected/specific cases divided by the total number (and multiplied by 100 for percentage or 1,000 for rate per 1,000)"
-            },
-            {
-                "question": "Who wants to participate in the competition right now?",
-                "options": [
-                    "Volunteers from the students (boys and girls)",
-                    "Only the instructor",
-                    "Only visiting guests",
-                    "No one in the hall"
-                ],
-                "answer": "Volunteers from the students (boys and girls)"
-            },
-            {
-                "question": "Why does a neonate or high-risk neonate have many problems?",
-                "options": [
-                    "Because of physiological and anatomical immaturity of organs and systems (such as lungs, liver, kidneys, skin, and immune system)",
-                    "Because neonates have fully mature organ systems at birth",
-                    "Because neonates never experience infections or temperature changes",
-                    "Because neonates do not need nursing care"
-                ],
-                "answer": "Because of physiological and anatomical immaturity of organs and systems (such as lungs, liver, kidneys, skin, and immune system)"
-            },
-            {
-                "question": "What does renal immaturity or renal problems in a neonate mean?",
-                "options": [
-                    "Reduced ability of the immature kidneys to filter waste and concentrate urine effectively",
-                    "Complete absence of both kidneys in all neonates",
-                    "Excessive kidney maturity causing hypertension in all cases",
-                    "Normal adult glomerular filtration rate at birth"
-                ],
-                "answer": "Reduced ability of the immature kidneys to filter waste and concentrate urine effectively"
-            },
-            {
-                "question": "What is the hemoglobin level, right?",
-                "options": [
-                    "Hemoglobin is an essential blood component measured in a CBC alongside platelets and white blood cells",
-                    "Hemoglobin is a white blood cell type",
-                    "Hemoglobin is a clotting factor found only in urine",
-                    "Hemoglobin is measured only in bone marrow"
-                ],
-                "answer": "Hemoglobin is an essential blood component measured in a CBC alongside platelets and white blood cells"
-            },
-            {
-                "question": "What are the platelet count and white blood cell count, right?",
-                "options": [
-                    "Platelets and white blood cells are core CBC parameters evaluated alongside hemoglobin",
-                    "Platelets fight viruses while white blood cells only clot blood",
-                    "White blood cells are absent in neonates",
-                    "Platelets are measured only by X-ray"
-                ],
-                "answer": "Platelets and white blood cells are core CBC parameters evaluated alongside hemoglobin"
-            },
-            {
-                "question": "What does \"differential\" mean in a CBC?",
-                "options": [
-                    "The breakdown/percentages of different types of white blood cells (such as neutrophils/bands/segmented, lymphocytes, monocytes, eosinophils, and basophils)",
-                    "The difference between arterial and venous blood pressure",
-                    "The total red blood cell volume only",
-                    "The patient's weight before and after feeding"
-                ],
-                "answer": "The breakdown/percentages of different types of white blood cells (such as neutrophils/bands/segmented, lymphocytes, monocytes, eosinophils, and basophils)"
-            },
-            {
-                "question": "How does the white blood cell \"army\" work?",
-                "options": [
-                    "Different white blood cell types respond to and defend against specific pathogens or triggers (such as bacteria, viruses, parasites, or allergens)",
-                    "All white blood cells perform the exact same single function",
-                    "White blood cells only exist in the digestive tract",
-                    "White blood cells work only during sleep"
-                ],
-                "answer": "Different white blood cell types respond to and defend against specific pathogens or triggers (such as bacteria, viruses, parasites, or allergens)"
-            },
-            {
-                "question": "Which white blood cell components/types are part of the differential?",
-                "options": [
-                    "Bands, segmented neutrophils, monocytes, lymphocytes, eosinophils, and basophils",
-                    "Red blood cells, platelets, and albumin",
-                    "Sodium, potassium, and calcium",
-                    "Insulin, glucagon, and cortisol"
-                ],
-                "answer": "Bands, segmented neutrophils, monocytes, lymphocytes, eosinophils, and basophils"
-            },
-            {
-                "question": "What is the function of these white blood cell components?",
-                "options": [
-                    "To recognize foreign invaders/antigens/microbes and mount an appropriate immune defense response",
-                    "To carry oxygen from the lungs to tissues",
-                    "To store calcium in bones",
-                    "To digest dietary fats in the stomach"
-                ],
-                "answer": "To recognize foreign invaders/antigens/microbes and mount an appropriate immune defense response"
-            },
-            {
-                "question": "When bacteria enter, which cells respond/come out to attack bacteria?",
-                "options": [
-                    "Neutrophils (bands and segmented neutrophils)",
-                    "Basophils only",
-                    "Red blood cells only",
-                    "Platelets only"
-                ],
-                "answer": "Neutrophils (bands and segmented neutrophils)"
-            },
-            {
-                "question": "If there is an allergic reaction, which cells are associated/respond?",
-                "options": [
-                    "Basophils",
-                    "Neutrophils only",
-                    "Reticulocytes only",
-                    "Osteoblasts only"
-                ],
-                "answer": "Basophils"
-            },
-            {
-                "question": "Should an antibiotic be given or not when bacterial infection/neutrophils are indicated?",
-                "options": [
-                    "Yes, antibiotic therapy is indicated when bacterial infection is present/suspected, while viral infections do not benefit from antibiotics",
-                    "Antibiotics should be given for every viral cold without exception",
-                    "Antibiotics are never used in bacterial infections",
-                    "Antibiotics cure parasitic worms directly"
-                ],
-                "answer": "Yes, antibiotic therapy is indicated when bacterial infection is present/suspected, while viral infections do not benefit from antibiotics"
-            },
-            {
-                "question": "If lymphocytes are elevated (suggesting a viral infection), do you give an antibiotic?",
-                "options": [
-                    "No, viral infections are not treated with antibiotics; supportive care is used unless a secondary bacterial infection occurs",
-                    "Yes, always give broad-spectrum antibiotics for every virus",
-                    "Yes, give double-dose antibiotics immediately",
-                    "Only give antibiotics if the child is sleeping"
-                ],
-                "answer": "No, viral infections are not treated with antibiotics; supportive care is used unless a secondary bacterial infection occurs"
-            },
-            {
-                "question": "What is the resulting value in the calculation?",
-                "options": [
-                    "Approximately 0.44 (above the 0.2 threshold)",
-                    "0.05",
-                    "0.01",
-                    "1.50"
-                ],
-                "answer": "Approximately 0.44 (above the 0.2 threshold)"
-            },
-            {
-                "question": "Didn't we say that if the band-to-neutrophil (I/T) ratio is 0.2 or more, it indicates bacterial infection?",
-                "options": [
-                    "Yes, a ratio of 0.2 or more indicates likely bacterial infection",
-                    "No, 0.2 or more rules out all infections",
-                    "No, the threshold is 50.0",
-                    "None of the above"
-                ],
-                "answer": "Yes, a ratio of 0.2 or more indicates likely bacterial infection"
-            },
-            {
-                "question": "So right now, does this child have a bacterial infection or not?",
-                "options": [
-                    "Yes, because the calculated ratio (around 0.44) is 0.2 or more",
-                    "No, because the ratio is zero",
-                    "Cannot be determined without age",
-                    "None of the above"
-                ],
-                "answer": "Yes, because the calculated ratio (around 0.44) is 0.2 or more"
-            },
-            {
-                "question": "What do you do for a respiratory infection in a young infant (under 6 months)?",
-                "options": [
-                    "Assess carefully and administer appropriate antibiotic coverage targeting relevant gram-positive/gram-negative and bacterial pathogens for that age group along with supportive care",
-                    "Ignore respiratory symptoms in infants under 6 months",
-                    "Give adult-strength medications without assessment",
-                    "Discharge immediately without follow-up"
-                ],
-                "answer": "Assess carefully and administer appropriate antibiotic coverage targeting relevant gram-positive/gram-negative and bacterial pathogens for that age group along with supportive care"
-            },
-            {
-                "question": "Haven't you heard about Amikin?",
-                "options": [
-                    "Yes, it is a known antibiotic used in hospital/clinical practice",
-                    "It is not used in medicine",
-                    "It is only a topical cream",
-                    "None of the above"
-                ],
-                "answer": "Yes, it is a known antibiotic used in hospital/clinical practice"
-            },
-            {
-                "question": "Why is using an agent like Amikin (second-line antibiotic) more cautious/serious?",
-                "options": [
-                    "Because it is used for stronger/resistant infections or specific clinical situations and carries risks such as nephrotoxicity (and ototoxicity), requiring kidney function monitoring and dose tracking",
-                    "Because it has zero side effects",
-                    "Because it is given only for mild seasonal allergies",
-                    "Because it acts only on hair follicles"
-                ],
-                "answer": "Because it is used for stronger/resistant infections or specific clinical situations and carries risks such as nephrotoxicity (and ototoxicity), requiring kidney function monitoring and dose tracking"
-            },
-            {
-                "question": "Why do you write Day 1, Day 2, Day 3 next to antibiotics/medications?",
-                "options": [
-                    "To track the duration of therapy because many antibiotic courses have a maximum duration (such as around 7–10 days) and prolonged exposure increases toxicity risk (such as nephrotoxicity)",
-                    "To decorate the patient chart",
-                    "Because medications expire after 3 minutes",
-                    "None of the above"
-                ],
-                "answer": "To track the duration of therapy because many antibiotic courses have a maximum duration (such as around 7–10 days) and prolonged exposure increases toxicity risk (such as nephrotoxicity)"
-            },
-            {
-                "question": "Who performs clearance of medications/substances from the body?",
-                "options": [
-                    "The kidneys (and liver/renal excretion)",
-                    "The fingernails",
-                    "The outer ear",
-                    "The eyebrows"
-                ],
-                "answer": "The kidneys (and liver/renal excretion)"
-            },
-            {
-                "question": "Does changing the regimen/antibiotic mean changing the type of antibiotic?",
-                "options": [
-                    "Yes, switching or escalating/changing the antibiotic agent when clinically indicated",
-                    "No, it means changing the color of the bedsheet",
-                    "No, it means stopping water intake only",
-                    "None of the above"
-                ],
-                "answer": "Yes, switching or escalating/changing the antibiotic agent when clinically indicated"
-            },
-            {
-                "question": "Which organ is the largest/most supported by brown fat?",
-                "options": [
-                    "The kidneys (and surrounding vessels/structures; in the context discussed, the kidneys are highlighted as a key organ supported by brown fat)",
-                    "The cornea of the eye",
-                    "The tooth enamel",
-                    "The gallbladder"
-                ],
-                "answer": "The kidneys (and surrounding vessels/structures; in the context discussed, the kidneys are highlighted as a key organ supported by brown fat)"
-            },
-            {
-                "question": "What happens to the body when fat stores (such as brown fat) are depleted?",
-                "options": [
-                    "The body loses a major source of heat production (thermal energy) and organ support/protection, increasing vulnerability to hypothermia",
-                    "The body immediately stops needing oxygen",
-                    "The body becomes immune to all cold",
-                    "Bones dissolve completely"
-                ],
-                "answer": "The body loses a major source of heat production (thermal energy) and organ support/protection, increasing vulnerability to hypothermia"
-            },
-            {
-                "question": "Why does the body use brown fat / to what end?",
-                "options": [
-                    "To generate heat (non-shivering thermogenesis / thermal energy) to maintain body temperature",
-                    "To produce red blood cells only",
-                    "To digest proteins in the colon",
-                    "To filter urine"
-                ],
-                "answer": "To generate heat (non-shivering thermogenesis / thermal energy) to maintain body temperature"
-            },
-            {
-                "question": "Why is a preterm infant more prone to hypothermia?",
-                "options": [
-                    "Because of a large surface-area-to-body-mass ratio, thin immature skin, little subcutaneous/brown fat, immature hypothalamic temperature control, lack of effective shivering, and less flexed posture",
-                    "Because preterm infants have excessive insulating fat",
-                    "Because preterm infants have higher metabolic heat reserves than full-term infants",
-                    "Because preterm infants sweat excessively like adults"
-                ],
-                "answer": "Because of a large surface-area-to-body-mass ratio, thin immature skin, little subcutaneous/brown fat, immature hypothalamic temperature control, lack of effective shivering, and less flexed posture"
-            },
-            {
-                "question": "What does \"large surface area in proportion to body mass\" mean?",
-                "options": [
-                    "A newborn has a relatively large body surface area compared to body weight, allowing faster heat exchange/loss with the environment",
-                    "The child is taller than an adult",
-                    "The child's head is smaller than a pinhead",
-                    "The child has no skin"
-                ],
-                "answer": "A newborn has a relatively large body surface area compared to body weight, allowing faster heat exchange/loss with the environment"
-            },
-            {
-                "question": "Do they (preterm infants/neonates) have wide skin pores or why do they lose heat/fluids easily?",
-                "options": [
-                    "Premature infants have thin, immature skin and high transepidermal water/heat loss rather than wide adult-like sweat pores",
-                    "They have thick calloused skin like palms",
-                    "They have waterproof scales",
-                    "None of the above"
-                ],
-                "answer": "Premature infants have thin, immature skin and high transepidermal water/heat loss rather than wide adult-like sweat pores"
-            },
-            {
-                "question": "When you are hot, what happens?",
-                "options": [
-                    "Sweating and vasodilation occur to help dissipate heat and cool the body",
-                    "Shivering begins immediately",
-                    "Hair stands on end to trap heat",
-                    "Body temperature drops below freezing immediately"
-                ],
-                "answer": "Sweating and vasodilation occur to help dissipate heat and cool the body"
-            },
-            {
-                "question": "When sweating occurs, what leaves/cools the body?",
-                "options": [
-                    "Heat (via evaporation of sweat) and fluid/electrolytes",
-                    "Solid bone tissue",
-                    "Teeth",
-                    "Hair follicles"
-                ],
-                "answer": "Heat (via evaporation of sweat) and fluid/electrolytes"
-            },
-            {
-                "question": "If someone loses fluids/heat continuously, does the body cool down or not?",
-                "options": [
-                    "It cools down (loses heat) if heat loss exceeds heat production",
-                    "It never loses heat under any condition",
-                    "It only heats up indefinitely",
-                    "None of the above"
-                ],
-                "answer": "It cools down (loses heat) if heat loss exceeds heat production"
-            },
-            {
-                "question": "What is the second factor/reason for heat loss or vulnerability in preterm infants?",
-                "options": [
-                    "Thin immature skin layers / limited subcutaneous fat / thermoregulatory immaturity",
-                    "Excessive muscle mass",
-                    "High body fat percentage",
-                    "Adult-level sweating mechanisms"
-                ],
-                "answer": "Thin immature skin layers / limited subcutaneous fat / thermoregulatory immaturity"
-            },
-            {
-                "question": "What else contributes to hypothermia / heat loss?",
-                "options": [
-                    "Immature hypothalamus, lack of shivering mechanism, and extended (less flexed) posture that increases exposed surface area",
-                    "High ambient incubator warmth",
-                    "Dry warm blankets",
-                    "Skin-to-skin kangaroo care"
-                ],
-                "answer": "Immature hypothalamus, lack of shivering mechanism, and extended (less flexed) posture that increases exposed surface area"
-            },
-            {
-                "question": "What does hibernation mean?",
-                "options": [
-                    "A state of inactivity and lowered metabolic rate/body temperature used by certain animals during cold/winter periods",
-                    "A surgical procedure on the heart",
-                    "A type of blood transfusion",
-                    "A respiratory virus"
-                ],
-                "answer": "A state of inactivity and lowered metabolic rate/body temperature used by certain animals during cold/winter periods"
-            },
-            {
-                "question": "Why are hibernating animals inactive during cold periods?",
-                "options": [
-                    "To conserve energy and metabolic resources when environmental temperatures are low and food is scarce",
-                    "Because they are running a marathon",
-                    "Because they have high fever",
-                    "None of the above"
-                ],
-                "answer": "To conserve energy and metabolic resources when environmental temperatures are low and food is scarce"
-            },
-            {
-                "question": "If you are cold as a human, what do you do?",
-                "options": [
-                    "Put on warmer clothing, seek a warm environment, move/shiver, or have a warm drink",
-                    "Stand naked in cold wind",
-                    "Pour ice water over yourself",
-                    "Open all windows in winter"
-                ],
-                "answer": "Put on warmer clothing, seek a warm environment, move/shiver, or have a warm drink"
-            },
-            {
-                "question": "Does a newborn/preterm infant have these voluntary and mature thermoregulatory mechanisms?",
-                "options": [
-                    "No, infants cannot adjust clothing or environment themselves and have immature thermoregulation and minimal/absent shivering",
-                    "Yes, a newborn can put on a sweater and turn on a heater independently",
-                    "Yes, a newborn shivers vigorously like an adult",
-                    "None of the above"
-                ],
-                "answer": "No, infants cannot adjust clothing or environment themselves and have immature thermoregulation and minimal/absent shivering"
-            },
-            {
-                "question": "Isn't infection supposed to raise temperature; how can a neonate have hypothermia with infection? Who can answer?",
-                "options": [
-                    "Neonates—especially preterm or seriously ill neonates—often have an immature immune and thermoregulatory response, so sepsis/infection commonly presents with hypothermia (or temperature instability) rather than fever",
-                    "Infection never causes hypothermia in neonates",
-                    "Only adults get hypothermia from infection",
-                    "Temperature never changes during infection"
-                ],
-                "answer": "Neonates—especially preterm or seriously ill neonates—often have an immature immune and thermoregulatory response, so sepsis/infection commonly presents with hypothermia (or temperature instability) rather than fever"
-            },
-            {
-                "question": "Are there specific methods/mechanisms of heat loss that cause a child to lose heat?",
-                "options": [
-                    "Yes: evaporation, conduction, convection, and radiation",
-                    "No, heat only leaves through the eyes",
-                    "No, heat is never lost",
-                    "None of the above"
-                ],
-                "answer": "Yes: evaporation, conduction, convection, and radiation"
-            },
-            {
-                "question": "Such as what methods of heat loss, kids?",
-                "options": [
-                    "Evaporation, conduction, convection, and radiation",
-                    "Filtration, osmosis, and diffusion",
-                    "Transcription, translation, and replication",
-                    "None of the above"
-                ],
-                "answer": "Evaporation, conduction, convection, and radiation"
-            },
-            {
-                "question": "Does a scenario-based question require a student who understands or a student who merely memorizes?",
-                "options": [
-                    "A student who understands and can apply concepts to clinical scenarios",
-                    "A student who only memorizes without understanding",
-                    "Neither understanding nor knowledge",
-                    "None of the above"
-                ],
-                "answer": "A student who understands and can apply concepts to clinical scenarios"
-            },
-            {
-                "question": "What would you tell a student asking if the exact same questions are repeated?",
-                "options": [
-                    "Study the lecture topics thoroughly and understand the concepts and mechanisms so you can answer both direct and scenario-based questions",
-                    "Do not study at all",
-                    "Memorize only one word",
-                    "None of the above"
-                ],
-                "answer": "Study the lecture topics thoroughly and understand the concepts and mechanisms so you can answer both direct and scenario-based questions"
-            },
-            {
-                "question": "What does radiation mean in heat transfer/loss?",
-                "options": [
-                    "Transfer of heat through electromagnetic waves/air between surfaces that are not in direct physical contact (e.g., heat loss to cold walls/windows or heat gain from a radiant warmer)",
-                    "Direct physical touch between two solid objects",
-                    "Evaporation of liquid water into vapor",
-                    "Blood clotting in vessels"
-                ],
-                "answer": "Transfer of heat through electromagnetic waves/air between surfaces that are not in direct physical contact (e.g., heat loss to cold walls/windows or heat gain from a radiant warmer)"
-            },
-            {
-                "question": "What do you do to warm up using convection?",
-                "options": [
-                    "Circulate/provide warm air (such as a warm incubator/environment without cold drafts) to transfer heat to the infant",
-                    "Blow cold air directly onto the infant",
-                    "Open windows to cold wind",
-                    "Use ice packs"
-                ],
-                "answer": "Circulate/provide warm air (such as a warm incubator/environment without cold drafts) to transfer heat to the infant"
-            },
-            {
-                "question": "When does surfactant activation return/increase again?",
-                "options": [
-                    "Around 34–38 weeks of gestation (maturing/activating again near term)",
-                    "At 2 weeks of gestation",
-                    "Never after birth",
-                    "Only after 10 years of age"
-                ],
-                "answer": "Around 34–38 weeks of gestation (maturing/activating again near term)"
-            },
-            {
-                "question": "What is the gastric emptying time for breast milk?",
-                "options": [
-                    "One and a half hours (1.5 hours)",
-                    "Three hours (3 hours)",
-                    "Six hours (6 hours)",
-                    "Fifteen minutes"
-                ],
-                "answer": "One and a half hours (1.5 hours)"
-            },
-            {
-                "question": "How do we determine whether a neonate is AGA, SGA, or LGA?",
-                "options": [
-                    "By plotting weight/growth measurements on a growth chart/percentile curve for gestational age",
-                    "By measuring only blood sugar",
-                    "By counting the number of cries in the first minute",
-                    "By checking the mother's height only"
-                ],
-                "answer": "By plotting weight/growth measurements on a growth chart/percentile curve for gestational age"
-            },
-            {
-                "question": "What does \"viability\" mean?",
-                "options": [
-                    "The duration or period during which the fetus/newborn can survive outside the uterus",
-                    "The total number of fetal deaths after 20 weeks of gestation",
-                    "The baby's birth weight at full term",
-                    "The frequency of heartbeats per minute"
-                ],
-                "answer": "The duration or period during which the fetus/newborn can survive outside the uterus",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Growth and Development",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease is called:",
-                "options": [
-                    "Incubation period",
-                    "Communicability period",
-                    "Latent period",
-                    "None"
-                ],
-                "answer": "Incubation period",
-                "repeatCount": 7,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Quizzes",
-                    "Mid-Term 2024 (Summer)",
-                    "Mid-term 2024 (Second term)",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Which of the following is a Live attenuated virus vaccine?",
-                "options": [
-                    "MMR",
-                    "DPT",
-                    "DT",
-                    "Typhoid"
-                ],
-                "answer": "MMR"
-            },
-            {
-                "question": "A newborn born by elective caesarian section under general anesthesia. He is in 20th percentile in intrauterine growth chart. Which of the following is the classification of this newborn by using intrauterine growth chart?",
-                "options": [
-                    "He is small for gestational age",
-                    "He is appropriate for gestational age",
-                    "He is very low birth weight",
-                    "He is extremely low birth weight"
-                ],
-                "answer": "He is appropriate for gestational age"
-            },
-            {
-                "question": "A 30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. The neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
-                "options": [
-                    "Lack of surfactant",
-                    "Bronchial spasm",
-                    "Pulmonary overload",
-                    "Immature bronchioles"
-                ],
-                "answer": "Lack of surfactant"
-            },
-            {
-                "question": "An infant whose birth weight is between 1,500-2,499 grams, regardless of gestational age, is classified as:",
-                "options": [
-                    "Very low birth weight",
-                    "Moderate low birth weight",
-                    "Extremely low birth weight",
-                    "Mild low birth weight"
-                ],
-                "answer": "Moderate low birth weight",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Quizzes",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks why her infant needs the injection. What best response should the nurse provide?",
-                "options": [
-                    "\"The vitamin K will protect your newborn from being jaundiced.\"",
-                    "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
-                    "\"Your newborn needs vitamin K to develop immunity.\"",
-                    "\"Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""
-                ],
-                "answer": "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.\"",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "_ is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
-                "options": [
-                    "Gavage Feeding",
-                    "NNS",
-                    "Trophic feeding",
-                    "Fortified feeding"
-                ],
-                "answer": "Trophic feeding"
-            },
-            {
-                "question": "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. A nurse caring for this neonate would anticipate which of the following interventions?",
-                "options": [
-                    "Feeding neonate every 2 to 3 hours",
-                    "Phototherapy",
-                    "Switch from breastfeeding to bottle feeding",
-                    "Assess red blood cell count"
-                ],
-                "answer": "Feeding neonate every 2 to 3 hours",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with \\beta-thalassemia?",
-                "options": [
-                    "Promote physical therapy to prevent bone changes",
-                    "Promote compliance with transfusion and chelation therapy",
-                    "Foster the family's adjustment to the acute illness",
-                    "Teach family to prevent tissue deoxygenation"
-                ],
-                "answer": "Promote compliance with transfusion and chelation therapy",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Quizzes",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Nursing interventions for \\beta-thalassemia include all EXCEPT:",
-                "options": [
-                    "Promoting infection prevention",
-                    "Monitoring for transfusion reactions",
-                    "Encouraging physical therapy and rest",
-                    "Administering aspirin to reduce iron overload"
-                ],
-                "answer": "Administering aspirin to reduce iron overload"
-            },
-            {
-                "question": "The most common manifestations of \\beta-Thalassemia Major are the following EXCEPT:",
-                "options": [
-                    "Markedly enlarged spleen",
-                    "Decrease ferritin level",
-                    "Hemosiderosis",
-                    "Enlarged head and maxilla"
-                ],
-                "answer": "Decrease ferritin level",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Select the option that stimulates the formation of antibodies:",
-                "options": [
-                    "Antibodies",
-                    "Antibiotic",
-                    "Antigen",
-                    "Antibiol"
-                ],
-                "answer": "Antigen"
-            },
-            {
-                "question": "One of the following type of immunity in which antibodies are produced after recovery from sickness:",
-                "options": [
-                    "Natural active immunity",
-                    "Artificial passive immunity",
-                    "Artificial active immunity",
-                    "Natural passive immunity"
-                ],
-                "answer": "Natural active immunity"
-            },
-            {
-                "question": "One of the following type of immunity in which antibodies are produced as a result from vaccination is known as:",
-                "options": [
-                    "Artificial active immunity",
-                    "Natural active immunity",
-                    "Artificial passive immunity",
-                    "Natural passive immunity"
-                ],
-                "answer": "Artificial active immunity"
-            },
-            {
-                "question": "The following sign indicates that the infant is sick:",
-                "options": [
-                    "Delivery by Caesarean section",
-                    "Birth weight of 1500 g (or less)",
-                    "Apnoea",
-                    "Preterm delivery"
-                ],
-                "answer": "Apnoea"
-            },
-            {
-                "question": "The weight of a 4 years old child is:",
-                "options": [
-                    "6 kg",
-                    "14 kg",
-                    "10 kg",
-                    "16 kg"
-                ],
-                "answer": "16 kg"
-            },
-            {
-                "question": "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly prevailed in children from _ of age.",
-                "options": [
-                    "2-6 months",
-                    "6-24 months",
-                    "4-6 years",
-                    "2-4 years"
-                ],
-                "answer": "6-24 months",
-                "repeatCount": 4,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "The following are manifestations of \\beta-thalassemia major EXCEPT:",
-                "options": [
-                    "Hemochromatosis",
-                    "Hemosiderosis",
-                    "Enlarged head and maxilla",
-                    "Decrease serum ferritin"
-                ],
-                "answer": "Decrease serum ferritin"
-            },
-            {
-                "question": "For which of the following reasons would a nurse report to the neonatologist that a newborn appears to be preterm?",
-                "options": [
-                    "Newborn has a square window angle of 90",
-                    "Newborn has popliteal angle of 90",
-                    "Newborn has leathery and cracked skin",
-                    "Newborn has pronounced plantar creases"
-                ],
-                "answer": "Newborn has a square window angle of 90"
-            },
-            {
-                "question": "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks why her newborn infant needs the injection. The best response by the nurse would be:",
-                "options": [
-                    "\"Your infant needs vitamin K to develop immunity.\"",
-                    "\"The vitamin K will protect your infant from being jaundiced.\"",
-                    "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"",
-                    "\"Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""
-                ],
-                "answer": "\"Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding.\"",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expect to find?",
-                "options": [
-                    "Closed anterior fontanel and open posterior fontanel",
-                    "Open anterior fontanel and closed posterior fontanel",
-                    "Closed anterior and posterior fontanels",
-                    "Open anterior and posterior fontanels"
-                ],
-                "answer": "Closed anterior and posterior fontanels",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The nurse provides home care instruction to the mother of a child with chicken pox about preventing transmission of the virus. Which instruction should the nurse include?",
-                "options": [
-                    "Isolate the child until the skin vesicles have dried and crusted",
-                    "Ensure that the child uses specific single-use utensils",
-                    "Bring all household members to the clinic immediately for varicella vaccine",
-                    "Ask the health care provider for a prescription for antibiotics for all household members"
-                ],
-                "answer": "Isolate the child until the skin vesicles have dried and crusted"
-            },
-            {
-                "question": "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of which stage of kernicterus?",
-                "options": [
-                    "Stage I",
-                    "Stage II",
-                    "Stage III",
-                    "Stage IV"
-                ],
-                "answer": "Stage I",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Second term) - absentees",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increased ferritin level. What should the nurse give for her to prevent complication?",
-                "options": [
-                    "Ringer lactate",
-                    "Iron supplement",
-                    "Deferoxamine",
-                    "Sodium chloride"
-                ],
-                "answer": "Deferoxamine"
-            },
-            {
-                "question": "A 8-year-old child was diagnosed with heart failure. Which of the following shows that he is strictly following the directed therapeutic regimen?",
-                "options": [
-                    "Daily use of an antibiotic",
-                    "Normal weight for age",
-                    "Pulse rate less than 50 beats/minute",
-                    "Elevation in red blood cell (RBC) count"
-                ],
-                "answer": "Normal weight for age"
-            },
-            {
-                "question": "A child presents with mild fever, lymphadenopathy, and a maculopapular rash that started on the face and spread downward. What is the most likely diagnosis?",
-                "options": [
-                    "Measles",
-                    "Chickenpox",
-                    "Rubella",
-                    "Scarlet fever"
-                ],
-                "answer": "Rubella",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-term 2024 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/min is having labored breathing. Next step in management is:",
-                "options": [
-                    "Start positive pressure ventilation",
-                    "Start chest compression",
-                    "Deep pharyngeal suction",
-                    "Continuous positive airway pressure (CPAP)"
-                ],
-                "answer": "Continuous positive airway pressure (CPAP)",
-                "repeatCount": 7,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Respiratory Distress Syndrome (RDS) has many causes?",
-                "options": [
-                    "Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause",
-                    "No, RDS has only one cause",
-                    "RDS only occurs in full-term infants",
-                    "Surfactant deficiency never causes RDS"
-                ],
-                "answer": "Yes, RDS has multiple causes, although prematurity causing surfactant deficiency is the main cause"
-            },
-            {
-                "question": "If lung maturity is complete, will it decrease?",
-                "options": [
-                    "No, it becomes active",
-                    "Yes, surfactant production stops completely",
-                    "It turns into hyaline membrane disease",
-                    "It disappears before birth"
-                ],
-                "answer": "No, it becomes active"
-            },
-            {
-                "question": "Should I listen to her or listen to you?",
-                "options": [
-                    "Listen to the student asking a relevant scientific question",
-                    "Ignore all students during the lecture",
-                    "Only listen to students sitting in the front row",
-                    "Stop the lecture completely"
-                ],
-                "answer": "Listen to the student asking a relevant scientific question"
-            },
-            {
-                "question": "So should I listen to her or what?",
-                "options": [
-                    "Listen to her question and answer it scientifically",
-                    "End the session immediately",
-                    "Ask her to leave without answering",
-                    "Change the topic without addressing the question"
-                ],
-                "answer": "Listen to her question and answer it scientifically"
-            },
-            {
-                "question": "Why does a pregnant mother who is going to deliver at term need an antenatal corticosteroid (such as betamethasone or dexamethasone) injection?",
-                "options": [
-                    "To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness",
-                    "To stop labor permanently",
-                    "To increase maternal blood sugar only",
-                    "Because a term infant always lacks surfactant"
-                ],
-                "answer": "To prepare and stimulate the fetal body/lungs as if under stress to enhance surfactant maturity and readiness"
-            },
-            {
-                "question": "So why wouldn't I give it when indicated?",
-                "options": [
-                    "Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth",
-                    "Because it always harms the fetus",
-                    "Because it prevents normal delivery",
-                    "Because it has no effect on fetal readiness"
-                ],
-                "answer": "Because giving antenatal corticosteroids when indicated helps prepare the fetus and reduce the risk of respiratory distress at birth"
-            },
-            {
-                "question": "Why is an infant born with a congenital problem even when conditions appear normal?",
-                "options": [
-                    "The exact cause may be unknown or multifactorial despite normal expectations",
-                    "It is always caused by poor maternal nutrition alone",
-                    "It only happens after the first month of life",
-                    "It can always be prevented by antibiotics"
-                ],
-                "answer": "The exact cause may be unknown or multifactorial despite normal expectations"
-            },
-            {
-                "question": "Who is the highest-ranking person who will come to you after that in the pediatric department?",
-                "options": [
-                    "No one above the head of the pediatric department within the department hierarchy",
-                    "The resident doctor",
-                    "The intern nurse",
-                    "The ward clerk"
-                ],
-                "answer": "No one above the head of the pediatric department within the department hierarchy"
-            },
-            {
-                "question": "What do you say to it (the endotracheal/tracheal tube and positioning)?",
-                "options": [
-                    "Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol",
-                    "Leave the tube unsecured without checking position",
-                    "Remove the tube immediately after insertion",
-                    "Ignore lung lobe anatomy"
-                ],
-                "answer": "Adjust positioning and suctioning/care properly according to lung lobes and clinical protocol"
-            },
-            {
-                "question": "The lung has an upper lobe and a _ lobe.",
-                "options": [
-                    "Lower lobe",
-                    "Middle-only lobe",
-                    "Gastric lobe",
-                    "Hepatic lobe"
-                ],
-                "answer": "Lower lobe"
-            },
-            {
-                "question": "Why do I give it in the second mode (SIMV)?",
-                "options": [
-                    "Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator",
-                    "To prevent the infant from breathing on their own forever",
-                    "To turn off the oxygen sensor",
-                    "To cause barotrauma intentionally"
-                ],
-                "answer": "Because synchronized intermittent mandatory ventilation coordinates with the infant's breath so the infant does not fight the ventilator"
-            },
-            {
-                "question": "My ventilator parameters are set for how long / based on what?",
-                "options": [
-                    "Set according to the infant's clinical condition and reassessed/adjusted as needed",
-                    "Fixed once for the entire life of the infant",
-                    "Chosen randomly without assessment",
-                    "Independent of oxygen and respiratory status"
-                ],
-                "answer": "Set according to the infant's clinical condition and reassessed/adjusted as needed"
-            },
-            {
-                "question": "What are the four main parameters of a mechanical ventilator?",
-                "options": [
-                    "FiO2, respiratory rate, pressure, and mode",
-                    "Heart rate, temperature, blood pressure, and weight",
-                    "Hemoglobin, bilirubin, glucose, and sodium",
-                    "Tidal volume only, humidity, alarm, and battery"
-                ],
-                "answer": "FiO2, respiratory rate, pressure, and mode"
-            },
-            {
-                "question": "What percentage of oxygen is in the room air around us?",
-                "options": [
-                    "21%",
-                    "50%",
-                    "78%",
-                    "100%"
-                ],
-                "answer": "21%"
-            },
-            {
-                "question": "Which mode do I put on which patient?",
-                "options": [
-                    "Choose the mode based on the infant's clinical condition and ability to breathe spontaneously",
-                    "Always use the same mode for every infant regardless of condition",
-                    "Use CPAP when full mandatory ventilation is required",
-                    "Use CMV when the infant only needs continuous positive airway pressure"
-                ],
-                "answer": "Choose the mode based on the infant's clinical condition and ability to breathe spontaneously"
-            },
-            {
-                "question": "Is it difficult, easy, or okay?",
-                "options": [
-                    "It becomes clear and manageable once broken down step by step with clinical examples",
-                    "Impossible to understand for nursing students",
-                    "Unrelated to pediatric nursing care",
-                    "Only theoretical with no bedside value"
-                ],
-                "answer": "It becomes clear and manageable once broken down step by step with clinical examples"
-            },
-            {
-                "question": "So it means hypoglycemia in a full-term infant is below what level?",
-                "options": [
-                    "Below 40 mg/dL",
-                    "Below 10 mg/dL",
-                    "Above 80 mg/dL",
-                    "Equal to 120 mg/dL"
-                ],
-                "answer": "Below 40 mg/dL"
-            },
-            {
-                "question": "Should I stop the IV infusion (IVI) now?",
-                "options": [
-                    "No, do not stop until blood glucose stabilizes across at least three consecutive readings",
-                    "Yes, stop after a single reading",
-                    "Stop immediately before checking blood glucose",
-                    "Stop as soon as the infant cries once"
-                ],
-                "answer": "No, do not stop until blood glucose stabilizes across at least three consecutive readings"
-            },
-            {
-                "question": "What else among the things that cause pathological jaundice?",
-                "options": [
-                    "Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising",
-                    "Normal breast milk feeding on day three alone",
-                    "Normal physiological liver immaturity resolving normally",
-                    "Adequate hydration and normal feeding"
-                ],
-                "answer": "Blood group / ABO or Rh incompatibility, hemolytic processes, infection, or large hematomas/bruising"
-            },
-            {
-                "question": "What happens in blood group or Rh incompatibility?",
-                "options": [
-                    "Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice",
-                    "Red blood cells increase in number without breakdown",
-                    "Bilirubin drops to zero immediately",
-                    "The liver stops producing bile salts permanently"
-                ],
-                "answer": "Maternal antibodies can cross and cause red blood cell breakdown (hemolysis), leading to increased bilirubin and pathological jaundice"
-            },
-            {
-                "question": "What is the purpose of this device (transcutaneous bilirubinometer) for infants?",
-                "options": [
-                    "To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time",
-                    "To deliver mechanical ventilation breaths",
-                    "To measure blood glucose intravenously",
-                    "To administer phototherapy light"
-                ],
-                "answer": "To screen/measure bilirubin non-invasively without frequent painful heel/blood pricks every time"
-            },
-            {
-                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most frequent is:",
-                "options": [
-                    "Kyphosis",
-                    "Osteoporosis",
-                    "Dactylitis",
-                    "Bone marrow hyperplasia"
-                ],
-                "answer": "Dactylitis",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is................, which occurs primarily in young children ages 6 months to 2 years.",
-                "options": [
-                    "Bone marrow hyperplasia",
-                    "Dactylitis",
-                    "Osteoporosis",
-                    "Kyphosis"
-                ],
-                "answer": "Dactylitis",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The time that elapses between the invasion of microorganism and the appearance of signs and symptoms of the disease",
-                "options": [
-                    "Communicability period",
-                    "Incubation period",
-                    "Latent period",
-                    "None"
-                ],
-                "answer": "Incubation period",
-                "repeatCount": 7,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Quizzes",
-                    "Mid-Term 2024 (Summer)",
-                    "Mid-term 2024 (Second term)",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": ".........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or preterm formula preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable.",
-                "options": [
-                    "Gavage Feeding",
-                    "NNS",
-                    "Trophic feeding",
-                    "Fortified feeding"
-                ],
-                "answer": "Trophic feeding",
-                "repeatCount": 4,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (First term)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Preventing mucosal atrophy and may be given by gavage as soon as the infant is medically stable",
-                "options": [
-                    "NNS",
-                    "Gavage Feeding",
-                    "Trophic feeding",
-                    "Fortified feeding"
-                ],
-                "answer": "Trophic feeding",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Iron Deficiency Anemia is caused by an inadequate supply or loss of iron and it is mostly in children prevailed from.......of age.",
-                "options": [
-                    "2-6 months",
-                    "6-24months",
-                    "2-4years",
-                    "4-6years"
-                ],
-                "answer": "6-24months",
-                "repeatCount": 4,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "The following reasons would a nurse report to the neonatologist that a newborn appears to be preterm",
-                "options": [
-                    "Newborn has a square window angle of 90°",
-                    "Newborn has popliteal angle of 90°",
-                    "Newborn has leathery and cracked skin",
-                    "Newborn has pronounced plantar creases"
-                ],
-                "answer": "Newborn has a square window angle of 90°",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A nurse prepares to administer a vitamin K injection to a newborn infant. The mother asks the nurse why her newborn infant needs the injection. The best response by the nurse would be:",
-                "options": [
-                    "Your infant needs vitamin K to develop immunity",
-                    "The vitamin K will protect your infant from being jaundiced",
-                    "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding",
-                    "Newborn infants have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel."
-                ],
-                "answer": "Newborn infants are deficient in vitamin K, and this injection prevents your infant from abnormal bleeding",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A parent brings a toddler, age 19 months, to the clinic for a regular check-up. When palpating the toddler's fontanels, what should the nurse expects to find?",
-                "options": [
-                    "Closed anterior fontanel and open posterior fontanel",
-                    "Open anterior and fontanel and closed posterior fontanel",
-                    "Closed anterior and posterior fontanels",
-                    "Open anterior and posterior fontanels"
-                ],
-                "answer": "Closed anterior and posterior fontanels",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Poor Moro reflex, poor feeding, vomiting, high-pitched cry, decreased tone and lethargy are all characteristics of stage .... kernicterus",
-                "options": [
-                    "I",
-                    "II",
-                    "III",
-                    "IV"
-                ],
-                "answer": "I",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Second term) - absentees",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Girl came to the hospital with thalassemia. She is given blood transfusion every 3 weeks. She came to hospital for blood transfusion and the doctor ordered lab investigation before administration; He found on results increase ferritin level. What should the nurse give for her to prevent complication?",
-                "options": [
-                    "Iron supplement",
-                    "Ringer lactate",
-                    "Sodium chloride",
-                    "Deferoxamine"
-                ],
-                "answer": "Deferoxamine",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Second term) - absentees",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Which of the following does the nurse recognize as an appropriate nursing objective when caring for the child with B-thalassemia?",
-                "options": [
-                    "Promote physical therapy to prevent bone changes",
-                    "Promote compliance with transfusion and chelation therapy",
-                    "Foster the family's adjustment to the acute illness",
-                    "Teach family to prevent tissue deoxygenation"
-                ],
-                "answer": "Promote compliance with transfusion and chelation therapy",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Quizzes",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "30 weeks of gestational age preterm is admitted to the neonatal intensive care unit 2 hours. the neonate starts to have grunting tachypnea, and nasal flaring. Which of the following is responsible factors for diagnosis of the premature?",
-                "options": [
-                    "Bronchial spasm",
-                    "Lack of surfactant",
-                    "Immature bronchioles",
-                    "Pulmonary over load"
-                ],
-                "answer": "Lack of surfactant",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-term 2022 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "An infant whose birth weight is between 1.500-2.499 grams, regardless of gestational age they are classified as:",
-                "options": [
-                    "moderate low birth weight",
-                    "Very low birth weight",
-                    "mild low birth weight",
-                    "Extremely low birth weight"
-                ],
-                "answer": "moderate low birth weight",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Quizzes",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The nurse prepares to administer a vitamin K injection to a newborn, and the mother asks the nurse why her infant needs the injection. What best response should the nurse provide?",
-                "options": [
-                    "The vitamin K will protect your newborn from being jaundiced\".",
-                    "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
-                    "\"Your newborn needs vitamin K to develop immunity\".",
-                    "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the bowel.\""
-                ],
-                "answer": "\"Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding\".",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "The nurse prepares to administer a vitamin K injection to a newborn, and mother asks the nurse why her infant needs the injection. What best response should nurse provide?",
-                "options": [
-                    "Vitamin K will protect your newborn from being jaundiced",
-                    "Newborns have sterile bowels, and vitamin K promotes growth of bacteria in bowel",
-                    "Newborn needs vitamin K to develop immunity",
-                    "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding"
-                ],
-                "answer": "Newborns are deficient in vitamin K & this injection prevents newborns from bleeding",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has a yellowish tint to the skin of the face. The mother is breastfeeding her newborn. nurse caring for this neonate would anticipate which of the following interventions?",
-                "options": [
-                    "Phototherapy",
-                    "Feeding neonate every 2 to 3 hours",
-                    "Assess red blood cell count",
-                    "Switch from breastfeeding to bottle feeding"
-                ],
-                "answer": "Feeding neonate every 2 to 3 hours",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "...........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or formula preventing mucosal atrophy and may be given by gavage as soon as the infant is stable",
-                "options": [
-                    "NNS",
-                    "Trophic feeding",
-                    "Gavage Feeding",
-                    "Fortified feeding"
-                ],
-                "answer": "Trophic feeding",
-                "repeatCount": 4,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (First term)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
-                "options": [
-                    "Phototherapy",
-                    "Feeding neonate every 2 to 3 hours",
-                    "Assess red blood cell count",
-                    "Switch from breastfeeding to bottle feeding"
-                ],
-                "answer": "Feeding neonate every 2 to 3 hours",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
-                "options": [
-                    "Start positive pressure ventilation",
-                    "Continuous positive airway pressure",
-                    "Start chest compression",
-                    "Deep pharyngeal suction"
-                ],
-                "answer": "Continuous positive airway pressure",
-                "repeatCount": 7,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
-                "options": [
-                    "Bone marrow hyperplasia",
-                    "Dactylitis",
-                    "Osteoporosis",
-                    "Kyphosis"
-                ],
-                "answer": "Dactylitis",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The most common manifestations of beta-Thalassemia Major are:",
-                "options": [
-                    "Markedly enlarged spleen",
-                    "Enlarged head and maxilla",
-                    "Hemosiderosis",
-                    "All of the above"
-                ],
-                "answer": "All of the above",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Kangaroo mother care is:",
-                "options": [
-                    "A natural way of caring for infants",
-                    "Expensive way of providing infant care",
-                    "Only useful in poor countries",
-                    "Only used in intensive care units of large hospitals"
-                ],
-                "answer": "A natural way of caring for infants",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A term newborn with clear airways correctly positioned and heart rate above 100/min is having labored breathing. The next step in management is:",
-                "options": [
-                    "Start positive pressure ventilation",
-                    "Start chest compression",
-                    "Continuous positive airway pressure",
-                    "Deep pharyngeal suction"
-                ],
-                "answer": "Continuous positive airway pressure",
-                "repeatCount": 7,
-                "repeatedIn": [
-                    "Final 2024 (First term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent problems, occurring primarily in young children aged 6 months to 2 years, is:",
-                "options": [
-                    "Kyphosis",
-                    "Hand-and-foot syndrome",
-                    "Osteoporosis",
-                    "Bone marrow hyperplasia"
-                ],
-                "answer": "Hand-and-foot syndrome",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Active immunity is:",
-                "options": [
-                    "Antibodies obtained from others",
-                    "Antibodies produced by the body itself",
-                    "Only temporary",
-                    "Only through breast milk"
-                ],
-                "answer": "Antibodies produced by the body itself",
-                "repeatCount": 8,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate",
-                    "Communicable Disease",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Artificial passive immunity means:",
-                "options": [
-                    "Antibodies obtained through injection of serum",
-                    "Antibodies produced after infection",
-                    "Antibodies transferred through placenta",
-                    "Immunity without antibodies"
-                ],
-                "answer": "Antibodies obtained through injection of serum",
-                "repeatCount": 8,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2024 (Summer)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate",
-                    "Communicable Disease",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Iron deficiency anemia is caused by an inadequate supply or loss of iron and is most prevalent in children of age:",
-                "options": [
-                    "2-6 months",
-                    "6-24 months",
-                    "2-4 years",
-                    "4-6 years"
-                ],
-                "answer": "6-24 months",
-                "repeatCount": 4,
-                "repeatedIn": [
-                    "Mid-Term 2024 (Summer)",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "The nurse prepares to administer a vitamin K injection to a newborn. When the parent asks why the infant needs the injection, the best response should be:",
-                "options": [
-                    "The vitamin K will protect your newborn from being jaundiced",
-                    "Fetus needs vitamin K to develop immunity",
-                    "Newborns have sterile bowels, and vitamin K promotes the growth of bacteria in the intestines",
-                    "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding"
-                ],
-                "answer": "Newborns are deficient in vitamin K, and the injection prevents your newborn from bleeding",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2024 (Summer)",
-                    "High Risk Neonate",
-                    "Midterm Summer Pediatric 2025",
-                    "Final Summer Pediatric 2025"
-                ]
-            },
-            {
-                "question": "Extremely low birth weight infant weighs:",
-                "options": [
-                    "2700-4000 g",
-                    "≤2500 g",
-                    "<1500 g",
-                    "<1000 g"
-                ],
-                "answer": "<1000 g",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "High Risk Neonate",
-                    "Questions from Previous Exams"
-                ]
+                "answer": "9.0 cm"
             },
             {
                 "question": "If breathing is still not initiated after birth, the newborn will need:",
@@ -16833,6 +14789,746 @@ const questionBank = {
                     "280 calories"
                 ],
                 "answer": "240 calories"
+            },
+            {
+                "question": "Keeping preterm neonates in ......... position is preferable to conserve energy and to maintain sense of equilibrium.",
+                "options": [
+                    "Prone",
+                    "Semi fowler",
+                    "Supine",
+                    "Right side"
+                ],
+                "answer": "Prone"
+            },
+            {
+                "question": "A neonate with RDS is receiving continuous positive airway pressure (CPAP). What assessment finding indicates a positive response to CPAP therapy?",
+                "options": [
+                    "Decreased oxygen saturation",
+                    "Presence of grunting during exhalation",
+                    "Increased retractions and nasal flaring",
+                    "Improved chest excursion and decreased work of breathing"
+                ],
+                "answer": "Improved chest excursion and decreased work of breathing"
+            },
+            {
+                "question": "...........has previously been associated with enteral feedings in acutely ill or distressed infants",
+                "options": [
+                    "TOF",
+                    "TTN",
+                    "NEC",
+                    "TEF"
+                ],
+                "answer": "NEC"
+            },
+            {
+                "question": "...........is minimal enteral feeding with as little as 0.1 to 4 ml/kg of breast milk or formula preventing mucosal atrophy and may be given by gavage as soon as the infant is stable",
+                "options": [
+                    "NNS",
+                    "Trophic feeding",
+                    "Gavage Feeding",
+                    "Fortified feeding"
+                ],
+                "answer": "Trophic feeding"
+            },
+            {
+                "question": "A full-term neonate who is 30 hours old has a bilirubin level of 10 mg/dL. The neonate has yellowish tint to the skin of the face. The mother is breastfeeding her newborn. The nurse caring for this neonate would anticipate which of the following interventions?",
+                "options": [
+                    "Phototherapy",
+                    "Feeding neonate every 2 to 3 hours",
+                    "Assess red blood cell count",
+                    "Switch from breastfeeding to bottle feeding"
+                ],
+                "answer": "Feeding neonate every 2 to 3 hours"
+            },
+            {
+                "question": "A term newborn with clear airways correctly positioned, and heart rate (HR) above 100/m is having labored breathing. Next step in management is:",
+                "options": [
+                    "Start positive pressure ventilation",
+                    "Continuous positive airway pressure",
+                    "Start chest compression",
+                    "Deep pharyngeal suction"
+                ],
+                "answer": "Continuous positive airway pressure"
+            },
+            {
+                "question": "A sick infant should be handled as little as possible because:",
+                "options": [
+                    "Excessive handling may cause apnea",
+                    "Handling slows an infant's weight gain",
+                    "Handling may cause bruising",
+                    "Handling increases the risk of bacterial infection"
+                ],
+                "answer": "Excessive handling may cause apnea"
+            },
+            {
+                "question": "Which of the following signs indicates that the infant is sick?",
+                "options": [
+                    "Preterm delivery",
+                    "Birth weight of 1500 g",
+                    "Delivery by Caesarean section",
+                    "Apnea"
+                ],
+                "answer": "Apnea"
+            },
+            {
+                "question": "Tactile stimulation is one of the most important methods that can be used in treat ........... in preterm neonates",
+                "options": [
+                    "PDA",
+                    "Apnea",
+                    "TTN",
+                    "MAS"
+                ],
+                "answer": "Apnea"
+            },
+            {
+                "question": "The normal plasma glucose in neonates of normoglycemic mothers is approximately...",
+                "options": [
+                    "70-80mg/dl",
+                    "30-35mg/dl",
+                    "70-110mg/dl",
+                    "40-45mg/dl"
+                ],
+                "answer": "70-80mg/dl"
+            },
+            {
+                "question": "A nurse is admitting 3-year-old child who has pneumonia to a pediatric unit. Which of the following actions should the nurse take first?",
+                "options": [
+                    "Obtain a set of a baseline vital sign",
+                    "Review the child's immunization record",
+                    "Perform a head-to-toe physical assessment",
+                    "Ask any known drug allergy"
+                ],
+                "answer": "Obtain a set of a baseline vital sign"
+            },
+            {
+                "question": "Which intervention helps a hospitalized toddler feel a sense of control?",
+                "options": [
+                    "Assign the same nurses to care for the child",
+                    "Follow the child's usual routines for feeding and bedtime",
+                    "Require parents to stay with the child",
+                    "Put cover over child's crib"
+                ],
+                "answer": "Put cover over child's crib"
+            },
+            {
+                "question": "Stage of separation in which the child becomes more interested in the surroundings, plays with others, and seems to form new relationships",
+                "options": [
+                    "Protest",
+                    "Detachment or denial",
+                    "Stranger phobia",
+                    "Denial"
+                ],
+                "answer": "Protest"
+            },
+            {
+                "question": "For caring for a hospitalized child, the length of the session of preparation process should be essentially tailored to the child's",
+                "options": [
+                    "Level of activity",
+                    "Coping abilities",
+                    "Attention span",
+                    "Family existence"
+                ],
+                "answer": "Attention span"
+            },
+            {
+                "question": "The nurse teaches parents how to help their pre-school children learn impulse control and social behaviors. This would occur during which of the stages of development defined by Erikson?",
+                "options": [
+                    "Trust versus mistrust",
+                    "Industry versus inferiority",
+                    "Initiative versus guilt",
+                    "Autonomy vs. Shame and doubt"
+                ],
+                "answer": "Initiative versus guilt"
+            },
+            {
+                "question": "An infant weighed 3 kg at birth, should the infant weigh at 6 months?",
+                "options": [
+                    "6 kg",
+                    "6.8 kg",
+                    "7 kg",
+                    "7.8 kg"
+                ],
+                "answer": "6 kg"
+            },
+            {
+                "question": "In 6-8-year-old child, what is the expected motor skill?",
+                "options": [
+                    "Ride a bicycle",
+                    "Throws balls skillfully",
+                    "Enjoy all physical activities",
+                    "Dress self completely"
+                ],
+                "answer": "Ride a bicycle"
+            },
+            {
+                "question": "Which characteristic best describes the gross motor skills of a 24-month-old child?",
+                "options": [
+                    "Skips",
+                    "Rides tricycle",
+                    "Broad jumps",
+                    "Walks up and down stairs"
+                ],
+                "answer": "Walks up and down stairs"
+            },
+            {
+                "question": "A mother of a 3-year-old tells a clinic nurse that the child is rebelling constantly and having temper tantrums. What the best action that the nurse advice mother to do:",
+                "options": [
+                    "Punish the child every time the child says \"no\", to change the behavior",
+                    "Allow the behavior because this is normal at this age period",
+                    "Set limits on the child's behavior",
+                    "Ignore child when this behavior occurs"
+                ],
+                "answer": "Set limits on the child's behavior"
+            },
+            {
+                "question": "The nurse understands that the infant will gain control over center or midline of the body before periphery based on:",
+                "options": [
+                    "Proximodistal development",
+                    "Gender",
+                    "Genetic principles",
+                    "Cephalocaudal growth"
+                ],
+                "answer": "Proximodistal development"
+            },
+            {
+                "question": "A nurse is caring for an infant with TEF/EA who has a nasogastric (NG) tube placed in the upper esophageal pouch. What is the primary purpose of this NG tube?",
+                "options": [
+                    "To provide nutrition",
+                    "To suction or evacuate esophageal pouch",
+                    "To administer medications",
+                    "To give gavage feeding"
+                ],
+                "answer": "To suction or evacuate esophageal pouch"
+            },
+            {
+                "question": "A 2-day-old newborn is admitted to the nursery. While the nurse is administering oral feeding, the milk returns through the child's nose and mouth and the infant cough, and becomes cyanotic. Which of the following condition should the newborn have.",
+                "options": [
+                    "Anorectal malformation",
+                    "Cardiac condition",
+                    "Cleft lip and palate",
+                    "Tracheoesophageal fistula"
+                ],
+                "answer": "Tracheoesophageal fistula"
+            },
+            {
+                "question": "Normal newborn temperature range (axillary) is:",
+                "options": [
+                    "35.0-36.0 °C",
+                    "37.5-38.5 °C",
+                    "36.5-37.5 °C",
+                    "34.0-35.0 °C"
+                ],
+                "answer": "36.5-37.5 °C"
+            },
+            {
+                "question": "A child with congenital heart disease is at risk for infective endocarditis. What is the nurse's priority teaching for the parents?",
+                "options": [
+                    "Administering anticoagulant therapy at home",
+                    "Need for prophylactic antibiotics before dental procedures",
+                    "Encouraging a diet high in iron",
+                    "Importance of regular exercise"
+                ],
+                "answer": "Encouraging a diet high in iron"
+            },
+            {
+                "question": "While assessing a newborn with cleft lip, the nurse would be alert that which of the following will most likely be compromised",
+                "options": [
+                    "Sucking ability",
+                    "Respiratory status",
+                    "Locomotion",
+                    "Gastrointestinal (GI) function"
+                ],
+                "answer": "Sucking ability"
+            },
+            {
+                "question": "A newborn with gastroschisis is being prepared for surgical repair. What is the MOST appropriate method for maintaining fluid and electrolyte balance prior to and immediately after the surgery?",
+                "options": [
+                    "IV boluses of normal saline as needed",
+                    "Oral feedings with frequent small amounts",
+                    "Peripheral Hyper alimentation",
+                    "Continuous nasogastric (NG) feeds Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."
+                ],
+                "answer": "Oral feedings with frequent small amounts"
+            },
+            {
+                "question": "While feeding a 3-month-old infant, who has Tetralogy of Fallot, you notice the infant's skin begins to bluish and the breathing rate has increased. Your immediate nursing action is to",
+                "options": [
+                    "Continue feeding and place the infant on oxygen",
+                    "Stop feeding and provide suction",
+                    "Stop feeding, administer oxygen and place the infant in the knee-chest position",
+                    "Continue feeding, and assess the infant's heart rate and rhythm"
+                ],
+                "answer": "Stop feeding, administer oxygen and place the infant in the knee-chest position"
+            },
+            {
+                "question": "A newborn has severe coarctation of the aorta. What signs and symptoms would you find in this patient?",
+                "options": [
+                    "Machine-like murmur only on systole",
+                    "Absent/diminished pulses in the upper extremities",
+                    "Warm legs and feet",
+                    "Absent/diminished femoral pulses"
+                ],
+                "answer": "Absent/diminished femoral pulses"
+            },
+            {
+                "question": "The anterior fontanel normally closes by:",
+                "options": [
+                    "2-4 months",
+                    "6-8 months",
+                    "12-18 months",
+                    "24 months"
+                ],
+                "answer": "12-18 months"
+            },
+            {
+                "question": "The nurse is caring for an infant following a cleft lip repair. While comforting the infant the nurse should avoid:",
+                "options": [
+                    "Holding the infant",
+                    "Restraints hands",
+                    "Offering a pacifier",
+                    "Rinsing suture line with sterile water"
+                ],
+                "answer": "Rinsing suture line with sterile water"
+            },
+            {
+                "question": "The nurse is doing discharge planning and establishing long-term goals for an infant after cleft lip and cleft palate repair.",
+                "options": [
+                    "Preventing joint contractures",
+                    "Promote bowel regularity",
+                    "Promote adequate speech",
+                    "Prevent infection of surgical incision"
+                ],
+                "answer": "Promote adequate speech"
+            },
+            {
+                "question": "Immediately after birth, the nurse prevents hypothermia as a result of evaporation in the babies by doing the following",
+                "options": [
+                    "Warming the crib pad",
+                    "Closing the doors of the room",
+                    "Drying the baby with a warm blanket",
+                    "Turning on the overhead radiant warmer"
+                ],
+                "answer": "Drying the baby with a warm blanket"
+            },
+            {
+                "question": "The Apgar score is assessed at which times after birth?",
+                "options": [
+                    "At 1 and 2 minutes",
+                    "At 1 and 5 minutes",
+                    "At 5 and 10 minutes",
+                    "Immediately and at 10 minutes"
+                ],
+                "answer": "At 1 and 5 minutes"
+            },
+            {
+                "question": "Which physical finding suggests a preterm infant?",
+                "options": [
+                    "Abundant lanugo",
+                    "Well-developed ear cartilage",
+                    "Firm sole creases",
+                    "Descended testes in males"
+                ],
+                "answer": "Abundant lanugo"
+            },
+            {
+                "question": "Which of the following is considered an abnormal finding in neonates?",
+                "options": [
+                    "Mongolian spots on the buttocks",
+                    "Persistent central cyanosis after 10 minutes of birth",
+                    "Milia on the nose",
+                    "Presence of vernix caseosa"
+                ],
+                "answer": "Milia on the nose"
+            },
+            {
+                "question": "In neonatal assessment, caput succedaneum is:",
+                "options": [
+                    "A swelling in soft tissues of scalp that crosses suture lines",
+                    "A swelling soft tissue of scalp that does not cross suture lines",
+                    "Associated with intracranial bleeding",
+                    "A normal finding in the abdomen"
+                ],
+                "answer": "A swelling in soft tissues of scalp that crosses suture lines"
+            },
+            {
+                "question": "A child with congenital heart disease is receiving digoxin. The nurse notes that the child's heart rate is 58 beats per minute. What is the priority nursing action?",
+                "options": [
+                    "Administer the next scheduled dose of digoxin",
+                    "Administer the digoxin and notify the healthcare provider",
+                    "Assess for signs of digoxin toxicity",
+                    "Document the findings and continue monitoring"
+                ],
+                "answer": "Assess for signs of digoxin toxicity"
+            },
+            {
+                "question": "......................causes inflammation in five or more joints, often the small joints of the fingers and hands.",
+                "options": [
+                    "Systemic JIA",
+                    "Oligoarticular JIA",
+                    "Polyarticular JIA",
+                    "Enthesitis-related JIA"
+                ],
+                "answer": "Polyarticular JIA"
+            },
+            {
+                "question": "Children with sickle cell anemia are exposed to many crises, one of them characterized by decrease or absence of production of RBCs due to suppression of bone marrow.",
+                "options": [
+                    "Vaso-occlusive crisis",
+                    "Aplastic crisis",
+                    "Hyper-hemolytic crisis",
+                    "Splenic sequestration crisis"
+                ],
+                "answer": "Aplastic crisis"
+            },
+            {
+                "question": "......................It hemorrhages into the joint's cavities, especially elbows, knees, and ankles. Associated with joint stiffness, warmth, redness, swelling, and severe pain.",
+                "options": [
+                    "Hemochromatosis",
+                    "Hemosiderosis",
+                    "Hemarthrosis",
+                    "Hematoma"
+                ],
+                "answer": "Hemarthrosis"
+            },
+            {
+                "question": "The hematology nurse instructs parents of a child with sickle cell anemia precipitating factors of sickle cell crisis, which include the following except:",
+                "options": [
+                    "Infection",
+                    "Fluid overload",
+                    "Hypoxia",
+                    "Stress"
+                ],
+                "answer": "Fluid overload"
+            },
+            {
+                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the most is ......................, which occurs primarily in young children ages 6 months to 2 years.",
+                "options": [
+                    "Bone marrow hyperplasia",
+                    "Dactylitis",
+                    "Osteoporosis",
+                    "Kyphosis"
+                ],
+                "answer": "Dactylitis"
+            },
+            {
+                "question": "For confirmation child's diagnosis with thalassemia, we should perform:",
+                "options": [
+                    "Rapid fluorescent spot test",
+                    "Complete blood count",
+                    "Hemoglobin electrophoresis",
+                    "Clotting factors essay"
+                ],
+                "answer": "Hemoglobin electrophoresis"
+            },
+            {
+                "question": "One of the most life-threatening crises in sickle cell anemia is:",
+                "options": [
+                    "Splenic sequestration crises",
+                    "Aplastic crisis",
+                    "Vaso-occlusive Crisis",
+                    "Hyper-hemolytic crisis"
+                ],
+                "answer": "Splenic sequestration crises"
+            },
+            {
+                "question": "Hematopoiesis is the process of development of blood cells and other formed element occurs in childhood period at:",
+                "options": [
+                    "Yolk sac, liver and spleen",
+                    "Sternum, vertebrae & pelvis",
+                    "Bone marrow in all skeleton bone",
+                    "Only in vertebrae"
+                ],
+                "answer": "Bone marrow in all skeleton bone"
+            },
+            {
+                "question": "......................it is one of the commonest congenital coagulation disorders due to defic functional abnormality of factor............demonstrated as a sex-linked recessive trait.",
+                "options": [
+                    "Von willebrand disease - VII",
+                    "Hemophilia A - VIII",
+                    "Hemophilia B - IX",
+                    "Hemophilia C - XI"
+                ],
+                "answer": "Hemophilia A - VIII"
+            },
+            {
+                "question": "In Systemic Lupus Erythematosus, this test is increased when disease is active and can help physician to measure the degree of disease activity.",
+                "options": [
+                    "Anti-SM antibodies",
+                    "Anti-native DNA",
+                    "Antinuclear antibodies",
+                    "C-reactive protein"
+                ],
+                "answer": "Anti-native DNA"
+            },
+            {
+                "question": "................ is a red rash occurring over the cheeks and over the bridge of the nose in children with systemic lupus erythematosus.",
+                "options": [
+                    "Mucosal ulcers",
+                    "Photosensitivity",
+                    "Butterfly rash",
+                    "Discoid rash"
+                ],
+                "answer": "Butterfly rash"
+            },
+            {
+                "question": "Parents and child with SLE should be educated to avoid triggers for flaring of disease such as",
+                "options": [
+                    "Ultraviolet light",
+                    "Viral infection",
+                    "Physical and psychological stress",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "The bleeding tendency in children with severe degree of hemophilia is:",
+                "options": [
+                    "Bleeding with trauma",
+                    "Bleeding with surgery",
+                    "No bleeding",
+                    "Bleeding spontaneously without trauma"
+                ],
+                "answer": "No bleeding"
+            },
+            {
+                "question": "Auto antibodies are found almost exclusively in systemic lupus erythematosus, and often to confirm the diagnosis:",
+                "options": [
+                    "Anti-native DNA antibodies",
+                    "Anti-SM antibodies",
+                    "Anti-phospholipids antibodies",
+                    "Antinuclear antibodies"
+                ],
+                "answer": "Anti-SM antibodies"
+            },
+            {
+                "question": "Precipitating factors or triggers of sickle cell crises is:",
+                "options": [
+                    "Acidosis",
+                    "Bleeding",
+                    "Hypoxia",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "A child with beta-thalassemia usually suffering from excess iron deposition in the associated with tissues damage, which called:",
+                "options": [
+                    "Hemosiderosis",
+                    "Hemochromatosis",
+                    "Hematopoiesis",
+                    "Hemoglobinopathy"
+                ],
+                "answer": "Hemosiderosis"
+            },
+            {
+                "question": "......................is a scaly, raised, coin-shaped rash that appears on the face, scalp, or arms in children with SLE.",
+                "options": [
+                    "Mucosal ulcers",
+                    "Photosensitivity",
+                    "Butterfly rash",
+                    "Discoid rash"
+                ],
+                "answer": "Discoid rash"
+            },
+            {
+                "question": "What is the most important nursing intervention to be included in a treatment plan for a child in vaso-occlusive crisis?",
+                "options": [
+                    "Managing pain",
+                    "Providing cool environment",
+                    "Restricting fluid",
+                    "Immobilizing the affected part"
+                ],
+                "answer": "Managing pain"
+            },
+            {
+                "question": "The most common manifestations of beta-Thalassemia Major are:",
+                "options": [
+                    "Markedly enlarged spleen",
+                    "Enlarged head and maxilla",
+                    "Hemosiderosis",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "Which of the following does the nurse recognize as an important nursing objective when caring for the child with B-thalassemia?",
+                "options": [
+                    "Promote physical therapy to prevent bone changes",
+                    "Foster the family's adjustment to the acute illness",
+                    "Promote compliance with transfusion and chelation therapy",
+                    "Teach family to prevent tissue deoxygenation"
+                ],
+                "answer": "Promote compliance with transfusion and chelation therapy"
+            },
+            {
+                "question": "A philosophy of care that requires rethinking the relationships between the infant, family and healthcare providers in the NICU.",
+                "options": [
+                    "Preterm Care",
+                    "Developmental Care",
+                    "Nursing Care in NICU",
+                    "Family Care"
+                ],
+                "answer": "Developmental Care"
+            },
+            {
+                "question": "One of the following sources of chronic stress in the neonatal intensive care units",
+                "options": [
+                    "Pain and stress from diseases",
+                    "Appropriate handling",
+                    "Appropriate positioning",
+                    "Little level of noise and light"
+                ],
+                "answer": "Pain and stress from diseases"
+            },
+            {
+                "question": "The American Academy of Pediatrics (AAP) recommends that noise levels should not exceed in NICU",
+                "options": [
+                    "40-45 dB",
+                    "80-120 dB",
+                    "30-35dB",
+                    "100-120 Db"
+                ],
+                "answer": "40-45 dB"
+            },
+            {
+                "question": "The most appropriate position for preterm infants",
+                "options": [
+                    "Prone positioning",
+                    "Supine position",
+                    "Side left lying positioning",
+                    "Semi-fowler position"
+                ],
+                "answer": "Prone positioning"
+            },
+            {
+                "question": "Co-bedding means the practice of placing medically stable twins, and higher-order multiples together in the same warmer or incubator.",
+                "options": [
+                    "Cobedding of multiples",
+                    "Containment",
+                    "Handling",
+                    "Positioning"
+                ],
+                "answer": "Cobedding of multiples"
+            },
+            {
+                "question": "No food or fluids given for infant who breast feed for 6 months of age is known as.",
+                "options": [
+                    "Exclusive breastfeeding",
+                    "Complementary feeding",
+                    "Supportive feeding",
+                    "Substitutive feeding"
+                ],
+                "answer": "Exclusive breastfeeding"
+            },
+            {
+                "question": "Small, irregular red spots with a minute, bluish-white center first seen on buccal mucosa opposite molars 2 days before rash.",
+                "options": [
+                    "Koplik spots",
+                    "Red bluish spots",
+                    "Red marks",
+                    "Coryza"
+                ],
+                "answer": "Koplik spots"
+            },
+            {
+                "question": "Prodromal stage absent in children, present in adults and adolescents in",
+                "options": [
+                    "Chicken pox",
+                    "Rubella",
+                    "Measles",
+                    "Rubeola"
+                ],
+                "answer": "Measles"
+            },
+            {
+                "question": "Rash fad on pressure and disappears in same order as it began and is usually more common in:",
+                "options": [
+                    "Chicken pox",
+                    "Rubella",
+                    "Measles",
+                    "Rubeola"
+                ],
+                "answer": "Rubella"
+            },
+            {
+                "question": "Rash highly pruritic begins as macule, rapidly progresses to papule and then",
+                "options": [
+                    "Chicken pox",
+                    "Rubella",
+                    "Measles",
+                    "Rubeola"
+                ],
+                "answer": "Chicken pox"
+            },
+            {
+                "question": "Foreign proteins, that stimulate the formation of antibodies.",
+                "options": [
+                    "Antigen",
+                    "Antibiotic",
+                    "Antibodies",
+                    "Anti dot"
+                ],
+                "answer": "Antigen"
+            },
+            {
+                "question": "Antibodies produced after recovery from sickness.",
+                "options": [
+                    "Natural active immunity",
+                    "Artificial active immunity",
+                    "Natural passive immunity",
+                    "Artificial passive immunity"
+                ],
+                "answer": "Natural active immunity"
+            },
+            {
+                "question": "The most common communicable disease caused by bacteria",
+                "options": [
+                    "Chicken pox",
+                    "Rubella",
+                    "Diphtheria",
+                    "Rubeola"
+                ],
+                "answer": "Diphtheria"
+            },
+            {
+                "question": "One of the following adverse consequences of bright light",
+                "options": [
+                    "Oxygen desaturation",
+                    "Decreased incidence of retinopathy",
+                    "Developing optic structures",
+                    "Improved sleep patterns"
+                ],
+                "answer": "Oxygen desaturation"
+            },
+            {
+                "question": "Positioning disorders of preterm infants can caused by",
+                "options": [
+                    "Neuromuscular immaturity",
+                    "the effects of gravity on the preterm",
+                    "weak muscle tone",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "Position keeps hands near the mouth to provide the infant with midline orientation and facilitate hand to mouth activities",
+                "options": [
+                    "Nesting position",
+                    "Supine position",
+                    "Roll out position",
+                    "Prone position"
+                ],
+                "answer": "Nesting position"
+            },
+            {
+                "question": "Incubation period for Diphtheria is",
+                "options": [
+                    "From 2-4day",
+                    "From 2-8days",
+                    "From 2-5 days",
+                    "From 2-7days"
+                ],
+                "answer": "From 2-5 days"
             }
         ],
         "tf": [
@@ -17850,889 +16546,6 @@ const questionBank = {
                 "answer": "True"
             },
             {
-                "question": "A baby whose actual age is 36 weeks while their Ballard score indicates 25 weeks is classified as small for gestational age (SGA).",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Ninety percent of infants of diabetic mothers (IDM) have cardiac problems.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "A baby born at 35 weeks of gestation is classified as late preterm because their survival and improvement chances are better than earlier preterm infants.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "A baby born alive who dies after 10 seconds is recorded as a stillbirth.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "A baby born at 28 weeks of gestation who is healthy is counted as a perinatal death.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "Placing a critical infant with one nurse (1:1 ratio) is appropriate for intensive care.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Renal filtration function is fully mature at birth.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "Respiratory infections are a leading cause of death in children under five years of age.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Hypothermia is a major cause of neonatal mortality, especially in preterm infants.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "A high-risk neonate is right to be considered a primary focus in neonatal care.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Viability, neonatal classification, and levels of facility are difficult concepts.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "The neonatal period extends up to 28 days of life.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "The first week of life is called the early neonatal period.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "When the period is not specified, you calculate based on the late neonatal period rather than the early period.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "If the timeframe is specified as through the neonatal period, it covers up to 28 days.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "If left unspecified, calculation is based on the specified reference/criterion.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Worldwide, viability is defined at 20 weeks of gestation.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "In Egypt, viability is defined at 28 weeks of gestation.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Calculating mortality or a proportion involves dividing the number of specific cases by the total number.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Neonates and high-risk neonates have many problems due to immaturity of their body systems.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Renal immaturity in neonates can cause problems with fluid/electrolyte/waste handling.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "In children, a complete blood count (CBC) is evaluated with a differential.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Hemoglobin is one of the basic parameters checked in a CBC.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "The differential refers to the breakdown of different types of white blood cells.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "White blood cells act like a defense army against pathogens.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Bands and segmented neutrophils are types of white blood cells.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "White blood cell components function to recognize and respond to foreign agents/microbes.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Neutrophils respond primarily to bacterial infections.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Lymphocytes respond primarily to viral infections.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Basophils are associated with allergic reactions.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Eosinophils are associated with parasitic infections (such as worms/parasites) and allergies.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Antibiotics should be given indiscriminately for viral infections.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "If lymphocytes are elevated due to a virus, an antibiotic should always be given.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "A band/neutrophil ratio of 0.2 or more indicates a likely bacterial infection.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Antibiotics are not needed in the nursery even when infection risk or invasive lines are present.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "Amikin (amikacin) is a strong/second-line antibiotic that requires careful monitoring.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Medications like Amikin can cause nephrotoxicity and therefore require monitoring kidney function.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Writing Day 1, Day 2, Day 3 next to antibiotics helps track treatment duration and limit toxicity risk.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "The kidneys play a major role in clearing drugs and waste from the body.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Changing an antibiotic regimen can mean switching to another appropriate antibiotic.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Brown fat plays a role in heat production and supporting organs/vessels.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Depleting fat stores reduces heat production and increases vulnerability to hypothermia.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "The body uses brown fat to produce thermal energy (heat).",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Preterm infants are more prone to hypothermia than full-term infants.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Having a large surface area relative to body mass increases heat loss risk in infants.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Sweating helps cool the body by losing heat through evaporation.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Continuous fluid/heat loss without adequate replacement/warmth causes the body to cool down.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Immature skin, lack of shivering, immature hypothalamus, and extended posture contribute to hypothermia in preterm infants.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Human infants undergo true winter hibernation like hibernating animals.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "Infection in a neonate can present with hypothermia rather than fever.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Heat loss occurs through evaporation, conduction, convection, and radiation.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Scenario-based exam questions test understanding and clinical application rather than rote memorization alone.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Radiation involves heat transfer without direct physical contact.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Convection involves heat transfer through moving air or fluid.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Surfactant helps prevent alveolar collapse by reducing surface tension.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Surfactant production/maturation changes across gestational weeks (starting around 24 weeks, maturing around 28 weeks, and increasing/activating again later in gestation around 34–38 weeks).",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Sucking and coordinating sucking, swallowing, and breathing are innate reflexes.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Foremilk has a high water content (around 80%) to help lubricate the stomach and stimulate digestive enzymes.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Weight is measured daily, while head and chest circumferences are measured weekly.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Treatment of rubeola includes Vitamin A.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "Appropriate for gestational age means an infant whose weight falls between the 10th and 90th percentiles.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-term 2022 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "A child with cleft lip must not be fed milk immediately postoperatively.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "In spina bifida occulta, there is protrusion of interspinal contents and the spinal cord.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Mid-term 2023 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "10. Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "11. Children with varicella should be treated with aspirin.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "12. The measles rash typically appears 3–5 days after the initial symptoms of fever, cough, and runny nose.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "13. Zovirax is the most common treatment for diphteria.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "14. No photophobia appear on children with rubella.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True"
-            },
-            {
-                "question": "15. Cyanosis may occur in VSD when blood shunt is reversed from left to right.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False"
-            },
-            {
-                "question": "Children with varicella should be treated with aspirin",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Cyanosis may occur in VSD when blood shunt is reversed from left to right",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Quizzes",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "To make a formal diagnosis of SLE, the child must have had at least 7 from 11 revised criteria",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "1. Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Enthesitis-related JIA is characterized by tenderness where the bone meets a tendon, ligament or other connective tissue.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "2. Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "3. To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "To make a formal diagnosis of SLE, the child must have had at least 7 out of these 11 revised criteria.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "4. Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 3,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Vaso-occlusive crises can result in a variety of skeletal problems. One of the more frequent is hand foot syndrome.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 5,
-                "repeatedIn": [
-                    "Mid-Term 2025 (Second term)",
-                    "Final 2025 (First term)",
-                    "Final 2025 (Second term)",
-                    "Mid-Term 2026 (First term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "5. Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Children with oligoarthritis are more likely to get uveitis than those with the other subtypes.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "6. Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Swaddling simulates in-utero feeling and it makes the infant less jittery and less prone to startle",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "7. Appropriate handling results in the infant crying and squirming.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Appropriate handling results in the infant crying and squirming.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "8. Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Massage: the touching and stroking of preterm stimulate nerve pathways and aid in myelination",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "9. Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins.",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Color coding of all equipment and monitors is used to ensure proper identification co-multiple twins",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Non-nutritive sucking (NNS) is the sucking activity in which fluid or nutrition is delivered to the infant",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "The measles rash typically appears 3-5 days after the initial symptoms of fever, cough, and runny nose",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "True",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
-                "question": "Zovirax is the most common treatment for diphtheria",
-                "options": [
-                    "True",
-                    "False"
-                ],
-                "answer": "False",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Final 2025 (Second term)",
-                    "High Risk Neonate"
-                ]
-            },
-            {
                 "question": "If the newborn does not start breathing spontaneously, resuscitation may be required.",
                 "options": [
                     "True",
@@ -19341,6 +17154,62 @@ const questionBank = {
                     "Mid-term 2022 (Second term)",
                     "Questions from Previous Exams"
                 ]
+            },
+            {
+                "question": "At the age of 8 months, an infant can drink from cup with assistance.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Kidney involvement is present in nearly all children with Systemic Lupus Erythematosus",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Children with oligoarthritic are more likely to get uveitis than those with the other subtypes.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "To make a formal diagnosis of SLE, the child must have had at least 7 from 11 revised criteria",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Aspirin or any aspirin-containing compound should be used in children with hemophilia.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "The clinical manifestations of sickle cell anemia are caused by ischemia resulting from hemolytic anemia and chronic vaso-occlusive episodes.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Juvenile Idiopathic Arthritis is a collagen vascular disease characterized by autoantibodies directed against self-antigens, immune complex formation, and immune dysregulation.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
             }
         ]
     },
@@ -45677,12 +43546,12 @@ const questionSections = {
             "key": "midterm-retake-2027",
             "name": "Midterm Retake 2027",
             "mcq": [
-                1287,
-                1307
+                1113,
+                1133
             ],
             "tf": [
-                261,
-                261
+                168,
+                168
             ]
         },
         {
@@ -45774,71 +43643,83 @@ const questionSections = {
             "name": "High Risk Neonate",
             "mcq": [
                 823,
-                1097
+                923
             ],
             "tf": [
                 79,
-                186
+                93
             ]
         },
         {
             "key": "normal-newborn",
             "name": "Normal Newborn",
             "mcq": [
-                1097,
-                1181
+                923,
+                1007
             ],
             "tf": [
-                186,
-                225
+                93,
+                132
             ]
         },
         {
             "key": "autoimmune-disorders",
             "name": "Autoimmune Disorders",
             "mcq": [
-                1181,
-                1212
+                1007,
+                1038
             ],
             "tf": [
-                225,
-                232
+                132,
+                139
             ]
         },
         {
             "key": "blood-disorder",
             "name": "Blood Disorder",
             "mcq": [
-                1212,
-                1259
+                1038,
+                1085
             ],
             "tf": [
-                232,
-                234
+                139,
+                141
             ]
         },
         {
             "key": "communicable-disease",
             "name": "Communicable Disease",
             "mcq": [
-                1259,
-                1279
+                1085,
+                1105
             ],
             "tf": [
-                234,
-                249
+                141,
+                156
             ]
         },
         {
             "key": "questions-from-previous-exams",
             "name": "Questions from Previous Exams",
             "mcq": [
-                1279,
-                1287
+                1105,
+                1113
             ],
             "tf": [
-                249,
-                261
+                156,
+                168
+            ]
+        },
+        {
+            "key": "final-2026-first-term",
+            "name": "Final 2026 (First term)",
+            "mcq": [
+                1133,
+                1207
+            ],
+            "tf": [
+                168,
+                175
             ]
         }
     ],
