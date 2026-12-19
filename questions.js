@@ -517,7 +517,7 @@ const questionBank = {
                     "mild low birth weight",
                     "Extremely low birth weight"
                 ],
-                "answer": "moderate low birth weight",
+                "answer": "mild low birth weight",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Quizzes",
@@ -949,7 +949,7 @@ const questionBank = {
                     "Hematopoiesis",
                     "Hemoglobinopathy"
                 ],
-                "answer": "Hemosiderosis",
+                "answer": "Hemochromatosis",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Quizzes",
@@ -1028,7 +1028,7 @@ const questionBank = {
                 ]
             },
             {
-                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
+                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding?",
                 "options": [
                     "Lanugo",
                     "Milia",
@@ -1087,7 +1087,7 @@ const questionBank = {
                     "Extremely low birth weight",
                     "Mild low birth weight"
                 ],
-                "answer": "Moderate low birth weight",
+                "answer": "Mild low birth weight",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Quizzes",
@@ -1970,14 +1970,14 @@ const questionBank = {
                 ]
             },
             {
-                "question": "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping? > (Midterm 2023 Final Summer Pediatric 2025) > (Midterm Exam of Pediatric 2023 Final Summer Pediatric 2025) (Copy-Paste)",
+                "question": "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping?",
                 "options": [
                     "General to specific",
                     "Proximodistal",
                     "Simple to complex",
                     "Cephalocaudal"
                 ],
-                "answer": "General to specific",
+                "answer": "Proximodistal",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Mid-Term 2025 (First term)",
@@ -4487,14 +4487,14 @@ const questionBank = {
                 "answer": "16 kg"
             },
             {
-                "question": "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping? > (Midterm 2023 Final Summer Pediatric 2025) > (Midterm Exam of Pediatric 2023 Final Summer Pediatric 2025) (Copy-Paste)",
+                "question": "What explains the process when an infant grasps an object with the hand then uses the thumb and forefinger in grasping?",
                 "options": [
                     "General to specific",
                     "Proximodistal",
                     "Simple to complex",
                     "Cephalocaudal"
                 ],
-                "answer": "General to specific",
+                "answer": "Proximodistal",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Mid-Term 2025 (First term)",
@@ -5515,8 +5515,7 @@ const questionBank = {
                 "options": [
                     "Chicken pox",
                     "Rubella",
-                    "Measles",
-                    "Mumps Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."
+                    "Measles"
                 ],
                 "answer": "Rubella",
                 "repeatCount": 2,
@@ -6556,7 +6555,7 @@ const questionBank = {
                 ]
             },
             {
-                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
+                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding?",
                 "options": [
                     "Lanugo",
                     "Milia",
@@ -7151,7 +7150,7 @@ const questionBank = {
                     "Hematopoiesis",
                     "Hemoglobinopathy"
                 ],
-                "answer": "Hemosiderosis",
+                "answer": "Hemochromatosis",
                 "repeatCount": 2,
                 "repeatedIn": [
                     "Quizzes",
@@ -9402,7 +9401,7 @@ const questionBank = {
                 "answer": "Rubella"
             },
             {
-                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding? > (MCQs) True/False (Essay / Short Answer) > (True / False) (Copy-Paste)",
+                "question": "A mother of a term neonate asks what the thick, white, cheesy coating is on his skin, Which correctly describes this finding?",
                 "options": [
                     "Lanugo",
                     "Milia",
@@ -9934,8 +9933,7 @@ const questionBank = {
                 "options": [
                     "Chicken pox",
                     "Rubella",
-                    "Measles",
-                    "Mumps Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."
+                    "Measles"
                 ],
                 "answer": "Rubella",
                 "repeatCount": 2,
@@ -13776,7 +13774,7 @@ const questionBank = {
                 "answer": "Prednisone"
             },
             {
-                "question": "The incidence of Juvenile Idiopathic Arthritis (JIA) occurs in children between: > (36 ) (Blood Disorder Communicable Disease Supportive Developmental Care ) > (Copy-Paste)",
+                "question": "The incidence of Juvenile Idiopathic Arthritis (JIA) occurs in children between:",
                 "options": [
                     "Birth and 3 months",
                     "6 months and 16 years",
@@ -15045,10 +15043,9 @@ const questionBank = {
                 "options": [
                     "IV boluses of normal saline as needed",
                     "Oral feedings with frequent small amounts",
-                    "Peripheral Hyper alimentation",
-                    "Continuous nasogastric (NG) feeds Flagged in the errata list: the printed answer looks doubtful. Shown here exactly as the paper prints it."
+                    "Peripheral Hyper alimentation"
                 ],
-                "answer": "Oral feedings with frequent small amounts"
+                "answer": "IV boluses of normal saline as needed"
             },
             {
                 "question": "While feeding a 3-month-old infant, who has Tetralogy of Fallot, you notice the infant's skin begins to bluish and the breathing rate has increased. Your immediate nursing action is to",
@@ -15318,7 +15315,7 @@ const questionBank = {
                     "Hematopoiesis",
                     "Hemoglobinopathy"
                 ],
-                "answer": "Hemosiderosis"
+                "answer": "Hemochromatosis"
             },
             {
                 "question": "......................is a scaly, raised, coin-shaped rash that appears on the face, scalp, or arms in children with SLE.",
@@ -15780,7 +15777,7 @@ const questionBank = {
                 "answer": "False"
             },
             {
-                "question": "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia. > Case > : (Final Summer Pediatric 2025)",
+                "question": "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia.",
                 "options": [
                     "True",
                     "False"
@@ -16225,7 +16222,7 @@ const questionBank = {
                 ]
             },
             {
-                "question": "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia. > Case > : (Final Summer Pediatric 2025)",
+                "question": "Bone changes as enlarged head, prominent frontal and parietal bosses are manifestations can occur in thalassemia.",
                 "options": [
                     "True",
                     "False"
