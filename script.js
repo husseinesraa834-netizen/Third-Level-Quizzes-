@@ -723,6 +723,140 @@ function showResults() {
     window.scrollTo(0, 0);
 }
 
+let reviewFilter = "all";
+
+/* Small style block for the review filters. Injected once. */
+function ensureReviewStyles() {
+    if (document.getElementById("review-filter-styles")) return;
+
+    const style = document.createElement("style");
+    style.id = "review-filter-styles";
+    style.textContent = `
+        .review-filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin: 14px 0 10px;
+        }
+
+        .review-filter-btn {
+            width: auto;
+            margin: 0;
+            padding: 9px 14px;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 10px;
+            border: 2px solid rgba(150, 150, 150, 0.45);
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .review-filter-btn:hover {
+            box-shadow: none;
+            transform: none;
+            border-color: #E58E6D;
+        }
+
+        .review-filter-btn.active {
+            background: #E58E6D;
+            border-color: #E58E6D;
+            color: #ffffff;
+        }
+
+        .review-summary {
+            text-align: center;
+            font-size: 14px;
+            margin: 6px 0 10px;
+            opacity: 0.85;
+        }
+
+        .review-item {
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 10px;
+            border: 1px solid rgba(150, 150, 150, 0.35);
+            border-left: 6px solid #9ca3af;
+        }
+
+        .review-item.correct { border-left-color: #16a34a; }
+        .review-item.incorrect { border-left-color: #dc2626; }
+        .review-item.unanswered { border-left-color: #f59e0b; }
+
+        .review-item h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+            line-height: 1.55;
+        }
+
+        .review-item p {
+            margin: 4px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .review-badge {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .review-badge.correct { background: #16a34a; }
+        .review-badge.incorrect { background: #dc2626; }
+        .review-badge.unanswered { background: #f59e0b; }
+
+        .review-empty {
+            text-align: center;
+            padding: 26px 12px;
+            font-size: 15px;
+            opacity: 0.8;
+        }
+    `;
+    document.head.appendChild(style);
+}
+
+function getReviewStats() {
+    let correct = 0;
+    let wrong = 0;
+    let unanswered = 0;
+
+    currentQuestions.forEach((question, index) => {
+        const correctIndex = question.options.findIndex(
+            option => option === question.answer
+        );
+        const selectedIndex = userAnswers[index];
+        const answered =
+            answeredQuestions[index] &&
+            selectedIndex !== null &&
+            selectedIndex !== undefined;
+
+        if (!answered) {
+            unanswered++;
+        } else if (selectedIndex === correctIndex) {
+            correct++;
+        } else {
+            wrong++;
+        }
+    });
+
+    return {
+        correct: correct,
+        wrong: wrong,
+        unanswered: unanswered,
+        answered: correct + wrong,
+        total: currentQuestions.length
+    };
+}
+
+function setReviewFilter(filter) {
+    reviewFilter = filter;
+    renderReview();
+}
+
 function showReview() {
     const resultScreen = document.getElementById("result-screen");
 
@@ -734,7 +868,56 @@ function showReview() {
         resultScreen.appendChild(reviewContainer);
     }
 
-    reviewContainer.innerHTML = "<h2>Exam Review</h2>";
+    ensureReviewStyles();
+    renderReview();
+}
+
+function renderReview() {
+    const reviewContainer = document.getElementById("review-container");
+    if (!reviewContainer) return;
+
+    const stats = getReviewStats();
+
+    reviewContainer.innerHTML = "";
+
+    const heading = document.createElement("h2");
+    heading.textContent = "Exam Review";
+    reviewContainer.appendChild(heading);
+
+    /* Filter buttons: everything, what was answered, or only the wrong ones. */
+    const bar = document.createElement("div");
+    bar.className = "review-filter-bar";
+
+    const filters = [
+        { key: "all", label: "All (" + stats.total + ")" },
+        { key: "answered", label: "Answered (" + stats.answered + ")" },
+        { key: "wrong", label: "Wrong only (" + stats.wrong + ")" },
+        { key: "unanswered", label: "Unanswered (" + stats.unanswered + ")" }
+    ];
+
+    filters.forEach(function (f) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = f.label;
+        btn.className =
+            "review-filter-btn" + (reviewFilter === f.key ? " active" : "");
+        btn.onclick = function () {
+            setReviewFilter(f.key);
+        };
+        bar.appendChild(btn);
+    });
+
+    reviewContainer.appendChild(bar);
+
+    const summary = document.createElement("p");
+    summary.className = "review-summary";
+    summary.textContent =
+        "Correct: " + stats.correct +
+        "  ·  Wrong: " + stats.wrong +
+        "  ·  Unanswered: " + stats.unanswered;
+    reviewContainer.appendChild(summary);
+
+    let shown = 0;
 
     currentQuestions.forEach((question, index) => {
         const correctIndex = question.options.findIndex(
@@ -743,39 +926,73 @@ function showReview() {
 
         const selectedIndex = userAnswers[index];
 
-        const isCorrect =
-            answeredQuestions[index] && selectedIndex === correctIndex;
+        const answered =
+            answeredQuestions[index] &&
+            selectedIndex !== null &&
+            selectedIndex !== undefined;
+
+        const isCorrect = answered && selectedIndex === correctIndex;
+
+        if (reviewFilter === "answered" && !answered) return;
+        if (reviewFilter === "wrong" && (!answered || isCorrect)) return;
+        if (reviewFilter === "unanswered" && answered) return;
+
+        shown++;
+
+        const statusClass = !answered
+            ? "unanswered"
+            : isCorrect
+                ? "correct"
+                : "incorrect";
 
         const reviewItem = document.createElement("div");
-
-        reviewItem.style.padding = "15px";
-        reviewItem.style.margin = "12px 0";
-        reviewItem.style.border = "1px solid #ccc";
-        reviewItem.style.borderRadius = "10px";
+        reviewItem.className = "review-item " + statusClass;
 
         const questionTitle = document.createElement("h3");
-        questionTitle.textContent = `Question ${index + 1}: ${question.question}`;
+        questionTitle.setAttribute("dir", "auto");
+        questionTitle.textContent =
+            "Question " + (index + 1) + ": " + question.question;
 
         const yourAnswer = document.createElement("p");
-
-        yourAnswer.textContent = answeredQuestions[index]
-            ? `Your answer: ${question.options[selectedIndex]}`
+        yourAnswer.setAttribute("dir", "auto");
+        yourAnswer.textContent = answered
+            ? "Your answer: " + question.options[selectedIndex]
             : "Your answer: Not answered";
 
         const correctAnswer = document.createElement("p");
-        correctAnswer.textContent = `Correct answer: ${question.answer}`;
+        correctAnswer.setAttribute("dir", "auto");
+        correctAnswer.textContent = "Correct answer: " + question.answer;
 
-        const status = document.createElement("p");
-        status.textContent = isCorrect ? "Correct" : "Incorrect";
-        status.style.fontWeight = "bold";
+        const badge = document.createElement("span");
+        badge.className = "review-badge " + statusClass;
+        badge.textContent = !answered
+            ? "Not answered"
+            : isCorrect
+                ? "Correct"
+                : "Wrong";
 
         reviewItem.appendChild(questionTitle);
         reviewItem.appendChild(yourAnswer);
         reviewItem.appendChild(correctAnswer);
-        reviewItem.appendChild(status);
+        reviewItem.appendChild(badge);
 
         reviewContainer.appendChild(reviewItem);
     });
+
+    if (shown === 0) {
+        const empty = document.createElement("p");
+        empty.className = "review-empty";
+
+        if (reviewFilter === "wrong") {
+            empty.textContent = "No wrong answers in this section. Well done!";
+        } else if (reviewFilter === "unanswered") {
+            empty.textContent = "Nothing left unanswered in this section.";
+        } else {
+            empty.textContent = "No questions to show here.";
+        }
+
+        reviewContainer.appendChild(empty);
+    }
 }
 
 function restartQuiz() {
