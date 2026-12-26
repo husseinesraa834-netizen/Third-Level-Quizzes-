@@ -30205,6 +30205,146 @@ const questionBank = {
                 ]
             },
             {
+                "question": "Combining different PICO concepts with AND will:",
+                "options": [
+                    "Increase the number of results",
+                    "Remove all filters",
+                    "Narrow the search",
+                    "Search only titles"
+                ],
+                "answer": "Narrow the search"
+            },
+            {
+                "question": "Google Scholar is best described as:",
+                "options": [
+                    "Specialized for nursing only",
+                    "Broad but less precise",
+                    "Only systematic reviews",
+                    "A guideline repository"
+                ],
+                "answer": "Broad but less precise"
+            },
+            {
+                "question": "Why is it recommended to start with the Cochrane Library?",
+                "options": [
+                    "It has the most journals",
+                    "It is free only",
+                    "It contains only case reports",
+                    "It provides systematic reviews (secondary evidence)"
+                ],
+                "answer": "It provides systematic reviews (secondary evidence)"
+            },
+            {
+                "question": "Why should we retrieve the full text instead of relying on the abstract?",
+                "options": [
+                    "The abstract alone is not enough to judge a trial's quality",
+                    "Abstracts are always wrong",
+                    "Full text is shorter",
+                    "Abstracts are not indexed"
+                ],
+                "answer": "The abstract alone is not enough to judge a trial's quality"
+            },
+            {
+                "question": "A randomized controlled trial is a study in which:",
+                "options": [
+                    "Women are followed over time",
+                    "Cases are compared with controls",
+                    "Participants are randomly assigned to groups",
+                    "A rare complication is described"
+                ],
+                "answer": "Participants are randomly assigned to groups"
+            },
+            {
+                "question": "You want evidence on massage for labor pain and need to include both the “labor” and “labour” spellings. Which search string is correct?",
+                "options": [
+                    "labor pain AND labour pain AND massage",
+                    "(labor pain OR labour pain) AND massage",
+                    "(labor pain AND labour pain) OR massage",
+                    "labor pain NOT massage"
+                ],
+                "answer": "(labor pain OR labour pain) AND massage"
+            },
+            {
+                "question": "Read this question: “In women after cesarean section, does a silver dressing compared to a standard gauze dressing reduce surgical site infection?” Which part is the C (Comparison)?",
+                "options": [
+                    "Standard gauze dressing",
+                    "Silver dressing",
+                    "Women after cesarean section",
+                    "Surgical site infection"
+                ],
+                "answer": "Standard gauze dressing"
+            },
+            {
+                "question": "A researcher writes: “Women who practice perineal massage will have fewer perineal tears than women who do not.” Which step of the research process does this statement represent?",
+                "options": [
+                    "Literature review",
+                    "Research design",
+                    "Developing the hypothesis",
+                    "Generalizations and interpretation"
+                ],
+                "answer": "Developing the hypothesis"
+            },
+            {
+                "question": "A questionnaire gives very different scores when the same women complete it twice, one week apart, with no change in their condition. Which criterion of a good research process is most directly compromised?",
+                "options": [
+                    "Reliability",
+                    "Feasibility",
+                    "Timeliness",
+                    "Relevance"
+                ],
+                "answer": "Reliability"
+            },
+            {
+                "question": "A student proposes the research question: “How can health be improved?” Which criterion of a clear research question is most clearly lacking?",
+                "options": [
+                    "Ethics",
+                    "Specificity",
+                    "Timeliness",
+                    "Transparency"
+                ],
+                "answer": "Specificity"
+            },
+            {
+                "question": "A literature review helps the researcher to:",
+                "options": [
+                    "Avoid reading other studies",
+                    "Understand existing knowledge",
+                    "Skip hypothesis formulation",
+                    "Limit research scope unnecessarily"
+                ],
+                "answer": "Understand existing knowledge"
+            },
+            {
+                "question": "A hypothesis is a:",
+                "options": [
+                    "Proven fact",
+                    "Random guess",
+                    "Testable prediction about variables",
+                    "Summary of findings"
+                ],
+                "answer": "Testable prediction about variables"
+            },
+            {
+                "question": "The research design involves:",
+                "options": [
+                    "Choosing irrelevant methods",
+                    "Planning the structure and approach",
+                    "Ignoring sample selection",
+                    "Skipping ethical approval"
+                ],
+                "answer": "Planning the structure and approach"
+            },
+            {
+                "question": "Sample design includes:",
+                "options": [
+                    "Selecting participants",
+                    "Writing references",
+                    "Collecting data",
+                    "Publishing results"
+                ],
+                "answer": "Selecting participants"
+            },
+            {
                 "question": "What is considered the gold standard for clinical trials?",
                 "options": [
                     "Cohort Study.",
@@ -30282,6 +30422,604 @@ const questionBank = {
                     "Research Design Questions",
                     "Evidence-Based Practice Final Exam"
                 ]
+            },
+            {
+                "question": "For which of the following research questions would qualitative methods be most appropriate?",
+                "options": [
+                    "Which pain medications decrease the need for sleep medication in elderly patients?",
+                    "What is the meaning of health for migrant farm-worker women?",
+                    "Under what conditions does a decubitus ulcer heal most quickly?",
+                    "How does frequency of medication administration impact pain following knee replacement surgery?"
+                ],
+                "answer": "What is the meaning of health for migrant farm-worker women?"
+            },
+            {
+                "question": "A nurse is conducting a research study on how Mark, an AIDS client lives his life. The design suited for this study is:",
+                "options": [
+                    "Historical",
+                    "Case Study",
+                    "Phenomenological",
+                    "Ethnographic"
+                ],
+                "answer": "Case Study"
+            },
+            {
+                "question": "If you want to assess risk factors of having a child with Down syndrome, you should utilize which of the following research designs:",
+                "options": [
+                    "Cohort study",
+                    "Case Control study",
+                    "Qualitative studies",
+                    "RCT"
+                ],
+                "answer": "Case Control study"
+            },
+            {
+                "question": "Which of the following statement is NOT true about quantitative research?",
+                "options": [
+                    "It generating numerical data",
+                    "Use structured data collection methods",
+                    "The study design typically evolves over the course of the study",
+                    "Rarely depart from predetermined research design"
+                ],
+                "answer": "The study design typically evolves over the course of the study"
+            },
+            {
+                "question": "Which of the following phrases would be found in a report of a qualitative study?",
+                "options": [
+                    "The control group received no instruction.",
+                    "Pain was measured using the Abbott pain scale",
+                    "The hypothesis of this study is?",
+                    "Subjects were asked to relate their perceptions of pain"
+                ],
+                "answer": "Subjects were asked to relate their perceptions of pain"
+            },
+            {
+                "question": "What does the term 'reliability' of data collection tool indicate?",
+                "options": [
+                    "That the results are accurate",
+                    "That the researcher can be trusted",
+                    "That the tool yield constant result when used by different researcher",
+                    "That the questionnaire can be regarded as measuring accurately what is intended to be measured"
+                ],
+                "answer": "That the tool yield constant result when used by different researcher"
+            },
+            {
+                "question": "You are critically read a clinical trial aiming to find an answer to the question 'Are the methods used in the study correct and are the results accurate?' This question refers to:",
+                "options": [
+                    "External validity",
+                    "Data collection",
+                    "Internal validity",
+                    "Dissemination of findings"
+                ],
+                "answer": "Internal validity"
+            },
+            {
+                "question": "Which of the following is the first step in starting the research process?",
+                "options": [
+                    "Searching sources of information",
+                    "Survey of related literature",
+                    "Identification of problem",
+                    "Communicating results"
+                ],
+                "answer": "Identification of problem"
+            },
+            {
+                "question": "A study conducted to examine the effect of folic acid administration during pregnancy and follow the subjects several times for the incidence of congenital anomalies. What is the type of research design?",
+                "options": [
+                    "Prospective",
+                    "Cross-sectional",
+                    "Retrospective",
+                    "Case-control"
+                ],
+                "answer": "Prospective"
+            },
+            {
+                "question": "In experimental studies, which of the following statements reflect the meaning of hypothesis?",
+                "options": [
+                    "A statement that the researcher wants to test through the data collected in a study",
+                    "A research questions the results will answer",
+                    "A theory that underpins the study",
+                    "A statistical method for calculating the extent to which the results could have happened by chance"
+                ],
+                "answer": "A statement that the researcher wants to test through the data collected in a study"
+            },
+            {
+                "question": "What is a pilot study?",
+                "options": [
+                    "A study to test the research hypotheses",
+                    "A study involving pilots.",
+                    "A study to test the tool of data collection",
+                    "A study that is the first of its type."
+                ],
+                "answer": "A study to test the tool of data collection"
+            },
+            {
+                "question": "In reviewing literature for an evidence-based practice study, the nurse realizes that the most reliable level of evidence is the:",
+                "options": [
+                    "Systematic review and meta-analysis",
+                    "Randomized control trial (RCT)",
+                    "Case control study",
+                    "Cohort studies"
+                ],
+                "answer": "Systematic review and meta-analysis"
+            },
+            {
+                "question": "Adult female taking hormonal contraceptive method, what is the probability of getting breast cancer? This question relates to which of the following categories:",
+                "options": [
+                    "Intervention",
+                    "Diagnosis",
+                    "Frequency",
+                    "Etiology"
+                ],
+                "answer": "Etiology"
+            },
+            {
+                "question": "Are constant low-pressure beds more effective than high specification foam mattresses in reducing pressure ulcer? What is the missed element in this clinical question?",
+                "options": [
+                    "Population",
+                    "Intervention",
+                    "Outcome",
+                    "Comparison"
+                ],
+                "answer": "Population"
+            },
+            {
+                "question": "Are warm compresses being more effective than cold compresses in reducing pain resulting from episiotomy? What is the most appropriate research design to answer this clinical question?",
+                "options": [
+                    "RCT",
+                    "Cohort",
+                    "Case-control",
+                    "Cross-sectional"
+                ],
+                "answer": "RCT"
+            },
+            {
+                "question": "In adult female with human papilloma virus, what is the probability of getting cervical cancer? This question relates to which of the following categories:",
+                "options": [
+                    "Intervention",
+                    "Diagnosis",
+                    "Frequency",
+                    "Prognosis"
+                ],
+                "answer": "Prognosis"
+            },
+            {
+                "question": "In adult male with inguinal hernia, what is the increased risk of strangulation? This question relates to which of the following categories:",
+                "options": [
+                    "Intervention",
+                    "Prognosis",
+                    "Frequency",
+                    "Etiology"
+                ],
+                "answer": "Prognosis"
+            },
+            {
+                "question": "The optimal study design that help you to answer question about effectiveness of an intervention is:",
+                "options": [
+                    "Randomized controlled trial",
+                    "Cohort studies",
+                    "Case-control studies",
+                    "Cross-sectional study"
+                ],
+                "answer": "Randomized controlled trial"
+            },
+            {
+                "question": "For pregnant women, is oral glucose tolerance test as accurate as glycosylated hemoglobin for diagnosing gestational diabetes? This question relates to which of the following categories:",
+                "options": [
+                    "Intervention",
+                    "Diagnosis",
+                    "Frequency",
+                    "Prognosis"
+                ],
+                "answer": "Diagnosis"
+            },
+            {
+                "question": "What is the incidence of postpartum hemorrhage among multiparous women?",
+                "options": [
+                    "Etiology",
+                    "Diagnosis",
+                    "Frequency",
+                    "Prognosis"
+                ],
+                "answer": "Frequency"
+            },
+            {
+                "question": "In patients with type 2 diabetes mellitus, does debridement and offloading therapy compared to debridement alone improve wound healing and prevent amputation? Determine the intervention in this clinical question:",
+                "options": [
+                    "Patients with type 2 diabetes mellitus",
+                    "Debridement and offloading therapy",
+                    "Debridement alone",
+                    "Prevention of amputation"
+                ],
+                "answer": "Debridement and offloading therapy"
+            },
+            {
+                "question": "In patients undergoing abdominal surgery, is chewing gum post-operatively affects post-operative ileus? Determine the missed element in this question:",
+                "options": [
+                    "Population",
+                    "Intervention",
+                    "Comparison",
+                    "Outcome"
+                ],
+                "answer": "Comparison"
+            },
+            {
+                "question": "When searching electronic databases for evidence, the first step in search strategy is to:",
+                "options": [
+                    "Review the literature",
+                    "Formulate the PICO question",
+                    "Execute the search",
+                    "Refine results"
+                ],
+                "answer": "Formulate the PICO question"
+            },
+            {
+                "question": "What is the best source to use when searching for the highest level of evidence?",
+                "options": [
+                    "Pubmed database",
+                    "Cochrane library",
+                    "Doctoral dissertation",
+                    "An electronic database"
+                ],
+                "answer": "Cochrane library"
+            },
+            {
+                "question": "While searching electronic databases for evidence, if you typed 'cancer OR death' your search result will contain:",
+                "options": [
+                    "Articles with both the word death and the word cancer",
+                    "Articles with either the word death and the word cancer",
+                    "Articles with the word death but not the word cancer",
+                    "Articles with the word cancer but not the word death"
+                ],
+                "answer": "Articles with either the word death and the word cancer"
+            },
+            {
+                "question": "The term defined as a method to maintain a comparable treatment and control groups is:",
+                "options": [
+                    "Intention to treat analysis",
+                    "Apply relevant inclusion/exclusion criteria",
+                    "Random assignment",
+                    "Random sample"
+                ],
+                "answer": "Random assignment"
+            },
+            {
+                "question": "All the following statements are true about placebo effect EXCEPT:",
+                "options": [
+                    "The measurable or observable improvement in health not attributable to actual treatment",
+                    "The effect that is attributable to the expectation that the treatment will have an effect",
+                    "The control group should receive a placebo treatment to eliminate placebo effect",
+                    "It is more common to occur in a trial where a treatment is compared with placebo"
+                ],
+                "answer": "It is more common to occur in a trial where a treatment is compared with placebo"
+            },
+            {
+                "question": "To provide patient care of the highest quality, nurses utilize an evidence-based practice approach because evidence-based practice is:",
+                "options": [
+                    "A guide for nurses in making clinical decisions",
+                    "Based on the latest textbook information.",
+                    "Easily applied at the bedside",
+                    "Always right for all situations"
+                ],
+                "answer": "A guide for nurses in making clinical decisions"
+            },
+            {
+                "question": "The \"sample group\" in a study is important in determining the study's relevance to individual consumers because:",
+                "options": [
+                    "The individual consumer may use informed choice to select the most appropriate study on which to base service provision",
+                    "The context and characteristics of the individual being studied could be different from that of an individual consumer",
+                    "The number of people who participated in the study could be different than the number of individual consumers being served"
+                ],
+                "answer": "The context and characteristics of the individual being studied could be different from that of an individual consumer"
+            },
+            {
+                "question": "If the value of 0.05 is set as the threshold for statistical significance and the p-value of your test is 0.14, this means that:",
+                "options": [
+                    "The researcher can reject the null hypothesis",
+                    "The researcher can accept the null hypothesis",
+                    "The result is statistically significant",
+                    "The probability that the result occurred by chance is less than 5%"
+                ],
+                "answer": "The researcher can accept the null hypothesis"
+            },
+            {
+                "question": "The following statements are true about measurement bias EXCEPT:",
+                "options": [
+                    "It can occur if outcome assessor knows which group the subject is in",
+                    "It occurs if outcomes are measured in different way for subjects",
+                    "It can be avoided by double blinding approach",
+                    "It reflects the human tendency to push results in the direction that they are predicted to go"
+                ],
+                "answer": "It occurs if outcomes are measured in different way for subjects"
+            },
+            {
+                "question": "Critical appraisal of research article included the following aspects EXCEPT:",
+                "options": [
+                    "Validity of study findings",
+                    "Study results",
+                    "Author affiliation",
+                    "Applicability of the results"
+                ],
+                "answer": "Author affiliation"
+            },
+            {
+                "question": "All of the following are factors that should be considered before deciding to apply the evidence to your patient EXCEPT:",
+                "options": [
+                    "Number of available studies",
+                    "Similarity of study sample to your patient",
+                    "Feasibility of the treatment",
+                    "The potential benefits and harms of treatment"
+                ],
+                "answer": "Number of available studies"
+            },
+            {
+                "question": "Which of the following terms represent the number of patients with a specific condition that must be treated with a particular intervention to achieve a desired outcome for one patient?",
+                "options": [
+                    "Numbers Needed to Treat",
+                    "Probability",
+                    "p value",
+                    "Number Needed to Harm"
+                ],
+                "answer": "Numbers Needed to Treat"
+            },
+            {
+                "question": "Which of the following terms represent the number of patients who receive a specific treatment, to one patient experience adverse effect?",
+                "options": [
+                    "Odd ratio",
+                    "Probability",
+                    "number needed to treat",
+                    "Number needed to harm"
+                ],
+                "answer": "Number needed to harm"
+            },
+            {
+                "question": "If the value of 0.05 is set as the threshold for statistical significance and the p-value of your test is 0.01, this means that:",
+                "options": [
+                    "The intervention under investigation is not effective",
+                    "The researcher can accept the null hypothesis",
+                    "The result of the study is statistically significant",
+                    "The probability of the result occurring by chance is more than 5%"
+                ],
+                "answer": "The result of the study is statistically significant"
+            },
+            {
+                "question": "What is the first step in finding appropriate evidence to apply to individual consumers?",
+                "options": [
+                    "Search for the best evidence available",
+                    "Evaluate the outcome",
+                    "Formulate well-defined, answerable questions",
+                    "Critically appraise the evidence"
+                ],
+                "answer": "Formulate well-defined, answerable questions"
+            },
+            {
+                "question": "All of the following are true about allocation concealment EXCEPT:",
+                "options": [
+                    "It prevents selection bias",
+                    "It ensures comparable groups",
+                    "The person randomizing the patients does not know to what group patients are allocated",
+                    "It ensures a representative sample"
+                ],
+                "answer": "It ensures a representative sample"
+            },
+            {
+                "question": "In caring for patients, it is important for the nurse to realize that evidence-based practice is:",
+                "options": [
+                    "The only valid source of knowledge that should be used",
+                    "Secondary to traditional or standard care knowledge",
+                    "Dependent on patient values and expectations.",
+                    "Not shown to provide better patient outcomes."
+                ],
+                "answer": "Dependent on patient values and expectations."
+            },
+            {
+                "question": "After formulation of the research hypothesis, the next step in the research process is to:",
+                "options": [
+                    "Select the population",
+                    "Review the literature",
+                    "Selecting a research design",
+                    "Discussion and or clinical implications"
+                ],
+                "answer": "Selecting a research design"
+            },
+            {
+                "question": "In quasi experimental research, Within-subjects comparison means:",
+                "options": [
+                    "Comparing subjects of one study to subjects in other study",
+                    "Comparison between two or more groups of different subjects",
+                    "Comparing the same subjects before and after an intervention",
+                    "Participants being compared are different people"
+                ],
+                "answer": "Comparing the same subjects before and after an intervention"
+            },
+            {
+                "question": "The primary purpose for reviewing literature is to:",
+                "options": [
+                    "Organize materials related to the problem of interest",
+                    "Gathering data about what is already known or unknown about the problem",
+                    "Identify if problem can be replicated",
+                    "Answering the research question"
+                ],
+                "answer": "Gathering data about what is already known or unknown about the problem"
+            },
+            {
+                "question": "Which among the following is the most important characteristic of a sample?",
+                "options": [
+                    "Appropriate number",
+                    "Location",
+                    "Randomization",
+                    "Representativeness"
+                ],
+                "answer": "Representativeness"
+            },
+            {
+                "question": "How would you define 'the research process'?",
+                "options": [
+                    "The researcher's plan of action to be followed when carrying out research",
+                    "A method of collecting research data.",
+                    "The systematic steps the researcher follows to find answers to a research questions",
+                    "The account of a study the researcher will write at the end of the study ready for publication"
+                ],
+                "answer": "The systematic steps the researcher follows to find answers to a research questions"
+            },
+            {
+                "question": "What is the best design to study the incidence of a disease?",
+                "options": [
+                    "Cross-sectional study",
+                    "Case-control study",
+                    "Cohort study",
+                    "RCT"
+                ],
+                "answer": "Cohort study"
+            },
+            {
+                "question": "Which of the following is considered a threat to internal validity?",
+                "options": [
+                    "Randomization",
+                    "Blinding",
+                    "Selection bias"
+                ],
+                "answer": "Selection bias"
+            },
+            {
+                "question": "Mortality effects in research design are also called:",
+                "options": [
+                    "Sensitization",
+                    "Attrition",
+                    "Manipulation",
+                    "Homogenous sample"
+                ],
+                "answer": "Attrition"
+            },
+            {
+                "question": "Co-intervention occurs when:",
+                "options": [
+                    "Subjects are randomly selected",
+                    "Researchers manipulate the dependent variable",
+                    "Participants are blinded",
+                    "Multiple treatments is taken with studied intervention"
+                ],
+                "answer": "Multiple treatments is taken with studied intervention"
+            },
+            {
+                "question": "Randomization helps researchers by:",
+                "options": [
+                    "Improving representativeness",
+                    "Reducing sample size",
+                    "Increasing bias",
+                    "Preventing blinding"
+                ],
+                "answer": "Improving representativeness"
+            },
+            {
+                "question": "The group receiving the intervention is called the:",
+                "options": [
+                    "Control group",
+                    "Experimental group",
+                    "Random group",
+                    "Blind group"
+                ],
+                "answer": "Experimental group"
+            },
+            {
+                "question": "Consistency in data collection procedures means:",
+                "options": [
+                    "Using different instruments for each subject",
+                    "Collecting data at different times",
+                    "Applying the same procedures for all subjects",
+                    "Allowing subjects to choose methods"
+                ],
+                "answer": "Applying the same procedures for all subjects"
+            },
+            {
+                "question": "Blinding in research is mainly used to:",
+                "options": [
+                    "Increase sample size",
+                    "Minimize bias",
+                    "Reduce costs",
+                    "Shorten study duration"
+                ],
+                "answer": "Minimize bias"
+            },
+            {
+                "question": "In a single-blind study, who is unaware of the treatment assignment?",
+                "options": [
+                    "Data collectors only",
+                    "Researchers only",
+                    "Participants only",
+                    "Statisticians only"
+                ],
+                "answer": "Participants only"
+            },
+            {
+                "question": "RCTs are mainly used to test the:",
+                "options": [
+                    "Population size",
+                    "Effectiveness of therapeutic interventions",
+                    "Hospital administration",
+                    "Educational methods only"
+                ],
+                "answer": "Effectiveness of therapeutic interventions"
+            },
+            {
+                "question": "The control group in an RCT may receive:",
+                "options": [
+                    "Placebo",
+                    "Standard treatment",
+                    "No intervention",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "RCTs may not be possible in some situations because of:",
+                "options": [
+                    "Lack of patients",
+                    "Ethical reasons",
+                    "Small sample size",
+                    "Statistical analysis"
+                ],
+                "answer": "Ethical reasons"
+            },
+            {
+                "question": "RCTs are described as:",
+                "options": [
+                    "Qualitative studies",
+                    "Descriptive studies only",
+                    "Quantitative, and comparative experiments",
+                    "Cross-sectional studies"
+                ],
+                "answer": "Quantitative, and comparative experiments"
+            },
+            {
+                "question": "The most accurate way to determine a cause-effect relationship is:",
+                "options": [
+                    "Case series",
+                    "Qualitative study",
+                    "RCT",
+                    "Survey research"
+                ],
+                "answer": "RCT"
+            },
+            {
+                "question": "Having a control group allows researchers to:",
+                "options": [
+                    "Avoid collecting data",
+                    "Compare treatments with alternatives",
+                    "Increase confounding variables",
+                    "Eliminate participants"
+                ],
+                "answer": "Compare treatments with alternatives"
+            },
+            {
+                "question": "When data are combined from smaller studies into a larger sample size, which can then be statistically evaluated in a stronger fashion than the smaller samples, the following term is applied:",
+                "options": [
+                    "Prospective study",
+                    "Case-control study",
+                    "Cohort study",
+                    "Meta-analysis"
+                ],
+                "answer": "Meta-analysis"
             }
         ],
         "tf": [
@@ -44054,7 +44792,7 @@ const questionSections = {
             "name": "Dr. Lawahez's Questions",
             "mcq": [
                 351,
-                367
+                381
             ],
             "tf": [
                 64,
@@ -44065,8 +44803,20 @@ const questionSections = {
             "key": "research-design-questions",
             "name": "Research Design Questions",
             "mcq": [
-                367,
-                374
+                381,
+                388
+            ],
+            "tf": [
+                69,
+                69
+            ]
+        },
+        {
+            "key": "final-practice-2026-second-term",
+            "name": "Final Practice 2026",
+            "mcq": [
+                388,
+                448
             ],
             "tf": [
                 69,
