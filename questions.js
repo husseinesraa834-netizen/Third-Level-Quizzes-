@@ -29475,6 +29475,46 @@ const questionBank = {
                 ]
             },
             {
+                      "question": "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
+                      "options": [
+                                "An electronic database",
+                                "Doctoral dissertations",
+                                "PubMed data base",
+                                "The Cochrane Statistical Methods"
+                      ],
+                      "answer": "PubMed data base"
+            },
+            {
+                      "question": "One method to maintain a comparable treatment and control groups is:",
+                      "options": [
+                                "Intention to treat analysis",
+                                "Random assignment",
+                                "Apply relevant inclusion/ exclusion criteria",
+                                "Random sample"
+                      ],
+                      "answer": "Random assignment"
+            },
+            {
+                      "question": "While searching electronic databases, if you typed 'diet AND weight' your search result will contain:",
+                      "options": [
+                                "Articles with both the word diet and the word weight",
+                                "Articles with either the word diet or the word weight",
+                                "Articles with the word diet but not the word weight",
+                                "Articles with the word weight but not the word diet"
+                      ],
+                      "answer": "Articles with both the word diet and the word weight"
+            },
+            {
+                      "question": "While searching electronic databases for evidence, if you typed 'cancer OR death' your search result will contain:",
+                      "options": [
+                                "Articles with both the word death and the word cancer",
+                                "Articles with either the word death or the word cancer",
+                                "Articles with the word death but not the word cancer",
+                                "Articles with the word cancer but not the word death"
+                      ],
+                      "answer": "Articles with either the word death or the word cancer"
+            },
+            {
                 "question": "Evidence from systematic reviews or meta-analysis of randomized control trials:",
                 "options": [
                     "Level 1 of Evidence",
@@ -44692,39 +44732,15 @@ const questionSections = {
     ],
     "evidenceBasedPractice": [
         {
-            "key": "quizzes",
-            "name": "Quizzes",
+            "key": "final-practice-2023",
+            "name": "Final Practice 2023",
             "mcq": [
-                0,
-                41
+                164,
+                231
             ],
             "tf": [
-                0,
-                10
-            ]
-        },
-        {
-            "key": "midterm-practice",
-            "name": "Midterm Practice",
-            "mcq": [
-                41,
-                50
-            ],
-            "tf": [
-                10,
-                14
-            ]
-        },
-        {
-            "key": "final-practice-2025",
-            "name": "Final Practice 2025",
-            "mcq": [
-                50,
-                122
-            ],
-            "tf": [
-                14,
-                14
+                40,
+                45
             ]
         },
         {
@@ -44740,23 +44756,23 @@ const questionSections = {
             ]
         },
         {
-            "key": "final-practice-2023",
-            "name": "Final Practice 2023",
+            "key": "final-practice-2025",
+            "name": "Final Practice 2025",
             "mcq": [
-                164,
-                231
+                50,
+                122
             ],
             "tf": [
-                40,
-                45
+                14,
+                14
             ]
         },
         {
             "key": "evidence-based-practice-final-exam",
-            "name": "Evidence-Based Practice Final Exam",
+            "name": "Final Practice 2026 (First term)",
             "mcq": [
                 231,
-                311
+                315
             ],
             "tf": [
                 45,
@@ -44764,11 +44780,47 @@ const questionSections = {
             ]
         },
         {
+            "key": "final-practice-2026-second-term",
+            "name": "Final Practice 2026 (Second term)",
+            "mcq": [
+                392,
+                452
+            ],
+            "tf": [
+                69,
+                69
+            ]
+        },
+        {
+            "key": "midterm-practice",
+            "name": "Midterm Practice",
+            "mcq": [
+                41,
+                50
+            ],
+            "tf": [
+                10,
+                14
+            ]
+        },
+        {
+            "key": "quizzes",
+            "name": "Quizzes",
+            "mcq": [
+                0,
+                41
+            ],
+            "tf": [
+                0,
+                10
+            ]
+        },
+        {
             "key": "dr-hala-s-questions",
             "name": "Dr. Hala's Questions",
             "mcq": [
-                311,
-                337
+                315,
+                341
             ],
             "tf": [
                 55,
@@ -44779,8 +44831,8 @@ const questionSections = {
             "key": "instructor-s-questions-2026",
             "name": "Instructor's Questions 2026",
             "mcq": [
-                337,
-                351
+                341,
+                355
             ],
             "tf": [
                 64,
@@ -44791,35 +44843,11 @@ const questionSections = {
             "key": "dr-lawahez-s-questions",
             "name": "Dr. Lawahez's Questions",
             "mcq": [
-                351,
-                381
+                355,
+                392
             ],
             "tf": [
                 64,
-                69
-            ]
-        },
-        {
-            "key": "research-design-questions",
-            "name": "Research Design Questions",
-            "mcq": [
-                381,
-                388
-            ],
-            "tf": [
-                69,
-                69
-            ]
-        },
-        {
-            "key": "final-practice-2026-second-term",
-            "name": "Final Practice 2026",
-            "mcq": [
-                388,
-                448
-            ],
-            "tf": [
-                69,
                 69
             ]
         }
