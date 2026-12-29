@@ -23547,15 +23547,323 @@ const questionBank = {
                 "answer": "To check chest tube position/lung expansion/air or fluid collections and evaluate for any leak at the esophageal anastomosis before or during advancing feeds"
             },
             {
-                "question": "Polyhydramnios is frequently observed in all of the following conditions except:",
+                "question": "At what age is cleft lip repair typically started?",
                 "options": [
-                    "Esophageal atresia.",
-                    "Duodenal atresia.",
-                    "Pyloric atresia.",
-                    "Hirschsprung's disease.",
-                    "Congenital diaphragmatic hernia."
+                    "At 6 months of age",
+                    "At 2 years of age",
+                    "At 1 month of age",
+                    "After school age"
                 ],
-                "answer": "Hirschsprung's disease."
+                "answer": "At 1 month of age"
+            },
+            {
+                "question": "What is the most common renal tumor in children?",
+                "options": [
+                    "Neuroblastoma",
+                    "Nephroblastoma",
+                    "Hepatoblastoma",
+                    "Medulloblastoma"
+                ],
+                "answer": "Nephroblastoma"
+            },
+            {
+                "question": "Where is the urethral meatus located in epispadias?",
+                "options": [
+                    "Below the normal site",
+                    "Above the normal site",
+                    "At the normal site",
+                    "At the scrotum"
+                ],
+                "answer": "Above the normal site"
+            },
+            {
+                "question": "At what age can surgery be performed for a child with hypospadias?",
+                "options": [
+                    "1.5 months",
+                    "2 months",
+                    "6 months"
+                ],
+                "answer": "6 months"
+            },
+            {
+                "question": "In congenital diaphragmatic hernia (CDH), what is the defect caused by?",
+                "options": [
+                    "Esophagitis",
+                    "Aortic opening",
+                    "Pleuroperitoneal communication",
+                    "Normal diaphragm closure"
+                ],
+                "answer": "Pleuroperitoneal communication"
+            },
+            {
+                "question": "When is congenital hypertrophic pyloric stenosis (CHPS) present?",
+                "options": [
+                    "Since birth",
+                    "After 1 month",
+                    "After 2 months",
+                    "From 2 weeks to 1 month after birth (2–4 weeks after birth)"
+                ],
+                "answer": "From 2 weeks to 1 month after birth (2–4 weeks after birth)"
+            },
+            {
+                "question": "What is the minimum muscle thickness on ultrasound used to diagnose congenital hypertrophic pyloric stenosis?",
+                "options": [
+                    "2 mm",
+                    "3 mm",
+                    "4 mm",
+                    "1 mm"
+                ],
+                "answer": "4 mm"
+            },
+            {
+                "question": "What is the most common type of esophageal atresia with tracheoesophageal fistula?",
+                "options": [
+                    "Type A",
+                    "Type B",
+                    "Type C",
+                    "Type D"
+                ],
+                "answer": "Type C"
+            },
+            {
+                "question": "In which type of esophageal atresia is the stomach gasless?",
+                "options": [
+                    "Type C",
+                    "Type A (pure atresia without fistula)",
+                    "Type D",
+                    "Type E"
+                ],
+                "answer": "Type A (pure atresia without fistula)"
+            },
+            {
+                "question": "What is the major cause of congenital inguinal hernia?",
+                "options": [
+                    "Incomplete closure of the inguinal canal",
+                    "Patent or persistent processus vaginalis",
+                    "Weak abdominal wall muscles",
+                    "Increased intra-abdominal pressure"
+                ],
+                "answer": "Patent or persistent processus vaginalis"
+            },
+            {
+                "question": "What is the most common complication of esophageal atresia repair?",
+                "options": [
+                    "Anastomotic stricture",
+                    "Gastroesophageal reflux (regurgitation)",
+                    "Wound infection",
+                    "Recurrent fistula"
+                ],
+                "answer": "Gastroesophageal reflux (regurgitation)"
+            },
+            {
+                "question": "What is the most dangerous (life-threatening) complication after esophageal atresia repair?",
+                "options": [
+                    "Gastroesophageal reflux",
+                    "Anastomotic leak",
+                    "Pneumonia",
+                    "Aspiration"
+                ],
+                "answer": "Anastomotic leak"
+            },
+            {
+                "question": "What is the most common type of anorectal malformation in females?",
+                "options": [
+                    "Rectoperineal fistula",
+                    "Rectovestibular fistula",
+                    "Cloacal malformation",
+                    "Rectovaginal fistula"
+                ],
+                "answer": "Rectovestibular fistula"
+            },
+            {
+                "question": "What is the most common type of anorectal malformation in males?",
+                "options": [
+                    "Rectoperineal fistula",
+                    "Rectourethral fistula",
+                    "Rectovesical fistula",
+                    "Imperforate anus without fistula"
+                ],
+                "answer": "Rectourethral fistula"
+            },
+            {
+                "question": "What is included in VACTERL syndrome?",
+                "options": [
+                    "Cardiac anomalies",
+                    "Esophageal atresia",
+                    "Anorectal malformation",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "What is the most common transition point (most affected site) in Hirschsprung disease?",
+                "options": [
+                    "Ascending colon",
+                    "Transverse colon",
+                    "Rectosigmoid",
+                    "Cecum"
+                ],
+                "answer": "Rectosigmoid"
+            },
+            {
+                "question": "What is the gold-standard/most important diagnostic investigation for Hirschsprung disease?",
+                "options": [
+                    "Abdominal X-ray",
+                    "Barium enema",
+                    "Rectal biopsy",
+                    "Anorectal manometry"
+                ],
+                "answer": "Rectal biopsy"
+            },
+            {
+                "question": "What is the most dangerous complication of Hirschsprung disease?",
+                "options": [
+                    "Chronic constipation",
+                    "Fecal impaction",
+                    "Hirschsprung-associated enterocolitis",
+                    "Megacolon"
+                ],
+                "answer": "Hirschsprung-associated enterocolitis"
+            },
+            {
+                "question": "What is the major cause of congenital inguinal hernia? (repeated in the recording)",
+                "options": [
+                    "Incomplete closure of the inguinal canal",
+                    "Patent or persistent processus vaginalis",
+                    "Weak abdominal wall muscles",
+                    "Increased intra-abdominal pressure"
+                ],
+                "answer": "Patent or persistent processus vaginalis"
+            },
+            {
+                "question": "What is the surgical procedure of choice for congenital inguinal hernia in children?",
+                "options": [
+                    "Hernioplasty",
+                    "Herniorrhaphy",
+                    "Herniotomy",
+                    "Laparoscopic mesh repair"
+                ],
+                "answer": "Herniotomy"
+            },
+            {
+                "question": "When should congenital inguinal hernia repair be performed after diagnosis?",
+                "options": [
+                    "At 6 months of age",
+                    "At 1 year of age",
+                    "As soon as the diagnosis is made",
+                    "After puberty"
+                ],
+                "answer": "As soon as the diagnosis is made"
+            },
+            {
+                "question": "How long is a non-communicating hydrocele typically observed before considering surgical intervention?",
+                "options": [
+                    "Until 1 month of age",
+                    "Until 6 months of age",
+                    "Until 1 year of age",
+                    "Until 5 years of age"
+                ],
+                "answer": "Until 1 year of age"
+            },
+            {
+                "question": "Which diagnostic test is used to identify a hydrocele?",
+                "options": [
+                    "Doppler ultrasound",
+                    "Transillumination test",
+                    "Voiding cystourethrogram",
+                    "CT scan"
+                ],
+                "answer": "Transillumination test"
+            },
+            {
+                "question": "At what age is orchidopexy typically performed for an undescended testis?",
+                "options": [
+                    "At birth",
+                    "At 1 month of age",
+                    "At 6 months of age",
+                    "At 3 years of age"
+                ],
+                "answer": "At 6 months of age"
+            },
+            {
+                "question": "What is the most common malignancy associated with an intra-abdominal undescended testis?",
+                "options": [
+                    "Teratoma",
+                    "Seminoma",
+                    "Yolk sac tumor",
+                    "Embryonal carcinoma"
+                ],
+                "answer": "Seminoma"
+            },
+            {
+                "question": "What is the appropriate management for a retractile testis?",
+                "options": [
+                    "Immediate orchidopexy",
+                    "Hormonal therapy",
+                    "Reassurance of the parents",
+                    "Orchiectomy"
+                ],
+                "answer": "Reassurance of the parents"
+            },
+            {
+                "question": "Which of the following features are characteristic of hypospadias?",
+                "options": [
+                    "Ventral urethral opening below the normal site",
+                    "Chordee",
+                    "Deficient ventral prepuce",
+                    "All of the above"
+                ],
+                "answer": "All of the above"
+            },
+            {
+                "question": "At what age is surgical repair of hypospadias typically started?",
+                "options": [
+                    "At 1 month of age",
+                    "At 6 months of age",
+                    "At 2 years of age",
+                    "At 5 years of age"
+                ],
+                "answer": "At 6 months of age"
+            },
+            {
+                "question": "What is the name of the surgical repair commonly used for hypospadias (TIP)?",
+                "options": [
+                    "Tubularized incised plate",
+                    "Transverse island flap",
+                    "Total inguinal plasty",
+                    "Transurethral incision procedure"
+                ],
+                "answer": "Tubularized incised plate"
+            },
+            {
+                "question": "In Hirschsprung disease, which statement is correct regarding its epidemiology and pathology?",
+                "options": [
+                    "Aganglionic segment is seen in Auerbach plexus",
+                    "Increased incidence with Down syndrome",
+                    "More common in girls",
+                    "Occurs only in the ascending colon"
+                ],
+                "answer": "Increased incidence with Down syndrome"
+            },
+            {
+                "question": "In congenital diaphragmatic hernia (CDH), what is the most common cause of mortality?",
+                "options": [
+                    "Gastric volvulus",
+                    "Pulmonary hypoplasia",
+                    "Esophageal stricture",
+                    "Intestinal malrotation"
+                ],
+                "answer": "Pulmonary hypoplasia"
+            },
+            {
+                "question": "A newborn weighing about 2.8 kg presents with excessive salivation and respiratory distress. An orogastric catheter coils in the throat, and chest/abdominal radiography shows a gasless abdomen. Which condition is most likely?",
+                "options": [
+                    "Esophageal atresia Type C (with distal fistula)",
+                    "Esophageal atresia Type A (pure atresia without fistula)",
+                    "Congenital diaphragmatic hernia",
+                    "Hypertrophic pyloric stenosis"
+                ],
+                "answer": "Esophageal atresia Type A (pure atresia without fistula)"
             },
             {
                 "question": "Which of the following statements about Hirschsprung's disease is WRONG?",
@@ -23569,16 +23877,6 @@ const questionBank = {
                 "answer": "It is more common in girls."
             },
             {
-                "question": "Which of the following statements is WRONG about infants with gastroschisis?",
-                "options": [
-                    "It is associated with malrotation.",
-                    "There is a high incidence of associated anomalies.",
-                    "There is prolonged adynamic ileus following repair.",
-                    "It is complicated by intestinal atresia in 10% to 12% of cases."
-                ],
-                "answer": "There is a high incidence of associated anomalies."
-            },
-            {
                 "question": "In neonates with congenital diaphragmatic hernia, which of the following statements is true?",
                 "options": [
                     "The defect is more common on the right side.",
@@ -23588,17 +23886,6 @@ const questionBank = {
                     "Mortality is the result of pulmonary hypoplasia."
                 ],
                 "answer": "Mortality is the result of pulmonary hypoplasia."
-            },
-            {
-                "question": "In neonates with necrotizing enterocolitis, which of the following findings is an indication of significant bowel ischemia?",
-                "options": [
-                    "Increased gastric residuals.",
-                    "Septic shock.",
-                    "Cardiac failure due to a patent ductus arteriosus.",
-                    "Elevated platelet count.",
-                    "Erythema of the abdominal wall."
-                ],
-                "answer": "Erythema of the abdominal wall."
             },
             {
                 "question": "In infants with duodenal atresia all the following statements are true except:",
@@ -23612,33 +23899,6 @@ const questionBank = {
                 "answer": "It is best treated by gastroenterostomy."
             },
             {
-                "question": "A 2.8-kg. neonate with excessive salivation develops respiratory distress. Attempts to pass an orogastric catheter fail because the catheter coils in the back of the throat. A chest film is obtained and shows right upper lobe atelectasis and a gasless abdomen. The most likely diagnosis is:",
-                "options": [
-                    "Proximal esophageal atresia without a fistula.",
-                    "Proximal esophageal atresia with a distal tracheoesophageal (TE) fistula.",
-                    "\"H-type\" TE fistula.",
-                    "Esophageal atresia with both proximal and distal TE fistula.",
-                    "Congenital esophageal stricture."
-                ],
-                "answer": "Proximal esophageal atresia without a fistula.",
-                "repeatCount": 2,
-                "repeatedIn": [
-                    "Book: General Pediatric Surgery (Self Assessment)",
-                    "Midterm 26 & Final Review Questions"
-                ]
-            },
-            {
-                "question": "Neonates with NEC may demonstrate all of the following findings on abdominal films except:",
-                "options": [
-                    "Pneumatosis intestinalis.",
-                    "Portal vein air.",
-                    "Pneumoperitoneum.",
-                    "Colovesical fistula.",
-                    "Fixed and thickened bowel loops."
-                ],
-                "answer": "Colovesical fistula."
-            },
-            {
                 "question": "The most common type of congenital diaphragmatic hernia is caused by:",
                 "options": [
                     "A defect in the central tendon.",
@@ -23648,91 +23908,6 @@ const questionBank = {
                     "A defect through the pleuroperitoneal fold."
                 ],
                 "answer": "A defect through the pleuroperitoneal fold."
-            },
-            {
-                "question": "Suppurative cervical lymphadenitis in a 3-year-old child is commonly related to which of the following organisms?",
-                "options": [
-                    "Staphylococcus aureus",
-                    "Atypical mycobacterial organisms",
-                    "Lymphoma with secondary pyogenic organisms",
-                    "Cat scratch"
-                ],
-                "answer": "Staphylococcus aureus"
-            },
-            {
-                "question": "Branchial cleft remnants most often present with which of the following clinical problems?",
-                "options": [
-                    "Infection",
-                    "Airway obstruction",
-                    "Hemorrhage",
-                    "Malignant degeneration",
-                    "Pain"
-                ],
-                "answer": "Infection"
-            },
-            {
-                "question": "Proximity to which of the following structures places it at risk during surgical excision of a second branchial cleft remnant?",
-                "options": [
-                    "Internal carotid artery",
-                    "External carotid artery",
-                    "Hypoglossal nerve",
-                    "All of the above",
-                    "None of the above"
-                ],
-                "answer": "All of the above"
-            },
-            {
-                "question": "Which of the following is most common after primary esophagostomy for esophageal atresia with a distal tracheoesophageal fistula?",
-                "options": [
-                    "Anastomotic leak",
-                    "Esophageal stricture",
-                    "Recurrent tracheoesophageal fistula",
-                    "Gastroesophageal reflux",
-                    "Tracheomalacia requiring aortopexy"
-                ],
-                "answer": "Gastroesophageal reflux"
-            },
-            {
-                "question": "The operative procedure of choice for managing the most common type of choledochal cyst is which of the following?",
-                "options": [
-                    "Cyst gastrostomy",
-                    "Cyst jejunostomy",
-                    "Excision with Roux-en-Y hepaticojejunostomy",
-                    "Transduodenal marsupialization",
-                    "Endoscopic sphincterotomy"
-                ],
-                "answer": "Excision with Roux-en-Y hepaticojejunostomy"
-            },
-            {
-                "question": "Which of the following is the most common liver tumor of childhood?",
-                "options": [
-                    "Hemangioma and hemangioendothelioma",
-                    "Hepatoblastoma",
-                    "Hepatocellular carcinoma",
-                    "Mesenchymal hamaratoma"
-                ],
-                "answer": "Hepatoblastoma"
-            },
-            {
-                "question": "The most common cause of acute pancreatitis in childhood is which of the following?",
-                "options": [
-                    "Pancreas divisum",
-                    "Cholelithiasis",
-                    "Trauma",
-                    "Valproic acid",
-                    "Annular pancreas"
-                ],
-                "answer": "Trauma"
-            },
-            {
-                "question": "Which of the following statements regarding gastroschisis are true?",
-                "options": [
-                    "Primary fascial closure can be achieved in only about 25% of these infants",
-                    "These infants have an incidence of approximately 40% to 50% of associated anomalies",
-                    "Overall survival is approximately 80% to 90%",
-                    "When the diagnosis is known prenatally, planned cesarean section is the safest method of delivery"
-                ],
-                "answer": "Overall survival is approximately 80% to 90%"
             },
             {
                 "question": "At what age is surgical orchiopexy recommended for a child with a unilateral undescended testis?",
@@ -23775,36 +23950,6 @@ const questionBank = {
                 "answer": "Duodenal atresia"
             },
             {
-                "question": "The defect in gastroschisis is:",
-                "options": [
-                    "To the left of the umbilicus",
-                    "To the right of the umbilicus",
-                    "Through the umbilicus",
-                    "Superior to the umbilicus"
-                ],
-                "answer": "To the right of the umbilicus"
-            },
-            {
-                "question": "The most common branchial cleft fistula originates from the:",
-                "options": [
-                    "First branchial cleft",
-                    "Second branchial cleft",
-                    "Third branchial cleft",
-                    "Fourth branchial cleft"
-                ],
-                "answer": "Second branchial cleft"
-            },
-            {
-                "question": "An infant is referred to your clinic for evaluation of a neck mass. On physical examination, the patient has a left lateral neck mass with his head rotated to the opposite side. Which of the following is the most likely diagnosis?",
-                "options": [
-                    "Thyroglossal duct cyst",
-                    "Torticollis",
-                    "Thymic cyst",
-                    "Lymphatic malformation"
-                ],
-                "answer": "Torticollis"
-            },
-            {
                 "question": "Umbilical hernia in a child - indication for surgery is/are:",
                 "options": [
                     "Failure to disappear by 3 years",
@@ -23825,16 +23970,6 @@ const questionBank = {
                 "answer": "Indirect inguinal hernia"
             },
             {
-                "question": "For differentiating inguinal hernia and femoral hernia the landmark will be:",
-                "options": [
-                    "Pubic symphysis",
-                    "Femoral artery",
-                    "Inferior epigastric level",
-                    "Pubic tubercle"
-                ],
-                "answer": "Pubic tubercle"
-            },
-            {
                 "question": "The treatment of choice for inguinal hernia in infants is:",
                 "options": [
                     "Herniotomy",
@@ -23853,16 +23988,6 @@ const questionBank = {
                     "Causes hypochloremic metabolic acidosis"
                 ],
                 "answer": "Produces non bilious vomiting"
-            },
-            {
-                "question": "Most common site of thyroglossal cyst:",
-                "options": [
-                    "Suprahyoid",
-                    "Hyoid",
-                    "Subhyoid",
-                    "Intra-thyroid"
-                ],
-                "answer": "Suprahyoid"
             },
             {
                 "question": "Which of the following investigation is used to confirm anorchia?",
@@ -23906,17 +24031,6 @@ const questionBank = {
                 "answer": "Esophageal atresia."
             },
             {
-                "question": "Hemangiomas are characterized by:",
-                "options": [
-                    "Their rapid growth in early infancy.",
-                    "Normal endothelial turnover on pathological examination.",
-                    "Usually present since birth.",
-                    "They never regress spontaneously.",
-                    "They are either slow flow or fast flow on Doppler examination."
-                ],
-                "answer": "Their rapid growth in early infancy."
-            },
-            {
                 "question": "Which of the following types of anorectal malformations will need three-staged operation for correction?",
                 "options": [
                     "A male with rectoperineal fistula.",
@@ -23957,87 +24071,6 @@ const questionBank = {
                     "Book: General Pediatric Surgery (Self Assessment)",
                     "Midterm 26 & Final Review Questions"
                 ]
-            },
-            {
-                "question": "As regard to embryology of testis all are correct except:",
-                "options": [
-                    "Develops from the genital ridge.",
-                    "Is embryologically an intraperitoneal structure.",
-                    "Derives its blood supply directly from aorta.",
-                    "Torsion only occurs on top of anomalous testis."
-                ],
-                "answer": "Is embryologically an intraperitoneal structure."
-            },
-            {
-                "question": "The tunica vaginalis corresponds to:",
-                "options": [
-                    "Internal oblique.",
-                    "Transversalis fascia.",
-                    "Peritoneum.",
-                    "None of the above."
-                ],
-                "answer": "Peritoneum."
-            },
-            {
-                "question": "Empty scrotum may be due to:",
-                "options": [
-                    "Testicular agenesis.",
-                    "Fetal testicular torsion.",
-                    "Arrested testis.",
-                    "Retractile testis.",
-                    "All of the above"
-                ],
-                "answer": "All of the above"
-            },
-            {
-                "question": "Inversion of testis may be:",
-                "options": [
-                    "Anterior.",
-                    "Anterolateral.",
-                    "Lateral.",
-                    "A&C"
-                ],
-                "answer": "A&C"
-            },
-            {
-                "question": "All of the following are causes of unilateral testicular arrest except:",
-                "options": [
-                    "Testicular dysgenesis.",
-                    "Low maternal HCG.",
-                    "Malformed inguinal canal.",
-                    "Short testicular artery."
-                ],
-                "answer": "Low maternal HCG."
-            },
-            {
-                "question": "Testicular arrest is more:",
-                "options": [
-                    "On left side.",
-                    "On right side.",
-                    "Equal on both sides."
-                ],
-                "answer": "On right side."
-            },
-            {
-                "question": "Risk factors of testicular arrest include:",
-                "options": [
-                    "+ve family history.",
-                    "Down syndrome.",
-                    "Teratogenic drugs.",
-                    "Chronic maternal illness.",
-                    "All of the above."
-                ],
-                "answer": "All of the above."
-            },
-            {
-                "question": "Testicular arrest is associated with urinary anomalies in:",
-                "options": [
-                    "5% of cases.",
-                    "15% of cases.",
-                    "40% of cases.",
-                    "50% of cases."
-                ],
-                "answer": "15% of cases."
             },
             {
                 "question": "Most common site of arrest of testis is:",
@@ -24129,98 +24162,6 @@ const questionBank = {
                     "Is rarely associated with inguinal hernia"
                 ],
                 "answer": "Is rarely associated with inguinal hernia"
-            },
-            {
-                "question": "The following statements about ectopic testis are true except that it:",
-                "options": [
-                    "Is probably due to rupture of the scrotal tail of the gubernaculum.",
-                    "May lie in the groin or pubic region.",
-                    "Does not develop normally.",
-                    "Has a normal long spermatic cord.",
-                    "Can be easily replaced in the scrotum."
-                ],
-                "answer": "Does not develop normally."
-            },
-            {
-                "question": "Best treatment for testicular torsion is:",
-                "options": [
-                    "Resuscitation.",
-                    "Early operation to untwist the testis.",
-                    "Orchiopexy for other testis.",
-                    "All of the above in sequence."
-                ],
-                "answer": "All of the above in sequence."
-            },
-            {
-                "question": "While lifting a heavy weight, an adolescent male felt sudden severe pain in the testis, groin and lower abdomen associated with vomiting, sweating and collapse. Examination revealed an acutely tender inguino-scrotal swelling with redness and edema of the overlying skin. He proved to have:",
-                "options": [
-                    "Strangulated inguinal hernia",
-                    "Traumatic orchitis",
-                    "Acute epididymo-orchitis",
-                    "Torsion of the testis",
-                    "Acute filarial funiculoepididymitis"
-                ],
-                "answer": "Torsion of the testis"
-            },
-            {
-                "question": "Regarding choriocarcinoma all are correct except:",
-                "options": [
-                    "It is a subtype of teratoma.",
-                    "Rarely gives lung metastasis.",
-                    "Secretes HCG in large amounts.",
-                    "All are true"
-                ],
-                "answer": "Rarely gives lung metastasis."
-            },
-            {
-                "question": "Regarding incidence of testicular neoplasm:",
-                "options": [
-                    "Most testicular neoplasms are malignant.",
-                    "Mostly occurs above 60years of age.",
-                    "Most common neoplasm is teratoma.",
-                    "All of the above."
-                ],
-                "answer": "Most testicular neoplasms are malignant."
-            },
-            {
-                "question": "The 1st LN station draining testis is:",
-                "options": [
-                    "Inguinal.",
-                    "Internal iliac.",
-                    "Paraaortic.",
-                    "Supraclavicular."
-                ],
-                "answer": "Paraaortic."
-            },
-            {
-                "question": "Most common presentation of testicular neoplasm is:",
-                "options": [
-                    "Severe dull aching pain.",
-                    "Accidentally discovered painless mass.",
-                    "Secondary hydrocele.",
-                    "Bone pain &/or haemoptysis."
-                ],
-                "answer": "Accidentally discovered painless mass."
-            },
-            {
-                "question": "Radiosensitive testicular neoplasm is:",
-                "options": [
-                    "Seminoma.",
-                    "Teratoma.",
-                    "None of the above.",
-                    "All of the above."
-                ],
-                "answer": "Seminoma."
-            },
-            {
-                "question": "Precocious puberty is a character of:",
-                "options": [
-                    "Sertoli cell tumor.",
-                    "Leydig cell tumor.",
-                    "Seminoma.",
-                    "Teratoma."
-                ],
-                "answer": "Leydig cell tumor."
             },
             {
                 "question": "The most malignant testicular tumor is:",
@@ -24905,6 +24846,134 @@ const questionBank = {
                     "False"
                 ],
                 "answer": "False"
+            },
+            {
+                "question": "Circumcision can be performed in cases of hypospadias.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Chordee is present in glandular or coronal hypospadias.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "In congenital hypertrophic pyloric stenosis (CHPS), the vomiting is bilious.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "In congenital hypertrophic pyloric stenosis (CHPS), the child develops urinary acidosis.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "In Type C esophageal atresia with distal fistula, abdominal distension is present.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "In esophageal atresia with distal fistula (Type C), abdominal distension is present.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "In pure esophageal atresia without fistula (Type A), the abdomen is gasless.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "In intussusception, \"red currant jelly\" stool is a concerning sign.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "On ultrasound for intussusception, the classic sign is the \"target sign.\"",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "On contrast enema for intussusception, the classic sign is the \"claw sign.\"",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "In congenital inguinal hernia, the most common type is direct inguinal hernia.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Orchidopexy for an undescended testis is performed since birth.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Hirschsprung disease is more common in girls than in boys.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "In congenital diaphragmatic hernia (CDH), the defect is more commonly on the right side.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "False"
+            },
+            {
+                "question": "Survival in congenital diaphragmatic hernia (CDH) can be improved with supportive measures such as pulmonary vasodilators and ECMO.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
+            },
+            {
+                "question": "Cleft lip repair is typically performed at 1 month of age, whereas cleft palate repair is performed at 6 months of age.",
+                "options": [
+                    "True",
+                    "False"
+                ],
+                "answer": "True"
             },
             {
                 "question": "Most common type of esophageal atresia is type 2",
@@ -29475,44 +29544,44 @@ const questionBank = {
                 ]
             },
             {
-                      "question": "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
-                      "options": [
-                                "An electronic database",
-                                "Doctoral dissertations",
-                                "PubMed data base",
-                                "The Cochrane Statistical Methods"
-                      ],
-                      "answer": "PubMed data base"
+                "question": "What is the best source to use when conducting a level 1 systematic meta-analysis of the literature?",
+                "options": [
+                    "An electronic database",
+                    "Doctoral dissertations",
+                    "PubMed data base",
+                    "The Cochrane Statistical Methods"
+                ],
+                "answer": "PubMed data base"
             },
             {
-                      "question": "One method to maintain a comparable treatment and control groups is:",
-                      "options": [
-                                "Intention to treat analysis",
-                                "Random assignment",
-                                "Apply relevant inclusion/ exclusion criteria",
-                                "Random sample"
-                      ],
-                      "answer": "Random assignment"
+                "question": "One method to maintain a comparable treatment and control groups is:",
+                "options": [
+                    "Intention to treat analysis",
+                    "Random assignment",
+                    "Apply relevant inclusion/ exclusion criteria",
+                    "Random sample"
+                ],
+                "answer": "Random assignment"
             },
             {
-                      "question": "While searching electronic databases, if you typed 'diet AND weight' your search result will contain:",
-                      "options": [
-                                "Articles with both the word diet and the word weight",
-                                "Articles with either the word diet or the word weight",
-                                "Articles with the word diet but not the word weight",
-                                "Articles with the word weight but not the word diet"
-                      ],
-                      "answer": "Articles with both the word diet and the word weight"
+                "question": "While searching electronic databases, if you typed 'diet AND weight' your search result will contain:",
+                "options": [
+                    "Articles with both the word diet and the word weight",
+                    "Articles with either the word diet or the word weight",
+                    "Articles with the word diet but not the word weight",
+                    "Articles with the word weight but not the word diet"
+                ],
+                "answer": "Articles with both the word diet and the word weight"
             },
             {
-                      "question": "While searching electronic databases for evidence, if you typed 'cancer OR death' your search result will contain:",
-                      "options": [
-                                "Articles with both the word death and the word cancer",
-                                "Articles with either the word death or the word cancer",
-                                "Articles with the word death but not the word cancer",
-                                "Articles with the word cancer but not the word death"
-                      ],
-                      "answer": "Articles with either the word death or the word cancer"
+                "question": "While searching electronic databases for evidence, if you typed 'cancer OR death' your search result will contain:",
+                "options": [
+                    "Articles with both the word death and the word cancer",
+                    "Articles with either the word death or the word cancer",
+                    "Articles with the word death but not the word cancer",
+                    "Articles with the word cancer but not the word death"
+                ],
+                "answer": "Articles with either the word death or the word cancer"
             },
             {
                 "question": "Evidence from systematic reviews or meta-analysis of randomized control trials:",
@@ -44686,47 +44755,23 @@ const questionSections = {
             "name": "Lecture Recording 6",
             "mcq": [
                 131,
-                146
+                178
             ],
             "tf": [
                 30,
-                36
+                52
             ]
         },
         {
-            "key": "book-general-pediatric-surgery-self-assessment",
-            "name": "Book: General Pediatric Surgery (Self Assessment)",
+            "key": "doctor-bank",
+            "name": "بنك الدكتور",
             "mcq": [
-                146,
-                184
+                178,
+                243
             ],
             "tf": [
-                36,
-                36
-            ]
-        },
-        {
-            "key": "book-volume-i-mcq-testis-scrotum",
-            "name": "Book: Volume-I MCQ (Testis & Scrotum)",
-            "mcq": [
-                184,
-                222
-            ],
-            "tf": [
-                36,
-                36
-            ]
-        },
-        {
-            "key": "book-intestinal-obstruction-pediatric-surgery",
-            "name": "Book: Intestinal Obstruction & Pediatric Surgery",
-            "mcq": [
-                222,
-                247
-            ],
-            "tf": [
-                36,
-                106
+                52,
+                122
             ]
         }
     ],
