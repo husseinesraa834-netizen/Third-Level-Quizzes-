@@ -44691,22 +44691,10 @@ const questionSections = {
             ]
         },
         {
-            "key": "lecture-recording-1",
-            "name": "Lecture Recording 1",
+            "key": "lecture-recording-1-2",
+            "name": "Lecture Recording 1 & 2",
             "mcq": [
                 27,
-                32
-            ],
-            "tf": [
-                11,
-                11
-            ]
-        },
-        {
-            "key": "lecture-recording-2",
-            "name": "Lecture Recording 2",
-            "mcq": [
-                32,
                 54
             ],
             "tf": [
@@ -44764,7 +44752,7 @@ const questionSections = {
         },
         {
             "key": "doctor-bank",
-            "name": "بنك الدكتور",
+            "name": "Doctor's Bank",
             "mcq": [
                 178,
                 243
